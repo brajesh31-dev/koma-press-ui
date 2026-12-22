@@ -1,0 +1,101 @@
+body:has(.alignment-sheet) { margin: 0; color: #201713; background: #27201d; }
+.alignment-sheet {
+  box-sizing: border-box;
+  width: min(888px, calc(100% - 32px));
+  margin: clamp(14px, 5vw, 45px) auto;
+  padding: clamp(12px, 3vw, 27px);
+  border: 2px solid #1b1411;
+  box-shadow: 0 0 0 1px #bba283, 6px 7px #b02f21;
+  background: #f7eacb;
+}
+.alignment-header p {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 12px;
+  border-bottom: 2px solid;
+  padding-bottom: 8px;
+  margin: 0;
+  font: bold .71rem/1.25 monospace;
+  letter-spacing: .08em;
+}
+.alignment-header h1 {
+  margin: 16px 0 20px;
+  font: 900 clamp(2rem, 7.4vw, 5.05rem)/.85 Georgia, serif;
+  letter-spacing: -.075em;
+}
+.alignment-header em { color: #a92a1c; }
+koma-speech-bubble-alignment { display: block; color: #211813; }
+koma-speech-bubble-alignment .alignment-controls { display: flex; flex-wrap: wrap; align-items: end; gap: 8px 12px; margin-bottom: 13px; }
+koma-speech-bubble-alignment fieldset { min-inline-size: 0; flex: 1 1 160px; padding: 0; margin: 0; border: 0; }
+koma-speech-bubble-alignment legend { margin-bottom: 6px; padding: 0; font: bold .82rem/1.2 monospace; }
+koma-speech-bubble-alignment .alignment-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 2px solid; }
+koma-speech-bubble-alignment label { cursor: pointer; position: relative; }
+koma-speech-bubble-alignment label + label { border-left: 1px solid; }
+koma-speech-bubble-alignment input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
+koma-speech-bubble-alignment label span {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  background: #fff3d7;
+  font: bold clamp(.72rem, 2.4vw, .96rem)/1 monospace;
+  transition: background-color 130ms ease;
+}
+koma-speech-bubble-alignment :checked + span { background: #a92a1c; color: #fff7e5; }
+koma-speech-bubble-alignment :focus-visible + span { outline: 3px solid #211813; outline-offset: -4px; box-shadow: inset 0 0 0 6px #fff3d7; }
+koma-speech-bubble-alignment button {
+  min-height: 48px;
+  padding: 0 10px;
+  border: 2px solid;
+  background: transparent;
+  color: #211813;
+  font: bold .82rem/1 monospace;
+  cursor: pointer;
+}
+koma-speech-bubble-alignment button:focus-visible { outline: 3px solid #a92a1c; outline-offset: 2px; }
+koma-speech-bubble-alignment .alignment-panel {
+  display: grid;
+  align-items: end;
+  justify-items: center;
+  min-height: clamp(245px, 43vw, 375px);
+  border: 2px solid;
+  position: relative;
+  isolation: isolate;
+  padding: 15px;
+  box-sizing: border-box;
+  background: #211813;
+}
+koma-speech-bubble-alignment img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 44%; z-index: -1; }
+koma-speech-bubble-alignment .alignment-bubble {
+  box-sizing: border-box;
+  width: min(100%, 365px);
+  padding: 13px clamp(14px, 4vw, 22px);
+  position: relative;
+  border: 2px solid #211813;
+  border-radius: 1.3rem 1.3rem 1.3rem .25rem;
+  background: #fff7e5;
+  box-shadow: 3px 4px #211813;
+  color: #211813;
+  text-align: left;
+  font: 700 clamp(.92rem, 2.6vw, 1.16rem)/1.28 Georgia, serif;
+}
+koma-speech-bubble-alignment .alignment-bubble::before {
+  content: "";
+  position: absolute;
+  top: -9px;
+  left: 23px;
+  width: 14px;
+  height: 14px;
+  transform: skewX(15deg) rotate(45deg);
+  border-top: 2px solid;
+  border-left: 2px solid;
+  background: #fff7e5;
+}
+koma-speech-bubble-alignment .alignment-bubble[data-alignment="center"] { text-align: center; }
+koma-speech-bubble-alignment .alignment-bubble[data-alignment="right"] { text-align: right; }
+koma-speech-bubble-alignment .alignment-bubble p { margin: 0; }
+koma-speech-bubble-alignment .alignment-bubble p + p { margin-top: .48em; }
+koma-speech-bubble-alignment :is(button, label) { -webkit-tap-highlight-color: #a92b1f30; }
+@media (prefers-reduced-motion: reduce) {
+  koma-speech-bubble-alignment label span { transition: none; }
+}
