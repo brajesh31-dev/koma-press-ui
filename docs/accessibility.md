@@ -92,3 +92,21 @@ Pick List Transfer: Native grouped checkboxes, disabled actions, order, focus an
 Manga Back-to-Top: Native button, focus management, actual scroll state and reduced motion.
 
 Section Index: Named native anchor links, accurate current location, keyboard and touch.
+
+Manga Character Counter: Native textarea, clear/reset, literal FormData and Unicode fallback.
+
+Print Time Estimate: Native numeric fields, accurate formula, validation, reset and reduced motion.
+
+Inline Validation Summary: Matching inline/summary errors, native validation, focus links and keyboard/touch.
+
+Display Empty State: Accurate status, clear filter, meaningful focus after create, no backend claim.
+
+Receipt Currency: Native locale/currency controls, exact copy, manual fallback, Arabic digits and bidi.
+
+Local File Digest: Native file input, accurate status, replacement/cancel/reset, no upload.
+
+Channel Preferences: Native labeled checkboxes, exact FormData, keyboard/touch and reset.
+
+Reference URL: Native URL field, clear, validation, literal form value and no network.
+
+Export Split Button: Keyboard menu, Escape, focus, downloaded bytes and truthful status.
