@@ -1,0 +1,1 @@
+Koma Press UI uses original generated illustration assets commissioned for this kit; no existing manga franchise, third-party illustration, or audio file is included. Paper-flick audio is synthesized in the browser from original code. The MIT license covers the project code; no claim is made over underlying generation tools or third-party rights.
