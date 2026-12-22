@@ -74,3 +74,21 @@ Press Split: The real content pane width follows pointer or key input; reverse a
 Speech Bubble Alignment: The text aligns with actual native choice; reset returns the default without losing text.
 
 Margin Meter: Writing margins expand and contract on the actual preview with exact pixel values.
+
+Sound Level: The actual sound gain and mute follow the chosen level; no autoplay.
+
+Ink Swatches: The preview ink changes only with the actual selected swatch.
+
+Ledger Columns: Headers and cells change together; required Title column remains visible.
+
+Inline Edit: The actual editable field opens and closes without changing accepted text until Save.
+
+Issue Actions: Print-ticket menu opens for the selected issue and distinct actions update the real list.
+
+Draft History: The paper history view follows actual saved snapshots, with reversal restoring prior text.
+
+Pick List Transfer: Chosen slips physically move between trays when their actual list changes.
+
+Manga Back-to-Top: The return control appears at the true scroll threshold and moves the reading region back to the start.
+
+Section Index: Navigation follows actual on-page section position and reverses with scrolling.
