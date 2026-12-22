@@ -152,6 +152,8 @@
     "deadline-difference",
     "dataset-diff-table",
     "sparkline",
+    "bar-chart",
+    "stacked-bars",
     "docs",
     "README.md",
     "LICENSE",
