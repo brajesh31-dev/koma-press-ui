@@ -23,6 +23,6 @@ The following concepts are a backlog, not released components. Names may evolve,
 | 169–176 | Local note list with controlled tags; publication checklist threshold indicator; upload queue local simulated processing only with explicit test file; local file metadata inspector; MIME/extension filter selector; download format selection with true outputs; data import from file with validation preview; CSV table export with escaping |
 | 177–180 | Real responsive gallery breakpoint preview; accessibility focus-order inspector; original image lightbox with zoom-independent aspect fit; final component index download built from manifest |
 
-Numbers 62–65, 68–69, and 71–72 are now implemented alongside the prior 64 controls. Numbers 73–136 are now implemented. The gallery manifest includes 136 artwork-complete component folders; registry publication is not implied.
+Numbers 62–65, 68–69, and 71–72 are now implemented alongside the prior 64 controls. Numbers 73–138 are now implemented. The gallery manifest includes 138 artwork-complete component folders; registry publication is not implied.
 
 Each proposal must undergo a distinctness review before implementation. For example, the local upload queue must do genuine in-browser work or be rejected; a decorative loading animation alone is insufficient. Do not add generic theme reskins merely to achieve the number.
