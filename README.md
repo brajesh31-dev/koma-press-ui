@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-64 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+72 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -111,6 +111,14 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Form Draft Save | Consent-based real browser draft save, restore and clear | [Open](./form-draft-save/index.html) | [Folder](./form-draft-save) |
 | Input Mask | Actual leading-zero fictional reference formatting and unmasked form value | [Open](./input-mask/index.html) | [Folder](./input-mask) |
 | Ink Color Input | Native color input synchronized with validated editable hex and proof preview | [Open](./ink-color-input/index.html) | [Folder](./ink-color-input) |
+| Viewport Proof | Resize a real preview container without changing the browser viewport | [Open](./viewport-proof/index.html) | [Folder](./viewport-proof) |
+| Language Selector | Switch a locally translated dispatch between English, Japanese and Arabic | [Open](./language-selector/index.html) | [Folder](./language-selector) |
+| Jump to Page | Open an exact valid numbered folio | [Open](./jump-to-page/index.html) | [Folder](./jump-to-page) |
+| Horizontal Tab Overflow | Scroll a long tab strip without changing selection | [Open](./horizontal-tab-overflow/index.html) | [Folder](./horizontal-tab-overflow) |
+| Text Direction | Preview genuine LTR, RTL and auto direction | [Open](./text-direction/index.html) | [Folder](./text-direction) |
+| Gallery Density | Choose actual comfortable or compact card geometry | [Open](./gallery-density/index.html) | [Folder](./gallery-density) |
+| Cascading Select | Enable a series only for its selected imprint | [Open](./cascading-select/index.html) | [Folder](./cascading-select) |
+| Editable Chip List | Rename, remove or undo ordered local labels | [Open](./editable-chip-list/index.html) | [Folder](./editable-chip-list) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -182,6 +190,14 @@ npm pack ./ink-calendar-grid
 npm pack ./form-draft-save
 npm pack ./input-mask
 npm pack ./ink-color-input
+npm pack ./viewport-proof
+npm pack ./language-selector
+npm pack ./jump-to-page
+npm pack ./horizontal-tab-overflow
+npm pack ./text-direction
+npm pack ./gallery-density
+npm pack ./cascading-select
+npm pack ./editable-chip-list
 npm pack
 ```
 
