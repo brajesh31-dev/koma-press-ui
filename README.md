@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-176 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+178 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -223,6 +223,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Text Emphasis Editor | Real selected-text emphasis ranges with overlapping marks and safe literal preview | [Open](./text-emphasis-editor/index.html) | [Folder](./text-emphasis-editor) |
 | Code Wrap Preview | Actual preformatted code wrapping and measured horizontal overflow | [Open](./code-wrap-preview/index.html) | [Folder](./code-wrap-preview) |
 | Manifest Index Export | Actual generated component package index with search and exact JSON download | [Open](./manifest-index-export/index.html) | [Folder](./manifest-index-export) |
+| Keyboard Shortcut Finder | Searchable reference of actual implemented Koma Press keyboard operations | [Open](./keyboard-shortcut-finder/index.html) | [Folder](./keyboard-shortcut-finder) |
+| Shortcut Recorder | Actual scoped keyboard chord recording, local conflict checks and test action | [Open](./shortcut-recorder/index.html) | [Folder](./shortcut-recorder) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -406,6 +408,8 @@ npm pack ./font-family-proof
 npm pack ./text-emphasis-editor
 npm pack ./code-wrap-preview
 npm pack ./manifest-index-export
+npm pack ./keyboard-shortcut-finder
+npm pack ./shortcut-recorder
 npm pack
 ```
 
