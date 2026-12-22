@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Binding Checklist • Koma Press UI</title>
+<link rel="stylesheet" href="./binding-checklist.css">
+<script type="module" src="./binding-checklist.js"></script>
+</head><body class="bc-demo">
+<main class="bc-page">
+<header class="bc-mast"><span>KOMA PRESS / BINDERY</span><span>94 / JOB SHEET</span></header>
+<div class="bc-cover"><div><p>THE BOOKBINDER’S CHECK COPY</p><h1>Binding <i>Checklist.</i></h1><span>Check each detail, or mark all editable entries in one branch.</span></div>
+<figure><img src="./binding-desk.webp" width="1080" height="450" alt="Inked sewing frame, folded signatures and a red thread at the binder’s desk."></figure></div>
+<koma-binding-checklist><noscript>Enable JavaScript to use this local hierarchical checklist.</noscript></koma-binding-checklist>
+<footer class="bc-foot">CHECKLIST DEMO / NO RELEASE OR SUBMISSION</footer>
+</main>
+<script type="module">
+await customElements.whenDefined('koma-binding-checklist');
+document.querySelector('koma-binding-checklist').branches=[
+ {id:'gather',label:'Gather signatures',leaves:[
+  {id:'imposition',label:'Check imposition',checked:true},
+  {id:'foliation',label:'Check foliation'},
+  {id:'reference-sheet',label:'Reference sheet attached',fixed:true}
+ ]},
+ {id:'finish',label:'Finish the spine',leaves:[
+  {id:'tension',label:'Set thread tension'},
+  {id:'trim',label:'Check trim guides'},
+  {id:'approval-slip',label:'Approval slip attached',fixed:true}
+ ]}
+];
+</script></body></html>
