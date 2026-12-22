@@ -167,6 +167,8 @@ npm pack ./panel-cut
 | [delimiter-sniffer](../delimiter-sniffer/README.md) | `npm i @brajesh31-dev/koma-delimiter-sniffer` |
 | [text-find-replace](../text-find-replace/README.md) | `npm i @brajesh31-dev/koma-text-find-replace` |
 | [multi-step-undo-redo](../multi-step-undo-redo/README.md) | `npm i @brajesh31-dev/koma-multi-step-undo-redo` |
+| [duplicate-list-checker](../duplicate-list-checker/README.md) | `npm i @brajesh31-dev/koma-duplicate-list-checker` |
+| [character-category-inspector](../character-category-inspector/README.md) | `npm i @brajesh31-dev/koma-character-category-inspector` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
