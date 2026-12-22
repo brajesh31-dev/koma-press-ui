@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-124 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+126 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -171,6 +171,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Business Day Counter | Count real Gregorian weekdays and weekends with explicit end-date inclusion | [Open](./business-day-counter/index.html) | [Folder](./business-day-counter) |
 | Date Range Picker | Choose a valid arrival/departure range with dynamic bounds and real night presets | [Open](./date-range-picker/index.html) | [Folder](./date-range-picker) |
 | Schedule Overlap | Measure actual overlap of two same-day time sessions in minutes | [Open](./schedule-overlap/index.html) | [Folder](./schedule-overlap) |
+| Reading Session Log | Record actual elapsed reading sessions, persist completed history, remove and total entries | [Open](./reading-session-log/index.html) | [Folder](./reading-session-log) |
+| Percentage Calculator | Compute percentage of, part as percent and signed relative change with exact local result | [Open](./percentage-calculator/index.html) | [Folder](./percentage-calculator) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -302,6 +304,8 @@ npm pack ./recurrence-preview
 npm pack ./business-day-counter
 npm pack ./date-range-picker
 npm pack ./schedule-overlap
+npm pack ./reading-session-log
+npm pack ./percentage-calculator
 npm pack
 ```
 
