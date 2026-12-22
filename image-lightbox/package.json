@@ -1,0 +1,35 @@
+{
+  "name": "@brajesh31-dev/koma-image-lightbox",
+  "version": "0.1.0",
+  "description": "Native full-image modal gallery with actual image navigation, dimensions and focus restoration",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "image-lightbox"
+  },
+  "files": [
+    "index.html",
+    "image-lightbox.js",
+    "image-lightbox.css",
+    "image-lightbox.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs",
+    "mountain-station.webp"
+  ],
+  "exports": {
+    ".": "./image-lightbox.js",
+    "./style.css": "./image-lightbox.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
