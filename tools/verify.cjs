@@ -70,6 +70,8 @@ try {
  assert.deepEqual(errors,[]);
  await require("../night-mode-switch/verify.cjs")(page,base,width);
  assert.deepEqual(errors,[]);
+ await require("../draft-history/verify.cjs")(page,base,width);
+ assert.deepEqual(errors,[]);
  await context.close();
  }
  await require("../station-nav/verify.cjs")(browser,base);
