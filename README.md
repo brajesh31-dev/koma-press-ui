@@ -6,7 +6,7 @@ A manga-print UI library, with original character artwork, tactile ink choreogra
 
 ## Components
 
-14 implemented controls, expanding toward the 180-component collection.
+20 implemented controls, expanding toward the 180-component collection.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -24,6 +24,12 @@ A manga-print UI library, with original character artwork, tactile ink choreogra
 | Drop Proof | Local file intake with decode validation, preview, remove and re-add | [Open](./drop-proof/index.html) | [Folder](./drop-proof) |
 | Edition Select | Illustrated print edition radio choice, disabled option and reset | [Open](./edition-select/index.html) | [Folder](./edition-select) |
 | Reading Progress | Actual scroll-position progress and jump controls | [Open](./reading-progress/index.html) | [Folder](./reading-progress) |
+| Trail Breadcrumb | Semantic breadcrumb, actual fragments and responsive middle-path disclosure | [Open](./trail-breadcrumb/index.html) | [Folder](./trail-breadcrumb) |
+| Ledger Sort | Stable native table sorting by numeric and text columns | [Open](./ledger-sort/index.html) | [Folder](./ledger-sort) |
+| Print Filter | Multi-select filter chips, real result sets and counts | [Open](./print-filter/index.html) | [Folder](./print-filter) |
+| Cut Confirm | Native confirmation dialog with actual draft removal and exact Undo | [Open](./cut-confirm/index.html) | [Folder](./cut-confirm) |
+| Calendar Ticket | Validated native date range and calculated inclusive day count | [Open](./calendar-ticket/index.html) | [Folder](./calendar-ticket) |
+| Panel Order | Pointer or keyboard reorder with Undo and actual form value | [Open](./panel-order/index.html) | [Folder](./panel-order) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -45,6 +51,12 @@ npm pack ./sealed-password
 npm pack ./drop-proof
 npm pack ./edition-select
 npm pack ./reading-progress
+npm pack ./trail-breadcrumb
+npm pack ./ledger-sort
+npm pack ./print-filter
+npm pack ./cut-confirm
+npm pack ./calendar-ticket
+npm pack ./panel-order
 npm pack
 ```
 
