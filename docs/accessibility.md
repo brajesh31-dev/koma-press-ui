@@ -206,3 +206,7 @@ Paper Measure: Native unit selectors and number control, bounds, invalid FormDat
 Press Countdown: Native input and buttons, clear duration bounds, terminal status, reduced-motion glass.
 
 Interval Cues: Native validated inputs, clear work/rest status, pause/skip/reset and reduced motion.
+
+Ink Stereo Balance: Native range, named endpoints, readable gain and status, explicit audio activation and reduced motion.
+
+Tape Loop Region: Native numeric inputs, explicit validation, previous valid region retained and keyboard/touch play/stop/reset.
