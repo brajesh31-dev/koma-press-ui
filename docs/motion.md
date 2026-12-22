@@ -322,3 +322,7 @@ Overflow Action Toolbar: Preview style updates from actions; no nonessential mov
 Side Sheet: The right-side drawer slides in, disabled under reduced motion.
 
 Native Popover Action: Popover tray reveals with a short fade, disabled under reduced motion.
+
+Dismissible Banner: Restored banner unfolds with a brief reveal; reduced motion disables animation.
+
+Keyboard Focus Order Inspector: Recorded focus list updates in place; no nonessential motion.
