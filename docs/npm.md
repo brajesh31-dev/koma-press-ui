@@ -183,6 +183,8 @@ npm pack ./panel-cut
 | [nested-mega-menu](../nested-mega-menu/README.md) | `npm i @brajesh31-dev/koma-nested-mega-menu` |
 | [collapsible-aside](../collapsible-aside/README.md) | `npm i @brajesh31-dev/koma-collapsible-aside` |
 | [reading-focus-mode](../reading-focus-mode/README.md) | `npm i @brajesh31-dev/koma-reading-focus-mode` |
+| [letter-spacing-proof](../letter-spacing-proof/README.md) | `npm i @brajesh31-dev/koma-letter-spacing-proof` |
+| [line-height-proof](../line-height-proof/README.md) | `npm i @brajesh31-dev/koma-line-height-proof` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
