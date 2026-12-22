@@ -20,6 +20,8 @@ module.exports=async function verifyNightModeSwitch(page,base,width){
  assert.equal(await color(),day);
  assert.equal(await control.isChecked(),false);
  await control.focus();await control.press('Space');
+ // Native checkbox keyboard activation may finish just after the key event returns.
+ await page.waitForFunction(()=>document.querySelector('[data-night-mode-switch]').dataset.theme==='night' && document.querySelector('[data-night-mode-switch]').events.at(-1)?.theme==='night');
  assert.equal(await root.getAttribute('data-theme'),'night');
  assert.equal(await control.isChecked(),true);
  await page.emulateMedia({colorScheme:'light'});
