@@ -38,7 +38,17 @@ Original manga-inspired, dependency-free interactive controls.
 - [Press Split](press-split/README.md): Actual sidebar sizing with accessible separator and reset.
 - [Speech Bubble Alignment](speech-bubble-alignment/README.md): Real left/center/right alignment choice applied to preview paragraphs.
 - [Margin Meter](margin-meter/README.md): Native margin slider applying exact CSS variable values.
+- [Sound Level](sound-level/README.md): Opt-in synthesized sound with native range gain and mute.
+- [Ink Swatches](ink-swatches/README.md): Named native palette choices and actual rendered color sample.
+- [Ledger Columns](ledger-columns/README.md): Actual native table column visibility controls.
+- [Inline Edit](inline-edit/README.md): Real inline edit with validation, save/cancel and Undo.
+- [Issue Actions](issue-actions/README.md): Actual flag, duplicate and move-to-top actions in a keyboard-accessible menu.
+- [Draft History](draft-history/README.md): Labeled real local draft snapshots and exact restore/Undo.
+- [Pick List Transfer](pick-list-transfer/README.md): Ordered available/chosen transfer with native checkboxes and form values.
+- [Manga Back-to-Top](manga-back-to-top/README.md): Real scroll threshold and keyboard-accessible return to top.
+- [Section Index](section-index/README.md): Real section links and current-location tracking.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
+- [Testing and CI](docs/testing.md)
 - [License](LICENSE) and [Notice](NOTICE.md)
 Registry packages are not yet published.
