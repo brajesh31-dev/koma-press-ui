@@ -230,3 +230,7 @@ Image Matte: Native color/file controls, named presets with aria-pressed, readab
 Pixel Sampler: Named X/Y native number fields, keyboard arrow movement, readable color and alpha bytes, pointer/touch alternatives.
 
 Palette Extractor: Native file and maximum-color controls, visible hex/count/percentage text, explicit sampling limitations and download.
+
+Image Resize: Native width/height/mode inputs, clear bounds, exact output dimensions, invalid previous output preservation.
+
+Channel Inspector: Native channel radios, labeled source and output canvases, readable statistics and explicit file bounds.
