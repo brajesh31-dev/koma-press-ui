@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-editable-chip-list",
+  "version": "0.1.0",
+  "description": "Manga editorial labels with native inline editing, ordered form data, and undo",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "editable-chip-list.js",
+    "editable-chip-list.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./editable-chip-list.js",
+    "./style.css": "./editable-chip-list.css",
+    "./demo": "./index.html"
+  }
+}
