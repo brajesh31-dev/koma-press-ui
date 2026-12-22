@@ -8,6 +8,8 @@ export class KomaSealedPassword extends HTMLElement {
   #minimum = 12;
   #visible = false;
   #attempted = false;
+  #selection;
+  #restoreFrame;
 
   connectedCallback() {
     if (this.#abort) return;
@@ -24,13 +26,33 @@ export class KomaSealedPassword extends HTMLElement {
     if (rule) rule.textContent = `At least ${this.#minimum} characters`;
     toggle.disabled = false;
     if (input.id) toggle.setAttribute('aria-controls',input.id);
+    // Capture while the editable field still owns focus. Touch and some
+    // password controls collapse their DOM selection when the button takes it.
+    toggle.addEventListener('pointerdown', () => {
+      if (this.ownerDocument.activeElement === input) this.#rememberSelection();
+    }, {signal});
+    input.addEventListener('keydown', event => {
+      if (event.key === 'Tab') this.#rememberSelection();
+    }, {signal});
+    input.addEventListener('blur', event => {
+      if (!this.#selection || event.relatedTarget !== toggle) this.#rememberSelection();
+    }, {signal});
+    input.addEventListener('focus', () => {
+      this.#cancelRestore();
+      this.#selection = undefined;
+    }, {signal});
     toggle.addEventListener('click', () => this.setVisible(!this.#visible), {signal});
-    input.addEventListener('input', () => this.#validate(), {signal});
+    input.addEventListener('input', () => {
+      this.#cancelRestore();
+      this.#selection = undefined;
+      this.#validate();
+    }, {signal});
     // A submit attempt triggers the native invalid event if the field is invalid.
     input.addEventListener('invalid', () => { this.#attempted = true;this.#validate(); }, {signal});
     input.form?.addEventListener('reset', () => queueMicrotask(() => {
       if (signal.aborted) return;
       this.#attempted = false;
+      this.#selection = undefined;
       this.setVisible(false);
       this.#validate();
     }), {signal});
@@ -40,6 +62,7 @@ export class KomaSealedPassword extends HTMLElement {
 
   disconnectedCallback() {
     this.setVisible(false);
+    this.#cancelRestore();
     this.#abort?.abort();
     this.#abort = undefined;
   }
@@ -49,16 +72,47 @@ export class KomaSealedPassword extends HTMLElement {
   setVisible(visible) {
     if (!this.#input) return false;
     const input = this.#input;
-    const start = input.selectionStart, end = input.selectionEnd, direction = input.selectionDirection;
+    this.#cancelRestore();
+    const selection = this.ownerDocument.activeElement === input || !this.#selection
+      ? this.#readSelection() : this.#selection;
     this.#visible = Boolean(visible);
     input.type = this.#visible ? 'text' : 'password';
-    if (start !== null && end !== null) input.setSelectionRange(start,end,direction);
+    if (selection) {
+      input.setSelectionRange(...selection);
+      this.#selection = selection;
+      // Mobile Chromium can clear a blurred input's selection after the
+      // synthetic click returns. Reapply after that default action, unless
+      // the user has already refocused or edited the field.
+      const view = this.ownerDocument.defaultView;
+      if (view && this.ownerDocument.activeElement !== input) {
+        this.#restoreFrame = view.requestAnimationFrame(() => {
+          this.#restoreFrame = undefined;
+          if (this.isConnected && this.ownerDocument.activeElement !== input) {
+            input.setSelectionRange(...selection);
+          }
+        });
+      }
+    }
     this.toggleAttribute('data-unsealed',this.#visible);
     this.#toggle.setAttribute('aria-pressed',String(this.#visible));
     const action = this.querySelector('[data-seal-action]');
     if (action) action.textContent = this.#visible ? 'Reseal' : 'Unseal';
     return true;
   }
+
+  #cancelRestore() {
+    if (this.#restoreFrame === undefined) return;
+    this.ownerDocument.defaultView?.cancelAnimationFrame(this.#restoreFrame);
+    this.#restoreFrame = undefined;
+  }
+
+  #readSelection() {
+    const {selectionStart, selectionEnd, selectionDirection} = this.#input;
+    return selectionStart === null || selectionEnd === null ? undefined
+      : [selectionStart,selectionEnd,selectionDirection];
+  }
+
+  #rememberSelection() { this.#selection = this.#readSelection(); }
 
   validate() {
     if (!this.#input) return false;
