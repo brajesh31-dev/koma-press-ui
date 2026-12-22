@@ -1,0 +1,37 @@
+.filter-demo{margin:0;background:#f7edde;color:#262019;color-scheme:light}
+.filter-page{box-sizing:border-box;max-width:1050px;margin:auto;padding:clamp(12px,3.3vw,30px);font-family:system-ui,sans-serif}
+.filter-page *{box-sizing:border-box}
+.filter-mast{display:flex;justify-content:space-between;gap:10px;border-top:3px solid;border-bottom:1px solid;padding:9px 0;font:800 clamp(9px,1.3vw,12px)/1.4 ui-monospace,monospace;letter-spacing:.1em}
+.filter-header{margin:13px 0 14px;display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,220px);gap:15px;align-items:end}
+.filter-header p{margin:0;max-width:35ch;font:14px/1.45 system-ui,sans-serif}
+.filter-header .filter-kicker{margin-bottom:5px;font:800 11px/1.4 ui-monospace,monospace;letter-spacing:.1em;color:#9f3728}
+.filter-header h1{margin:0;font:900 clamp(44px,8vw,93px)/.84 Georgia,serif;letter-spacing:-.085em}
+.filter-header h1 em{color:#ab3c2a}
+.filter-art{margin:0 0 14px;position:relative;border:2px solid #262019;box-shadow:4px 4px #262019;background:#262019}
+.filter-art img{display:block;width:100%;height:clamp(115px,21vw,205px);object-fit:cover;object-position:center 57%}
+.filter-art figcaption{position:absolute;left:0;bottom:0;padding:6px 8px;background:#262019;color:#fff6e7;font:800 10px/1 ui-monospace,monospace;letter-spacing:.07em}
+koma-print-filter{--print-ink:#272019;--print-red:#a43728;--print-base:#fff8e9;display:block;color:var(--print-ink)}
+koma-print-filter *{box-sizing:border-box}
+koma-print-filter [hidden]{display:none!important}
+.filter-toolbar{display:flex;align-items:end;flex-wrap:wrap;gap:8px 12px;border-bottom:2px solid;padding-bottom:10px}
+.filter-toolbar fieldset{display:flex;flex-wrap:wrap;gap:5px;min-width:0;margin:0;padding:0;border:0}
+.filter-toolbar legend{padding:0 0 4px;font:800 10px/1.3 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.13em}
+.filter-toolbar button{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;gap:5px;min-height:44px;border:1px solid var(--print-ink);padding:0 9px;background:var(--print-base);color:inherit;cursor:pointer;font:750 12px/1 system-ui,sans-serif}
+.filter-toolbar button[data-filter]::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--print-red);transform-origin:47% 78%;clip-path:polygon(0 0,2% 0,1% 100%,0 100%);transition:clip-path 220ms cubic-bezier(.19,.86,.37,1)}
+.filter-toolbar button[data-filter]::after{content:"";width:8px;height:8px;border:1px solid currentColor;transform:rotate(-12deg);transition:transform 200ms ease,background-color 200ms ease}
+.filter-toolbar button[aria-pressed=true]{color:#fff7eb;border-color:var(--print-red)}
+.filter-toolbar button[aria-pressed=true]::before{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.filter-toolbar button[aria-pressed=true]::after{background:currentColor;transform:rotate(9deg)}
+.filter-toolbar button:hover:not([aria-pressed=true]){background:#efe0c9}
+.filter-toolbar button:focus-visible{outline:3px solid #b94b37;outline-offset:2px}
+.filter-toolbar [data-filter-clear]{margin-left:auto;border:0;background:transparent;text-decoration:underline;text-underline-offset:3px}
+.filter-count{min-height:16px;margin:8px 0;font:800 11px/1.4 ui-monospace,monospace;letter-spacing:.05em}
+.filter-prints{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:0}
+.filter-prints li{border:1px solid var(--print-ink);background:var(--print-base);padding:9px 10px 10px;box-shadow:2px 2px var(--print-ink)}
+.filter-prints li span{font:750 9px/1.3 ui-monospace,monospace;color:var(--print-red);letter-spacing:.025em}
+.filter-prints h2{margin:4px 0;font:800 clamp(15px,2.2vw,21px)/1 Georgia,serif}
+.filter-prints p{margin:0;font:12px/1.3 system-ui,sans-serif}
+.filter-empty{border:1px dashed var(--print-red);padding:16px;background:var(--print-base)}
+.filter-empty p{margin:4px 0 0;font-size:13px}
+@media(max-width:600px){.filter-header{grid-template-columns:1fr;gap:6px}.filter-header p{font-size:13px}.filter-art img{object-position:right 57%}.filter-prints{grid-template-columns:repeat(2,minmax(0,1fr))}.filter-toolbar [data-filter-clear]{margin-left:0}}
+@media(prefers-reduced-motion:reduce){koma-print-filter *,koma-print-filter *::before,koma-print-filter *::after{transition:none!important}}
