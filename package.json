@@ -130,6 +130,8 @@
     "palette-extractor",
     "image-resize",
     "channel-inspector",
+    "image-overlay",
+    "image-histogram",
     "docs",
     "README.md",
     "LICENSE",
