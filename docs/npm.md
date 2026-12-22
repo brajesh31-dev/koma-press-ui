@@ -193,6 +193,8 @@ npm pack ./panel-cut
 | [manifest-index-export](../manifest-index-export/README.md) | `npm i @brajesh31-dev/koma-manifest-index-export` |
 | [keyboard-shortcut-finder](../keyboard-shortcut-finder/README.md) | `npm i @brajesh31-dev/koma-keyboard-shortcut-finder` |
 | [shortcut-recorder](../shortcut-recorder/README.md) | `npm i @brajesh31-dev/koma-shortcut-recorder` |
+| [focusable-reading-order](../focusable-reading-order/README.md) | `npm i @brajesh31-dev/koma-focusable-reading-order` |
+| [image-lightbox](../image-lightbox/README.md) | `npm i @brajesh31-dev/koma-image-lightbox` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
