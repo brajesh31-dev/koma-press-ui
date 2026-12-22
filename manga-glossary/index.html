@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Manga Glossary · Koma Press UI</title>
+  <link rel="stylesheet" href="./manga-glossary.css">
+  <script type="module" src="./manga-glossary.js"></script>
+</head>
+<body class="manga-glossary-page">
+<main class="manga-glossary-sheet">
+  <header class="manga-glossary-mast"><span>KOMA PRESS / REFERENCE</span><span>LEXICON 057</span></header>
+  <header class="manga-glossary-intro"><div><p class="manga-glossary-kicker">THE PRINTER’S HANDBOOK</p><h1>Manga <em>Glossary.</em></h1></div><p>A desk reference for the ink room. Search definitions or jump to a letter.</p></header>
+  <div class="manga-glossary-spread">
+    <figure class="manga-glossary-plate"><img src="./ink-lexicon.webp" width="780" height="780" alt="" decoding="async"><figcaption>FIG. 57 / PROOF INSPECTION</figcaption></figure>
+    <koma-manga-glossary>
+      <form class="manga-glossary-search" role="search" hidden>
+        <label for="manga-glossary-query">Find a print term</label>
+        <div><input id="manga-glossary-query" type="search" name="q" autocomplete="off" placeholder="Try “paper” or “ink”" aria-controls="manga-glossary-terms"><button type="button" data-clear>Clear</button></div>
+        <p class="manga-glossary-count" role="status" aria-live="polite"></p>
+      </form>
+      <nav aria-label="Jump to a letter" class="manga-glossary-alphabet">
+        <a href="#lexicon-a">A</a><a href="#lexicon-b">B</a><a href="#lexicon-c">C</a><a href="#lexicon-g">G</a><a href="#lexicon-h">H</a><a href="#lexicon-i">I</a><a href="#lexicon-k">K</a><a href="#lexicon-m">M</a><a href="#lexicon-p">P</a><a href="#lexicon-r">R</a><a href="#lexicon-s">S</a><a href="#lexicon-t">T</a>
+      </nav>
+      <p class="manga-glossary-empty" data-empty hidden>No matching terms. Try a different word or clear the search.</p>
+      <div id="manga-glossary-terms" class="manga-glossary-definitions" role="region" aria-label="Print terms" tabindex="0">
+        <section data-letter id="lexicon-a"><h2 tabindex="-1">A</h2><dl><div><dt>Archive proof</dt><dd>A reference print kept with notes so a later edition can be compared against it.</dd></div></dl></section>
+        <section data-letter id="lexicon-b"><h2 tabindex="-1">B</h2><dl><div><dt>Bleed</dt><dd>Artwork extended past the trim edge so the cut page has no unintended white sliver.</dd></div></dl></section>
+        <section data-letter id="lexicon-c"><h2 tabindex="-1">C</h2><dl><div><dt>Café proof</dt><dd>Studio shorthand for a spare proof carried to the café for a slow read away from the press.</dd></div><div><dt>Crop marks</dt><dd>Marks outside the design showing where a sheet should be trimmed.</dd></div></dl></section>
+        <section data-letter id="lexicon-g"><h2 tabindex="-1">G</h2><dl><div><dt>Gutter</dt><dd>In manga, the gap between panels. In a bound book, the inside area beside the spine.</dd></div></dl></section>
+        <section data-letter id="lexicon-h"><h2 tabindex="-1">H</h2><dl><div><dt>Halftone</dt><dd>A pattern of dots that makes one printed ink look like several shades.</dd></div></dl></section>
+        <section data-letter id="lexicon-i"><h2 tabindex="-1">I</h2><dl><div><dt>Impression</dt><dd>One transfer of ink to paper under pressure, or the print produced by it.</dd></div><div><dt>Inking</dt><dd>Turning a pencilled drawing into finished dark lines and shadows ready for reproduction.</dd></div></dl></section>
+        <section data-letter id="lexicon-k"><h2 tabindex="-1">K</h2><dl><div><dt>Koma</dt><dd>One comic panel: the framed space for a moment, viewpoint or action.</dd></div></dl></section>
+        <section data-letter id="lexicon-m"><h2 tabindex="-1">M</h2><dl><div><dt>Margin</dt><dd>The space between the printed content and the edge of the trimmed page.</dd></div></dl></section>
+        <section data-letter id="lexicon-p"><h2 tabindex="-1">P</h2><dl><div><dt>Plate</dt><dd>The prepared surface used to carry an image or text during a printing process.</dd></div><div><dt>Proof</dt><dd>An advance sample checked for layout, text and image errors before production.</dd></div></dl></section>
+        <section data-letter id="lexicon-r"><h2 tabindex="-1">R</h2><dl><div><dt>Registration</dt><dd>Alignment between separate passes so each printed ink lands in the intended position.</dd></div></dl></section>
+        <section data-letter id="lexicon-s"><h2 tabindex="-1">S</h2><dl><div><dt>Screen tone</dt><dd>A repeatable field of dots, lines or texture used to shade manga artwork.</dd></div><div><dt>Spot ink</dt><dd>A specified premixed ink printed separately from ordinary process colors.</dd></div></dl></section>
+        <section data-letter id="lexicon-t"><h2 tabindex="-1">T</h2><dl><div><dt>Trim</dt><dd>The finished edge, or the operation of cutting excess paper to reach that edge.</dd></div></dl></section>
+      </div>
+    </koma-manga-glossary>
+  </div>
+</main>
+</body>
+</html>
