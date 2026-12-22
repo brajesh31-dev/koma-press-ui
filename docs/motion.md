@@ -274,3 +274,7 @@ Proof Selection Limit: Three proof slots reflect actual selected count, fourth s
 Dependent Numeric Bounds: The gauge moves when the valid quantity changes; reduced motion removes the transition.
 
 Deadline Difference: The signed direction indicator gently moves between early, equal and late; reduced motion removes transition.
+
+Dataset Diff Table: Changing result rows fade briefly; reduced motion removes animation.
+
+Sparkline: Selected sample moves on the actual plot; reduced motion removes the point transition.
