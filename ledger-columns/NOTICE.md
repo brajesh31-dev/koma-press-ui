@@ -1,0 +1,1 @@
+Ledger Columns was made for Koma Press UI. The bundled illustration (`bindery.webp`) was generated for this demo and depicts a fictional scene. The component source code is licensed under MIT. See LICENSE.
