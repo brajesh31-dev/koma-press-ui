@@ -1,0 +1,1 @@
+Editing Desk is an original generated manga-inspired illustration prepared for Koma Press UI. No existing manga, franchise art, third-party audio, logos or CDN assets are included. The MIT license applies to code.
