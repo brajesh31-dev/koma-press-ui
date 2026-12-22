@@ -179,6 +179,8 @@ npm pack ./panel-cut
 | [native-popover-action](../native-popover-action/README.md) | `npm i @brajesh31-dev/koma-native-popover-action` |
 | [dismissible-banner](../dismissible-banner/README.md) | `npm i @brajesh31-dev/koma-dismissible-banner` |
 | [keyboard-focus-order-inspector](../keyboard-focus-order-inspector/README.md) | `npm i @brajesh31-dev/koma-keyboard-focus-order-inspector` |
+| [sticky-action-header](../sticky-action-header/README.md) | `npm i @brajesh31-dev/koma-sticky-action-header` |
+| [nested-mega-menu](../nested-mega-menu/README.md) | `npm i @brajesh31-dev/koma-nested-mega-menu` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
