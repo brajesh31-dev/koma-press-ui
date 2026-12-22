@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-duplicate-list-checker",
+  "version": "0.1.0",
+  "description": "Actual duplicate grouping with optional normalization and original row references",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "duplicate-list-checker"
+  },
+  "files": [
+    "index.html",
+    "duplicate-list-checker.js",
+    "duplicate-list-checker.css",
+    "duplicate-list-checker.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./duplicate-list-checker.js",
+    "./style.css": "./duplicate-list-checker.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
