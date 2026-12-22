@@ -1,6 +1,7 @@
 # Koma Press UI
 Original manga-inspired, dependency-free interactive controls.
 - [Panel Cut](panel-cut/README.md): real chapter tabs with CSS choreography.
+- [Speech Note](speech-note/README.md): editable manga speech balloon.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [License](LICENSE) and [Notice](NOTICE.md)
