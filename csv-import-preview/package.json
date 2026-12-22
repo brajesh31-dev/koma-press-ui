@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-csv-import-preview",
+  "version": "0.1.0",
+  "description": "Local CSV file or text parser with quoted cells, column checks and accessible preview",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "csv-import-preview"
+  },
+  "files": [
+    "index.html",
+    "csv-import-preview.js",
+    "csv-import-preview.css",
+    "csv-import-preview.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./csv-import-preview.js",
+    "./style.css": "./csv-import-preview.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
