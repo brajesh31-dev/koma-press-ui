@@ -318,3 +318,7 @@ Pinned Quick Actions: Pinned action rows settle after changes, disabled under re
 List Grouping: Group disclosures use native open state without motion.
 
 Overflow Action Toolbar: Preview style updates from actions; no nonessential movement.
+
+Side Sheet: The right-side drawer slides in, disabled under reduced motion.
+
+Native Popover Action: Popover tray reveals with a short fade, disabled under reduced motion.
