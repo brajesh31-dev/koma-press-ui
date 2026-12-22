@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-password-confirmation",
+  "version": "0.1.0",
+  "description": "Local demo exact password match and length validation without secret serialization",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "password-confirmation"
+  },
+  "files": [
+    "index.html",
+    "password-confirmation.js",
+    "password-confirmation.css",
+    "password-confirmation.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./password-confirmation.js",
+    "./style.css": "./password-confirmation.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
