@@ -1,0 +1,3 @@
+# Original art direction — Press Compression
+
+Commission a 1440×480 manga editorial image: a row of imperfect offset ink proofs laid out across an old print shop's black steel platen, with the same fictional street drawing repeated at two printing densities. An ink-stained worker's fingertips slide the lighter proof above the darker. Show printing plate, paper fiber and a delicate vermilion registration target; black and warm sepia paper only otherwise, striking dark corner and light center. Hand-inked screenprint texture, restrained graphic composition with the proofs centered for responsive crops, no words, UI elements, logos, existing characters or borrowed assets. Save as `plate-compression.webp` and document its actual provenance in NOTICE.
