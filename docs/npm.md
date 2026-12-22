@@ -171,6 +171,8 @@ npm pack ./panel-cut
 | [character-category-inspector](../character-category-inspector/README.md) | `npm i @brajesh31-dev/koma-character-category-inspector` |
 | [tag-cloud-filter](../tag-cloud-filter/README.md) | `npm i @brajesh31-dev/koma-tag-cloud-filter` |
 | [favorite-collection-manager](../favorite-collection-manager/README.md) | `npm i @brajesh31-dev/koma-favorite-collection-manager` |
+| [recent-item-history](../recent-item-history/README.md) | `npm i @brajesh31-dev/koma-recent-item-history` |
+| [pinned-quick-actions](../pinned-quick-actions/README.md) | `npm i @brajesh31-dev/koma-pinned-quick-actions` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
