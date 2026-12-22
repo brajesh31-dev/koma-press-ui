@@ -294,3 +294,7 @@ Missing Data Inspector: Result rows fade on filter or input changes; reduced mot
 CSV Import Preview: Valid result rows fade in briefly; reduced motion disables animation.
 
 CSV Export: Preview refreshes with edited data; no nonessential motion.
+
+JSON Validator: Valid structure cards reveal briefly on edit; reduced motion disables animation.
+
+Delimiter Sniffer: Candidate rows fade briefly on new evidence; reduced motion disables animation.
