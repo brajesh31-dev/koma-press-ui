@@ -1407,5 +1407,21 @@ export const CATALOG=Object.freeze([
     "description": "Actual generated component package index with search and exact JSON download",
     "demo": "manifest-index-export/index.html",
     "plannedInstall": "npm i @brajesh31-dev/koma-manifest-index-export"
+  },
+  {
+    "slug": "keyboard-shortcut-finder",
+    "name": "@brajesh31-dev/koma-keyboard-shortcut-finder",
+    "version": "0.1.0",
+    "description": "Searchable reference of actual implemented Koma Press keyboard operations",
+    "demo": "keyboard-shortcut-finder/index.html",
+    "plannedInstall": "npm i @brajesh31-dev/koma-keyboard-shortcut-finder"
+  },
+  {
+    "slug": "shortcut-recorder",
+    "name": "@brajesh31-dev/koma-shortcut-recorder",
+    "version": "0.1.0",
+    "description": "Actual scoped keyboard chord recording, local conflict checks and test action",
+    "demo": "shortcut-recorder/index.html",
+    "plannedInstall": "npm i @brajesh31-dev/koma-shortcut-recorder"
   }
 ].map(Object.freeze));
