@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Offset Grid · Koma Press</title>
+<link rel="stylesheet" href="./offset-grid.css"><script type="module" src="./offset-grid.js"></script></head>
+<body class="offset-demo"><main class="offset-sheet">
+<div class="offset-mast"><span>KOMA PRESS / 60</span><span>LAYOUT DESK • RESPONSIVE GRID</span></div>
+<header><p>ARTWORK PROOFS / PLATFORM IN RAIN</p><h1>Set the <i>columns.</i></h1><p>Choose how many panels share a row. Smaller layouts disable choices that are too wide.</p></header>
+<koma-offset-grid>
+  <form>
+    <div class="offset-toolbar">
+      <fieldset aria-describedby="offset-status">
+        <legend>Panels per row</legend>
+        <div class="offset-options">
+          <label><input type="radio" name="columns" value="1"><span aria-hidden="true" class="offset-glyph" data-n="1"></span><span>1<span class="offset-sr"> column</span></span></label>
+          <label><input type="radio" name="columns" value="2"><span aria-hidden="true" class="offset-glyph" data-n="2"></span><span>2<span class="offset-sr"> columns</span></span></label>
+          <label><input type="radio" name="columns" value="3" checked><span aria-hidden="true" class="offset-glyph" data-n="3"></span><span>3<span class="offset-sr"> columns</span></span></label>
+          <label><input type="radio" name="columns" value="4"><span aria-hidden="true" class="offset-glyph" data-n="4"></span><span>4<span class="offset-sr"> columns</span></span></label>
+        </div>
+      </fieldset>
+      <button type="reset">Reset layout</button>
+      <p id="offset-status" role="status">Calculating available columns…</p>
+    </div>
+    <ol class="offset-grid" aria-label="Platform in Rain artwork panels">
+      <li><figure><img src="./bridge.webp" alt="A traveler’s shadow and rolled drawing fall across a long covered footbridge." width="768" height="512"><figcaption><span>01</span> Footbridge</figcaption></figure></li>
+      <li><figure><img src="./leaf.webp" alt="A ginkgo leaf rests on an open notebook next to a red ink stamp." width="768" height="512"><figcaption><span>02</span> The leaf</figcaption></figure></li>
+      <li><figure><img src="./bookshop.webp" alt="A bicycle is parked beside a bookshop on wet stone steps." width="768" height="512"><figcaption><span>03</span> Bookshop</figcaption></figure></li>
+      <li><figure><img src="./last-train.webp" alt="A train crosses an elevated track against a hillside of houses." width="768" height="512"><figcaption><span>04</span> Last train</figcaption></figure></li>
+    </ol>
+  </form>
+</koma-offset-grid>
+</main></body></html>
