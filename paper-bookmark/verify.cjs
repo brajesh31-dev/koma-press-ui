@@ -1,0 +1,46 @@
+const assert = require('node:assert/strict');
+async function verifyBookmark(page, base, width) {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.goto(base + '/paper-bookmark/index.html');
+  await page.evaluate(() => customElements.whenDefined('koma-paper-bookmark'));
+  const mark = page.locator('koma-paper-bookmark');
+  const button = page.getByRole('button', {name:'Bookmark Last Train Home'});
+  const cover = page.locator('.kb-book');
+  await mark.evaluate(e => {
+    localStorage.removeItem(e.getAttribute('storage-key'));
+    e.saved = false;
+    e.events = [];
+    document.addEventListener('koma-bookmark', ev => e.events.push(ev.detail));
+  });
+  assert.equal(await button.getAttribute('aria-pressed'),'false');
+  await button.focus();
+  await button.press('Space');
+  assert.equal(await button.getAttribute('aria-pressed'),'true');
+  assert.equal(await cover.getAttribute('data-saved'),'true');
+  assert.equal(await button.evaluate(e=>e===document.activeElement),true);
+  if (width < 500) await button.tap(); else await button.click();
+  assert.equal(await button.getAttribute('aria-pressed'),'false');
+  assert.equal(await cover.getAttribute('data-saved'),'false');
+  await button.press('Enter');
+  assert.equal(await button.getAttribute('aria-pressed'),'true');
+  assert.deepEqual(await mark.evaluate(e=>e.events),[true,false,true].map(saved=>({id:'last-train-home',saved,persistent:true})));
+  await mark.evaluate(e=>e.setAttribute('disabled',''));
+  assert.equal(await button.isDisabled(),true);
+  await button.evaluate(e=>e.click());
+  assert.equal(await mark.evaluate(e=>e.events.length),3);
+  await mark.evaluate(e=>e.removeAttribute('disabled'));
+  await page.reload();
+  assert.equal(await button.getAttribute('aria-pressed'),'true');
+  assert.equal(await cover.getAttribute('data-saved'),'true');
+  await page.emulateMedia({reducedMotion:'reduce'});
+  assert.equal(await page.locator('.kb-tab').evaluate(e=>getComputedStyle(e).transitionDuration),'0s');
+  assert.equal(await button.evaluate(e=>getComputedStyle(e).transitionDuration),'0s');
+  assert.equal(await cover.locator('img').evaluate(async e=>{await e.decode();return e.naturalWidth}),700);
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+  await page.evaluate(()=>Object.defineProperty(window,'localStorage',{get(){throw new Error('blocked for test');}}));
+  await button.click();
+  assert.equal(await button.getAttribute('aria-pressed'),'false');
+  assert.equal(await mark.evaluate(e=>e.persistent),false);
+  assert.match(await page.locator('.kb-caption').textContent(),/this page only/);
+}
+module.exports = verifyBookmark;
