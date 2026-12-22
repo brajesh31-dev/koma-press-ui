@@ -258,3 +258,7 @@ Print Shipping Weight: Native bounded numeric controls, whole sheet quantity, ac
 Discount and Tax: Named native amount and rate inputs, bounded whole quantity, invalid FormData removed and explicit rounding.
 
 Budget Breakdown: Native labeled expense fields, independent remove and add, readable over-budget result, valid FormData and reduced motion.
+
+Dual Numeric Range: Native sliders and named number fields, explicit constraints, actual serialized range and reduced motion.
+
+Password Confirmation: Named native password inputs, readable checklist and errors, explicit clear, boolean-only FormData/events and no secret persistence.
