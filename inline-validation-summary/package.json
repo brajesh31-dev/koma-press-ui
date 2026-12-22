@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/koma-inline-validation-summary",
+  "version": "0.1.0",
+  "description": "Inline Validation Summary for Koma Press UI",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "inline-validation-summary"
+  },
+  "files": [
+    "index.html",
+    "inline-validation-summary.js",
+    "inline-validation-summary.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./inline-validation-summary.js",
+    "./style.css": "./inline-validation-summary.css",
+    "./demo": "./index.html"
+  }
+}
