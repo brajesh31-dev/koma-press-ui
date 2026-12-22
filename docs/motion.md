@@ -242,3 +242,7 @@ Image Histogram: Histogram bars change with actual pixel distributions and selec
 Recurrence Preview: Stamped date tiles follow the calculated occurrence sequence, never fictitious timestamps.
 
 Business Day Counter: Distribution bar reflects actual business and weekend counts.
+
+Date Range Picker: Ribbon joins actual selected dates; validity and night count follow calendar math.
+
+Schedule Overlap: Full-day timeline highlights only the genuine shared interval.
