@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-deadline-difference",
+  "version": "0.1.0",
+  "description": "Signed actual UTC deadline difference with swap and reset",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "deadline-difference"
+  },
+  "files": [
+    "index.html",
+    "deadline-difference.js",
+    "deadline-difference.css",
+    "deadline-difference.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./deadline-difference.js",
+    "./style.css": "./deadline-difference.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
