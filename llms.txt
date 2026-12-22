@@ -132,6 +132,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Budget Breakdown](budget-breakdown/README.md): Edit bounded named expenses and calculate actual spent/remaining integer cents.
 - [Dual Numeric Range](dual-numeric-range/README.md): Set actual lower/upper integer values with a minimum gap and exact FormData.
 - [Password Confirmation](password-confirmation/README.md): Compare two masked demo password entries for exact match and length without secret serialization.
+- [Consent Summary](consent-summary/README.md): Review real named required and optional demo choices before local confirmation.
+- [FormData Review](formdata-review/README.md): Review native serialized fields and repeated values, validate then export actual JSON.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
