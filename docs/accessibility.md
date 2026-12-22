@@ -234,3 +234,7 @@ Palette Extractor: Native file and maximum-color controls, visible hex/count/per
 Image Resize: Native width/height/mode inputs, clear bounds, exact output dimensions, invalid previous output preservation.
 
 Channel Inspector: Native channel radios, labeled source and output canvases, readable statistics and explicit file bounds.
+
+Image Overlay: Independent labeled native image inputs, opacity range, output dimensions and valid download.
+
+Image Histogram: Named native bins select, accessible bar buttons and exact counts/percentages with internal scroll.
