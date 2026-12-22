@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>Print Filter | Koma Press</title><link rel="stylesheet" href="print-filter.css"><script type="module" src="print-filter.js"></script></head>
+<body class="filter-demo"><main class="filter-page">
+<div class="filter-mast"><span>KOMA PRESS / PRINT ROOM</span><span>17 • FILTER CHIPS</span></div>
+<header class="filter-header"><div><p class="filter-kicker">PRINT INVENTORY / DRAWER B</p><h1>Proof <em>Index.</em></h1></div><p>Sort the drawer by subject, format, or both. Stack stamps to narrow the record.</p></header>
+<figure class="filter-art"><img src="proof-desk.webp" alt="City, forest and train comic proofs spread across a desk beneath a vermilion stamp" width="1680" height="560"><figcaption>DRAWER B / PRINT PROOFS</figcaption></figure>
+<koma-print-filter>
+<div class="filter-toolbar">
+<fieldset><legend>Subject</legend><button type="button" data-filter="subject:city" aria-pressed="false" disabled>City</button><button type="button" data-filter="subject:nature" aria-pressed="false" disabled>Nature</button><button type="button" data-filter="subject:travel" aria-pressed="false" disabled>Travel</button></fieldset>
+<fieldset><legend>Format</legend><button type="button" data-filter="format:strip" aria-pressed="false" disabled>Strip</button><button type="button" data-filter="format:folio" aria-pressed="false" disabled>Folio</button></fieldset>
+<button type="button" data-filter-clear disabled>Clear filters</button>
+</div>
+<p class="filter-count" role="status" data-filter-count>6 of 6 prints</p>
+<ul class="filter-prints" aria-label="Matching prints">
+<li data-print="subject:city format:folio"><span>B-01 / CITY • FOLIO</span><h2>Rooftop Index</h2><p>Tiles, tanks and skyline silhouettes.</p></li>
+<li data-print="subject:city format:strip"><span>B-02 / CITY • STRIP</span><h2>Last Train Home</h2><p>Four frames above the evening streets.</p></li>
+<li data-print="subject:nature format:strip"><span>B-03 / NATURE • STRIP</span><h2>Field Notes</h2><p>Small things found at the riverbank.</p></li>
+<li data-print="subject:nature format:folio"><span>B-04 / NATURE • FOLIO</span><h2>Cedar Guide</h2><p>A foldout study of an old forest.</p></li>
+<li data-print="subject:travel format:folio"><span>B-05 / TRAVEL • FOLIO</span><h2>The Night Route</h2><p>Slow stations on a long journey.</p></li>
+<li data-print="subject:city format:folio"><span>B-06 / CITY • FOLIO</span><h2>Rain at Noon</h2><p>Paper umbrellas on market day.</p></li>
+</ul>
+<div class="filter-empty" data-filter-empty hidden><strong>Nothing in this drawer.</strong><p>Clear a stamp or try a different combination.</p></div>
+</koma-print-filter>
+</main></body></html>
