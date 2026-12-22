@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-100 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+102 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -147,6 +147,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Margin Annotation | Attach editable local notes to exact passage IDs | [Open](./margin-annotation/index.html) | [Folder](./margin-annotation) |
 | Press Stopwatch | Time actual elapsed runs, capture laps and split times with pause, resume and reset | [Open](./press-stopwatch/index.html) | [Folder](./press-stopwatch) |
 | Signature Allocation | Transfer whole paper signatures across three piles while conserving the total | [Open](./signature-allocation/index.html) | [Folder](./signature-allocation) |
+| Press Audio Transport | Play, pause, seek and skip a locally generated audio recording | [Open](./press-audio-transport/index.html) | [Folder](./press-audio-transport) |
+| Paper Measure | Convert real print length across mm, cm, inches and points | [Open](./paper-measure/index.html) | [Folder](./paper-measure) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -254,6 +256,8 @@ npm pack ./animation-timeline
 npm pack ./margin-annotation
 npm pack ./press-stopwatch
 npm pack ./signature-allocation
+npm pack ./press-audio-transport
+npm pack ./paper-measure
 npm pack
 ```
 
