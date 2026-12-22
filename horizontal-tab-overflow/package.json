@@ -1,0 +1,25 @@
+{
+  "name": "@brajesh31-dev/koma-horizontal-tab-overflow",
+  "version": "0.1.0",
+  "description": "Horizontal Tab Overflow for Koma Press UI",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "files": [
+    "index.html",
+    "horizontal-tab-overflow.js",
+    "horizontal-tab-overflow.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./horizontal-tab-overflow.js",
+    "./style.css": "./horizontal-tab-overflow.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs --pack"
+  }
+}
