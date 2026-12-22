@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 12 adds Notation Pairs, Proof Lanes, Proof Row Select, Proof Cell Edit, Ledger Widths, Proof Row Details, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 11 adds seven independent controls: Press Slot Grid, Image Inspector, Crop Window, Turn Negative, Press Compression, Export Filename, and Attachment Sequence, each with dedicated original WebP artwork.
 
 - Batch 10 adds seven independent controls: Subtitle Cue Sheet, Press Clock, Press Duration, Dispatch Time Zone, Press Weekdays, Imprint Month, and Edition Week, each with dedicated original WebP artwork.
