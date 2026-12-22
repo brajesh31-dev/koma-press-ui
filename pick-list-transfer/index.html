@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pick List Transfer · Koma Press UI</title>
+  <link rel="stylesheet" href="./pick-list-transfer.css">
+</head>
+<body class="koma-pick-page">
+<main class="koma-pick-workbench">
+  <header class="koma-pick-mast"><span>KOMA PRESS / SELECTION</span><span>BENCH 045</span></header>
+  <div class="koma-pick-lead"><div><p class="koma-pick-kicker">THE INTAKE TRAYS</p><h1>Pick List <em>Transfer.</em></h1></div><p>Check the proofs you want, then move them to the dispatch tray. Send any slip back before previewing the pick list.</p></div>
+  <figure class="koma-pick-plate"><img src="./slip-trays.webp" width="1350" height="450" alt="" decoding="async"><figcaption>FIG. 45 / THE PROOF SLIP HANDOFF</figcaption></figure>
+  <form id="koma-pick-form">
+    <koma-pick-list-transfer name="proof"></koma-pick-list-transfer>
+    <div class="koma-pick-form-actions">
+      <button type="submit">Preview pick list</button>
+      <button type="reset">Reset sample</button>
+      <span>Local preview only.</span>
+    </div>
+    <output class="koma-pick-output" aria-live="polite"><strong>FORM VALUES</strong> <span>No preview yet.</span></output>
+  </form>
+</main>
+<script type="module">
+  import "./pick-list-transfer.js";
+  const form = document.querySelector("#koma-pick-form");
+  form.querySelector("koma-pick-list-transfer").configure([
+    {value:"cover",label:"Cover plate",description:"Heavy cover stock"},
+    {value:"chapter",label:"Chapter proof",description:"First ink pass"},
+    {value:"foldout",label:"Foldout map",description:"Gatefold layout"},
+    {value:"errata",label:"Errata slip",description:"Corrections to review"},
+    {value:"colophon",label:"Colophon card",description:"Imprint and credits"}
+  ],["chapter"]);
+  const outcome = form.querySelector("output span");
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    outcome.textContent = JSON.stringify(new FormData(form).getAll("proof"));
+  });
+  form.addEventListener("reset", () => {outcome.textContent = "No preview yet.";});
+</script>
+</body>
+</html>
