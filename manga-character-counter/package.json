@@ -1,0 +1,21 @@
+{
+  "name": "@brajesh31-dev/koma-manga-character-counter",
+  "version": "0.1.0",
+  "description": "Manga editorial textarea with live character, word, and sentence counts",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "manga-character-counter"
+  },
+  "files": ["index.html", "manga-character-counter.js", "manga-character-counter.css", "proof-desk.webp", "README.md", "LICENSE", "NOTICE.md", "verify.cjs"],
+  "exports": {
+    ".": "./manga-character-counter.js",
+    "./style.css": "./manga-character-counter.css",
+    "./demo": "./index.html"
+  },
+  "scripts": { "test": "node verify.cjs" },
+  "publishConfig": { "access": "public" }
+}
