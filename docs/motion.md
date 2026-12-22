@@ -350,3 +350,7 @@ Text Emphasis Editor: Preview updates immediately; no decorative motion.
 Code Wrap Preview: Text reflows directly without nonessential motion.
 
 Manifest Index Export: Search and preview update in place with no decorative motion.
+
+Keyboard Shortcut Finder: Results update in place without nonessential motion.
+
+Shortcut Recorder: Recorder state updates immediately; no decorative motion.
