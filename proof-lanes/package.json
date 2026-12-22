@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/koma-proof-lanes",
+  "version": "0.1.0",
+  "description": "Local print-proof Kanban with ordered status, capacity limits and undo",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "proof-lanes.js",
+    "proof-lanes.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./proof-lanes.js",
+    "./style.css": "./proof-lanes.css",
+    "./demo": "./index.html"
+  }
+}
