@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Margin Meter · Koma Press</title>
+<link rel="stylesheet" href="margin-meter.css">
+<script type="module" src="margin-meter.js"></script>
+</head>
+<body>
+<main class="meter-sheet">
+  <figure class="meter-art"><img src="manuscript-bench.webp" width="680" height="907" alt="A letterer works beside a vermilion ruler on a manga manuscript."><figcaption>KOMA PRESS <span>PROOF ROOM / 38</span></figcaption></figure>
+  <div class="meter-desk">
+    <h1>Margin <em>meter.</em></h1>
+    <form>
+      <koma-margin-meter>
+        <div class="meter-label">
+          <label for="writing-margin">Side margins</label>
+          <output for="writing-margin">24 px</output>
+        </div>
+        <input id="writing-margin" type="range" name="margin" min="0" max="48" step="1" value="24" aria-describedby="margin-limits">
+        <div class="meter-limits" id="margin-limits"><span>0 px</span><span>48 px</span></div>
+        <section class="meter-preview" data-preview aria-label="Writing space preview">
+          <div class="meter-copy">
+            <h2>Scene 04</h2>
+            <p>The water catches the lights from the station. A ferry bell sounds twice.</p>
+            <p>Wait until the last light goes out before you turn the page.</p>
+          </div>
+        </section>
+        <button type="reset">Reset margins</button>
+      </koma-margin-meter>
+    </form>
+  </div>
+</main>
+</body>
+</html>
