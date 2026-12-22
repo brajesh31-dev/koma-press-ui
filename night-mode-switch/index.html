@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Night Mode Switch · Koma Press</title>
+  <link rel="stylesheet" href="./night-mode-switch.css">
+  <script type="module" src="./night-mode-switch.js"></script>
+</head>
+<body class="nm-demo">
+  <main class="night-mode-switch" data-night-mode-switch data-storage-key="koma-press-reading-room-theme">
+    <header><span>KOMA PRESS / READING ROOM</span><span>24 / NIGHT EDITION</span></header>
+    <article class="reading-room" aria-labelledby="night-title">
+      <div class="copy">
+        <p class="plate">THE LAST TRAM</p>
+        <h1 id="night-title">Night Mode<br>Switch<span>.</span></h1>
+        <p>At the end of the line, the driver cut the cabin lights. Across the rooftops, the moon lit the rails.</p>
+        <label hidden>
+          <span>Night mode</span>
+          <input type="checkbox" role="switch" data-night-mode-control>
+          <span class="track" aria-hidden="true"></span>
+        </label>
+        <div class="nm-settings"><small data-night-mode-status role="status"></small><button type="button" data-night-mode-reset hidden>Follow device</button></div>
+      </div>
+      <figure><img src="./last-tram.webp" width="1050" height="700" alt="Ink illustration of moonlit rooftops beside a tram line"><figcaption>THE LAST TRAM · CHAPTER 01</figcaption></figure>
+    </article>
+  </main>
+</body>
+</html>
