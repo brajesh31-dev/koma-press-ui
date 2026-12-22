@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 41 adds Duplicate List Checker, Character Category Inspector, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 40 adds Text Find/Replace, Multi-step Undo/Redo, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 39 adds JSON Validator, Delimiter Sniffer, with dedicated original artwork, real behavior and local package verification.
