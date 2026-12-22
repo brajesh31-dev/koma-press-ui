@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-proof-selection-limit",
+  "version": "0.1.0",
+  "description": "Native bounded multi-selection with quota, actual FormData and explicit local review",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "proof-selection-limit"
+  },
+  "files": [
+    "index.html",
+    "proof-selection-limit.js",
+    "proof-selection-limit.css",
+    "proof-selection-limit.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./proof-selection-limit.js",
+    "./style.css": "./proof-selection-limit.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
