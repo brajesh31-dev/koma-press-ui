@@ -1,0 +1,1 @@
+Printer Ledger is original generated manga-inspired artwork made for this component. No existing illustration, trademark, franchise character, CDN asset or audio is included. MIT applies to the component code.
