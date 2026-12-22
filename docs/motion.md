@@ -302,3 +302,7 @@ Delimiter Sniffer: Candidate rows fade briefly on new evidence; reduced motion d
 Text Find/Replace: Selection highlights actual match; no decorative motion.
 
 Multi-step Undo/Redo: History state indicator updates with every transition; reduced motion disables transitions.
+
+Duplicate List Checker: Matched rows fade briefly after changes; reduced motion removes animation.
+
+Character Category Inspector: Selected cluster proof changes on input; no animation necessary.
