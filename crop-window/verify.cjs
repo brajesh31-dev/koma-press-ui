@@ -30,6 +30,11 @@ async function verify(page,base,width,art=true){
  const image=page.locator('[data-source]');
  await image.evaluate(async e=>await e.decode());
  const initialURL=await image.getAttribute('src');
+ // A mismatched image MIME type cannot attach SVG/HTML bytes to the visible preview.
+ await file.setInputFiles({name:'mismatch.png',mimeType:'image/png',buffer:Buffer.from('<svg xmlns="http://www.w3.org/2000/svg"><text>not a PNG</text></svg>')});
+ await page.getByRole('status').filter({hasText:'File signature does not match'}).waitFor();
+ assert.equal(await image.getAttribute('src'),initialURL);
+ assert.equal(await image.evaluate(async e=>{const b=await(await fetch(e.src)).blob();return b.type}),'image/png');
  const coords=async()=>page.locator('[data-box]').evaluateAll(items=>items.map(input=>input.valueAsNumber));
  assert.deepEqual(await coords(),[0,0,20,12]);
  const stage=page.locator('[data-stage]');
