@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-ink-calendar-grid",
+  "version": "0.1.0",
+  "description": "Manga print-register calendar grid with accessible single-date selection and native form value",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "ink-calendar-grid.js",
+    "ink-calendar-grid.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./ink-calendar-grid.js",
+    "./style.css": "./ink-calendar-grid.css",
+    "./demo": "./index.html"
+  }
+}
