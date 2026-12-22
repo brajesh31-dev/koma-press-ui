@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>Sealed Password | Koma Press</title><link rel="stylesheet" href="sealed-password.css"><script type="module" src="sealed-password.js"></script></head>
+<body class="sealed-demo"><main class="sealed-page">
+<header class="sealed-mast"><span>KOMA PRESS / NIGHT MAIL</span><span>11 • PASSWORD FIELD</span></header>
+<div class="sealed-hero"><img src="night-mail.webp" alt="A courier presses vermilion wax onto an envelope aboard a rainy night train" width="1440" height="960"></div>
+<div class="sealed-sheet">
+<div class="sealed-title"><div class="sealed-kicker"><span>11</span> PRIVATE CORRESPONDENCE</div><h1>Under <em>seal.</em></h1><p>Lift the seal to check what you typed. Press it again to put the dots back.</p></div>
+<form class="sealed-form" autocomplete="off">
+<koma-sealed-password minimum="12">
+<label for="sealed-passphrase">Demo passphrase</label>
+<div class="sealed-field">
+<input id="sealed-passphrase" type="password" name="passphrase" required autocomplete="new-password" spellcheck="false" autocapitalize="none" aria-describedby="sealed-rule" placeholder="Enter a sample phrase">
+<button data-seal-toggle type="button" disabled aria-label="Show passphrase" aria-pressed="false" aria-controls="sealed-passphrase"><span class="seal-wax" aria-hidden="true"></span><span data-seal-action aria-hidden="true">Unseal</span></button>
+</div>
+<div class="sealed-meta" id="sealed-rule"><span data-seal-rule>At least 12 characters</span><span data-seal-count>0 characters</span></div>
+</koma-sealed-password>
+<button class="sealed-check" type="button" data-seal-check disabled>Check length <span aria-hidden="true">↗</span></button>
+<p class="sealed-status" role="status"></p>
+</form>
+</div><p class="sealed-footer">DEMO ONLY / Use a sample phrase. Nothing is saved or sent.</p>
+</main></body></html>
