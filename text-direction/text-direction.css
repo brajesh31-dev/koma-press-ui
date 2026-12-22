@@ -1,0 +1,25 @@
+.text-direction-demo{margin:0;min-height:100vh;background:#f5ecd8 radial-gradient(#3c211221 .65px,transparent .75px) 0 0/5px 5px;color:#221d18;color-scheme:light;font:1rem/1.45 system-ui,sans-serif}
+.direction-page{width:min(100% - 28px,960px);margin:0 auto;padding-block:20px 26px}
+.direction-page *{box-sizing:border-box}
+.direction-page .mast{border-top:3px solid #221d18;border-bottom:1px solid #221d18;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 12px;padding:8px 0;font:700 .75rem/1.4 ui-monospace,monospace;letter-spacing:.12em}
+.direction-page .mast strong{color:#a72c22}
+.direction-page .intro{display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;gap:6px 12px;padding-block:14px 15px}
+.direction-page h1{margin:0;font:italic 900 clamp(2.6rem,8vw,5.8rem)/.95 Georgia,serif;letter-spacing:-.065em}
+.direction-page .intro p{margin:0;max-width:27ch}
+koma-text-direction{--dir-ink:#221d18;--dir-paper:#fdf1db;--dir-red:#a72c22;--dir-rule:#8f7763;display:block;border:2px solid var(--dir-ink);box-shadow:4px 4px var(--dir-ink);background:var(--dir-paper);color:var(--dir-ink)}
+koma-text-direction *{box-sizing:border-box}
+koma-text-direction .banner{display:block;width:100%;height:clamp(110px,23vw,215px);object-fit:cover;object-position:center 51%}
+koma-text-direction form{display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;padding:8px 9px;border-block:2px solid var(--dir-ink)}
+koma-text-direction fieldset{min-inline-size:0;margin:0;padding:0;border:0;display:flex;flex-wrap:wrap;gap:3px 5px}
+koma-text-direction legend{color:var(--dir-red);padding:0 0 4px;font:800 .72rem ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em}
+koma-text-direction label{display:inline-flex;gap:4px;align-items:center;min-height:42px;padding:4px 6px;border:1px solid transparent;font:700 .78rem/1.2 system-ui,sans-serif;cursor:pointer;background:#fff7e9}
+koma-text-direction label:has(:checked){border-color:var(--dir-red);box-shadow:1px 1px var(--dir-red);color:var(--dir-red)}
+koma-text-direction input{margin:0;inline-size:16px;block-size:16px;accent-color:var(--dir-red)}
+koma-text-direction button{min-height:42px;padding:0 8px;border:1px solid var(--dir-ink);background:var(--dir-paper);color:var(--dir-ink);font:700 .76rem system-ui,sans-serif;cursor:pointer;transition:background-color 145ms ease,color 145ms ease}
+koma-text-direction button:hover:not(:disabled){background:var(--dir-ink);color:var(--dir-paper)}
+koma-text-direction :focus-visible{outline:2px solid var(--dir-red);outline-offset:2px}
+koma-text-direction .preview{padding:9px clamp(9px,2.5vw,23px) 8px}
+koma-text-direction h2{margin:0;font:italic 800 clamp(1.2rem,3.2vw,1.85rem) Georgia,serif}
+koma-text-direction .sample{margin:7px 0 0;padding:8px 10px;border:1px solid var(--dir-rule);border-inline-start:4px solid var(--dir-red);background:#fff7e3;text-align:start;font:clamp(1rem,2.35vw,1.28rem)/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
+koma-text-direction .direction-status{margin:0;padding:5px clamp(9px,2.5vw,23px) 9px;color:#784131;font:700 11px/1.4 ui-monospace,monospace}
+@media(prefers-reduced-motion:reduce){koma-text-direction button{transition:none}}
