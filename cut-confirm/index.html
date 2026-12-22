@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cut Confirm · Koma Press</title><link rel="stylesheet" href="cut-confirm.css"><script type="module" src="cut-confirm.js"></script></head>
+<body class="cut-demo">
+<main class="trim-bench">
+<header class="cut-head"><p><span>KOMA PRESS / BINDERY</span><span>FIELD NOTES / 018</span></p><h1>On the <em>cutting table.</em></h1></header>
+<koma-cut-confirm>
+  <figure class="cut-scene"><img src="trim-bench.webp" width="1280" height="853" alt=""><figcaption>FIG. 18 <span>ONE CUT AT A TIME.</span></figcaption></figure>
+  <div class="cut-rack">
+    <div class="cut-rack-head"><h2 data-empty-focus tabindex="-1">Draft stack</h2><span data-count>3 drafts</span></div>
+    <p data-empty hidden>No drafts on the table. Undo to restore the last cut.</p>
+    <ul data-stack aria-label="Local drafts">
+      <li data-draft="01"><span class="cut-number">01</span><span class="cut-title" data-title>Maple bridge</span><button data-cut type="button" aria-label="Remove Maple bridge draft">Remove</button></li>
+      <li data-draft="02"><span class="cut-number">02</span><span class="cut-title" data-title>First snowfall</span><button data-cut type="button" aria-label="Remove First snowfall draft">Remove</button></li>
+      <li data-draft="03"><span class="cut-number">03</span><span class="cut-title" data-title>Lantern crossing</span><button data-cut type="button" aria-label="Remove Lantern crossing draft">Remove</button></li>
+    </ul>
+    <div class="cut-undo"><p role="status" data-status>Practice stack only. Nothing is sent or saved.</p><button type="button" data-undo hidden>Undo cut</button></div>
+  </div>
+
+  <dialog aria-labelledby="cut-dialog-title" aria-describedby="cut-dialog-detail" data-confirm>
+    <div class="cut-dialog-paper">
+      <p class="cut-dialog-flag" aria-hidden="true">BINDERY / LOCAL DRAFT</p>
+      <img src="trim-bench.webp" width="1280" height="853" alt="">
+      <div class="cut-line" aria-hidden="true"></div>
+      <div class="cut-dialog-body">
+        <h2 id="cut-dialog-title">Remove this draft?</h2>
+        <p id="cut-dialog-detail">Remove <strong data-confirm-title></strong> from this practice stack? You can undo the cut.</p>
+        <div class="cut-dialog-actions"><button type="button" data-cancel autofocus>Cancel</button><button type="button" data-accept>Remove draft</button></div>
+      </div>
+    </div>
+  </dialog>
+</koma-cut-confirm>
+</main>
+</body>
+</html>
