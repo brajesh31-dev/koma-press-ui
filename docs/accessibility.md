@@ -194,3 +194,7 @@ Chapter Snap: Keyboard, scroll snap, retained focus, reduced motion.
 Animation Timeline: Native slider, announced value, explicit play, reduced-motion default paused.
 
 Margin Annotation: Native radios, textarea, validation, exact FormData and focus restoration.
+
+Press Stopwatch: Native buttons, timer readout, clear status and reduced-motion clock hand.
+
+Signature Allocation: Native select and number controls, explicit integer validation, exact FormData and focus.
