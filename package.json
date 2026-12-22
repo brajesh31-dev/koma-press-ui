@@ -134,6 +134,8 @@
     "image-histogram",
     "recurrence-preview",
     "business-day-counter",
+    "date-range-picker",
+    "schedule-overlap",
     "docs",
     "README.md",
     "LICENSE",
