@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 49 adds Letter Spacing Proof, Line Height Proof, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 48 adds Collapsible Aside, Reading Focus Mode, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 47 adds Sticky Action Header, Nested Mega Menu, with dedicated original artwork, real behavior and local package verification.
