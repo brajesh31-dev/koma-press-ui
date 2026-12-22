@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-166 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+168 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -213,6 +213,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Keyboard Focus Order Inspector | Actual bounded keyboard Tab focus audit recording control names and missing items | [Open](./keyboard-focus-order-inspector/index.html) | [Folder](./keyboard-focus-order-inspector) |
 | Sticky Action Header | Real sticky actions and scroll-driven active station with per-station review state | [Open](./sticky-action-header/index.html) | [Folder](./sticky-action-header) |
 | Nested Mega Menu | Nested category disclosure navigation with actual selected details and hierarchical Escape | [Open](./nested-mega-menu/index.html) | [Folder](./nested-mega-menu) |
+| Collapsible Aside | Actual responsive nonmodal collapsible aside and reference action state | [Open](./collapsible-aside/index.html) | [Folder](./collapsible-aside) |
+| Reading Focus Mode | Actual focus reading layout preserves paragraph position and selected article text | [Open](./reading-focus-mode/index.html) | [Folder](./reading-focus-mode) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -386,6 +388,8 @@ npm pack ./dismissible-banner
 npm pack ./keyboard-focus-order-inspector
 npm pack ./sticky-action-header
 npm pack ./nested-mega-menu
+npm pack ./collapsible-aside
+npm pack ./reading-focus-mode
 npm pack
 ```
 
