@@ -184,6 +184,8 @@
     "line-height-proof",
     "indentation-proof",
     "hyphenation-proof",
+    "font-family-proof",
+    "text-emphasis-editor",
     "docs",
     "README.md",
     "LICENSE",
