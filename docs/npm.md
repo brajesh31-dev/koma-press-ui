@@ -143,6 +143,8 @@ npm pack ./panel-cut
 | [percentage-calculator](../percentage-calculator/README.md) | `npm i @brajesh31-dev/koma-percentage-calculator` |
 | [aspect-ratio-calculator](../aspect-ratio-calculator/README.md) | `npm i @brajesh31-dev/koma-aspect-ratio-calculator` |
 | [print-shipping-weight](../print-shipping-weight/README.md) | `npm i @brajesh31-dev/koma-print-shipping-weight` |
+| [discount-tax-calculator](../discount-tax-calculator/README.md) | `npm i @brajesh31-dev/koma-discount-tax-calculator` |
+| [budget-breakdown](../budget-breakdown/README.md) | `npm i @brajesh31-dev/koma-budget-breakdown` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
