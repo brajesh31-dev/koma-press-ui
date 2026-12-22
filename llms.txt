@@ -14,6 +14,12 @@ Original manga-inspired, dependency-free interactive controls.
 - [Drop Proof](drop-proof/README.md): Local file intake with decode validation, preview, remove and re-add.
 - [Edition Select](edition-select/README.md): Illustrated print edition radio choice, disabled option and reset.
 - [Reading Progress](reading-progress/README.md): Actual scroll-position progress and jump controls.
+- [Trail Breadcrumb](trail-breadcrumb/README.md): Semantic breadcrumb, actual fragments and responsive middle-path disclosure.
+- [Ledger Sort](ledger-sort/README.md): Stable native table sorting by numeric and text columns.
+- [Print Filter](print-filter/README.md): Multi-select filter chips, real result sets and counts.
+- [Cut Confirm](cut-confirm/README.md): Native confirmation dialog with actual draft removal and exact Undo.
+- [Calendar Ticket](calendar-ticket/README.md): Validated native date range and calculated inclusive day count.
+- [Panel Order](panel-order/README.md): Pointer or keyboard reorder with Undo and actual form value.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [License](LICENSE) and [Notice](NOTICE.md)
