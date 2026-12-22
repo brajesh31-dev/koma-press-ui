@@ -1,0 +1,4 @@
+# Speech Note
+A real short-note input set directly inside an original manga speech balloon. Editing grows/shrinks the bubble and updates an exact grapheme count (Unicode code-point fallback when Intl.Segmenter is unavailable). Exceeding the configured limit disables proofing without silently deleting input. A valid commit sets a readonly proof and dispatches a bubbling `koma-note` event only when the text changes. No submission or persistence is performed. Clear is reversible until the next edit; Edit restores the input with text intact. Native FormData carries the exact draft. The CSS stamp is skipped when reduced motion is enabled.
+
+Import `speech-note.js` and `speech-note.css`; use the demo's accessible form markup. `value` reads/writes draft text; `proof` reads last committed text; `commit()` returns false if the draft is invalid. Default 140-character limit.
