@@ -56,8 +56,20 @@ Original manga-inspired, dependency-free interactive controls.
 - [Channel Preferences](channel-preferences/README.md): Independent native channel checkboxes and actual form values.
 - [Reference URL](reference-url/README.md): Native HTTP/HTTPS-only URL validation and exact local preview.
 - [Export Split Button](export-split-button/README.md): Actual local text or JSON download with accurate object URL lifecycle.
+- [Manga Glossary](manga-glossary/README.md): Semantic searchable glossary with actual terms and alphabetical jump links.
+- [Ink Progress Steps](ink-progress-steps/README.md): Real controlled step statuses, optional skipping and exact advance/Undo.
+- [Proof Checklist](proof-checklist/README.md): Native checklist with indeterminate master and disabled item handling.
+- [Offset Grid](offset-grid/README.md): Real responsive column preference with bounded available choices.
+- [Ink Calendar Grid](ink-calendar-grid/README.md): Actual date grid with month/year navigation and unavailable dates.
+- [Form Draft Save](form-draft-save/README.md): Consent-based real browser draft save, restore and clear.
+- [Input Mask](input-mask/README.md): Actual leading-zero fictional reference formatting and unmasked form value.
+- [Ink Color Input](ink-color-input/README.md): Native color input synchronized with validated editable hex and proof preview.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
+- [Integration](docs/integration.md)
+- [Architecture](docs/architecture.md)
+- [Package guide](docs/npm.md)
+- [Roadmap](docs/roadmap.md)
 - [License](LICENSE) and [Notice](NOTICE.md)
 Registry packages are not yet published.
