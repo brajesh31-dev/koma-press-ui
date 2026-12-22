@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>Press Duration | Koma Press</title><link rel="stylesheet" href="press-duration.css"><script type="module" src="press-duration.js"></script></head>
+<body class="press-duration-demo"><main class="duration-page">
+<header class="duration-mast"><span>KOMA PRESS / PRESS SCHEDULE</span><span>75 • DURATION INPUT</span></header>
+<figure class="duration-art"><img src="shift-clock.webp" alt="A print worker records the run length beside a clock on the press floor" width="1248" height="832"><figcaption>TIME SHEET / PRESS NO. 02</figcaption></figure>
+<div class="duration-sheet">
+<div class="duration-heading"><span>RESERVE A BLOCK</span><h1>Press <em>duration.</em></h1><p>Set a block in hours and minutes. The form records the total as one whole-minute value.</p></div>
+<form class="duration-form">
+<koma-press-duration min="15" max="720">
+<fieldset><legend>Duration</legend>
+<div class="duration-fields">
+<label for="duration-hours">Hours<input id="duration-hours" type="number" min="0" max="12" step="1" value="1" required inputmode="numeric" data-duration-hours aria-describedby="duration-constraint"></label>
+<span class="duration-sep" aria-hidden="true">:</span>
+<label for="duration-minutes">Minutes<input id="duration-minutes" type="number" min="0" max="59" step="1" value="45" required inputmode="numeric" data-duration-minutes aria-describedby="duration-constraint"></label>
+</div>
+<p class="duration-rule" id="duration-constraint">15 to 720 total minutes.</p>
+</fieldset>
+<input type="hidden" name="pressMinutes" data-duration-value disabled>
+<p class="duration-proof" data-duration-output role="status">105 total minutes</p>
+</koma-press-duration>
+<div class="duration-actions"><button type="submit" disabled>Check form value</button><button type="reset">Reset</button></div>
+<p class="duration-demo-status" role="status"></p>
+</form>
+</div>
+<p class="duration-note">LOCAL PROOF / No reservation is placed.</p>
+</main></body></html>
