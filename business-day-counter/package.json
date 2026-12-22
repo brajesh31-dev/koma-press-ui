@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-business-day-counter",
+  "version": "0.1.0",
+  "description": "Count actual Monday\u2013Friday Gregorian days between calendar dates",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "business-day-counter"
+  },
+  "files": [
+    "index.html",
+    "business-day-counter.js",
+    "business-day-counter.css",
+    "business-day-counter.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./business-day-counter.js",
+    "./style.css": "./business-day-counter.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
