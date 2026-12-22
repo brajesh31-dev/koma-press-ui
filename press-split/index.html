@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Press Split · Koma Press</title>
+<link rel="stylesheet" href="./press-split.css">
+<script src="./press-split.js" defer></script>
+</head>
+<body>
+<main>
+<header class="mast"><strong>KOMA PRESS</strong><span>LAYOUT DESK</span></header>
+<div class="intro"><h1>Press Split</h1><p>Make room for notes or the proof.</p></div>
+<div class="desk">
+  <aside id="proof-notes" aria-labelledby="notes-title">
+    <h2 id="notes-title">Proof notes</h2>
+    <dl><dt>Stock</dt><dd>Warm cream</dd><dt>Pass 1</dt><dd>Carbon black</dd><dt>Pass 2</dt><dd>Vermilion</dd></dl>
+  </aside>
+  <div class="divider" role="separator" tabindex="0" aria-orientation="vertical" aria-labelledby="notes-title" aria-describedby="split-help" aria-controls="proof-notes" aria-valuemin="25" aria-valuemax="65" aria-valuenow="36"></div>
+  <figure>
+    <img src="./night-courier.webp" alt="A bicycle courier passing brick shops and a red lantern">
+    <figcaption>Night Courier</figcaption>
+  </figure>
+</div>
+<div class="controls"><output aria-live="off" aria-label="Notes width">36%</output><button type="button" id="reset">Reset width</button></div>
+<p class="help" id="split-help">Drag the divider or focus it and use ← / →. Home and End set the width limits.</p>
+</main>
+</body>
+</html>
