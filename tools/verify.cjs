@@ -62,6 +62,7 @@ try {
  await page.emulateMedia({reducedMotion:'reduce'});assert.equal(await page.locator('.stamp').evaluate(e=>getComputedStyle(e).animationName),'none');
  assert.deepEqual(errors,[]);
  await require("../paper-bookmark/verify.cjs")(page,base,width);
+ await require("../chapter-pagination/verify.cjs")(page,base,width);
  assert.deepEqual(errors,[]);
  await context.close();
  }
