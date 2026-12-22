@@ -185,6 +185,8 @@ npm pack ./panel-cut
 | [reading-focus-mode](../reading-focus-mode/README.md) | `npm i @brajesh31-dev/koma-reading-focus-mode` |
 | [letter-spacing-proof](../letter-spacing-proof/README.md) | `npm i @brajesh31-dev/koma-letter-spacing-proof` |
 | [line-height-proof](../line-height-proof/README.md) | `npm i @brajesh31-dev/koma-line-height-proof` |
+| [indentation-proof](../indentation-proof/README.md) | `npm i @brajesh31-dev/koma-indentation-proof` |
+| [hyphenation-proof](../hyphenation-proof/README.md) | `npm i @brajesh31-dev/koma-hyphenation-proof` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
