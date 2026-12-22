@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cascading Select · Koma Press</title>
+<link rel="stylesheet" href="cascading-select.css">
+<script type="module" src="cascading-select.js"></script>
+</head>
+<body>
+<main class="imprint-sheet">
+  <figure class="imprint-art"><img src="imprint-bookshop.webp" width="1024" height="1536" alt="A bookseller carries a comic through tall shelves of manga."><figcaption>KOMA PRESS <span>CATALOGUE / 71</span></figcaption></figure>
+  <section class="imprint-desk">
+    <header><h1>Series <em>finder.</em></h1><p>Choose an imprint to open its fictional catalogue.</p></header>
+    <form aria-label="Catalogue choices">
+      <koma-cascading-select>
+        <label for="catalogue-imprint">Imprint</label>
+        <select id="catalogue-imprint" name="imprint" data-imprint required>
+          <option value="">Choose an imprint</option>
+          <option value="paper-lantern">Paper Lantern</option>
+          <option value="tidal-ink">Tidal Ink</option>
+          <option value="night-platform">Night Platform</option>
+        </select>
+        <label for="catalogue-series">Series</label>
+        <select id="catalogue-series" name="series" data-series required disabled>
+          <option value="">Choose a series</option>
+        </select>
+        <template data-series-options>
+          <option data-imprint="paper-lantern" value="the-roof-garden">The Roof Garden</option>
+          <option data-imprint="paper-lantern" value="paper-birds-at-dawn">Paper Birds at Dawn</option>
+          <option data-imprint="tidal-ink" value="the-salt-library">The Salt Library</option>
+          <option data-imprint="tidal-ink" value="ferry-at-first-light">Ferry at First Light</option>
+          <option data-imprint="night-platform" value="signal-after-midnight">Signal After Midnight</option>
+          <option data-imprint="night-platform" value="window-seat">Window Seat</option>
+        </template>
+        <div class="imprint-ticket">
+          <p data-status role="status">Choose an imprint to see its series.</p>
+        </div>
+        <button type="reset">Clear choices</button>
+      </koma-cascading-select>
+    </form>
+  </section>
+</main>
+</body>
+</html>
