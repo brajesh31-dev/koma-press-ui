@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-signature-allocation",
+  "version": "0.1.0",
+  "description": "Bounded whole-number transfers that conserve a fixed signature total",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "signature-allocation"
+  },
+  "files": [
+    "index.html",
+    "signature-allocation.js",
+    "signature-allocation.css",
+    "signature-allocation.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./signature-allocation.js",
+    "./style.css": "./signature-allocation.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
