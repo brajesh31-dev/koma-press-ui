@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-batch-digest-queue",
+  "version": "0.1.0",
+  "description": "Sequential local SHA-256 queue with cancellation and actual results",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "batch-digest-queue"
+  },
+  "files": [
+    "index.html",
+    "batch-digest-queue.js",
+    "batch-digest-queue.css",
+    "batch-digest-queue.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./batch-digest-queue.js",
+    "./style.css": "./batch-digest-queue.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
