@@ -149,6 +149,8 @@ npm pack ./panel-cut
 | [password-confirmation](../password-confirmation/README.md) | `npm i @brajesh31-dev/koma-password-confirmation` |
 | [consent-summary](../consent-summary/README.md) | `npm i @brajesh31-dev/koma-consent-summary` |
 | [formdata-review](../formdata-review/README.md) | `npm i @brajesh31-dev/koma-formdata-review` |
+| [dirty-state-guard](../dirty-state-guard/README.md) | `npm i @brajesh31-dev/koma-dirty-state-guard` |
+| [proof-selection-limit](../proof-selection-limit/README.md) | `npm i @brajesh31-dev/koma-proof-selection-limit` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
