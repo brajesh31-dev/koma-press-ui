@@ -226,3 +226,7 @@ Metadata-Clean Copy: Proof and byte counts update only after actual successful e
 Batch Digest Queue: Completed-file progress and queue results update on each actual native digest.
 
 Image Matte: Paper-stock color changes redraw the actual alpha-composited canvas.
+
+Pixel Sampler: Loupe crosshair tracks selected real coordinate without changing image data.
+
+Palette Extractor: Palette swatches are calculated from actual sampled pixel bins and update when maximum group count changes.
