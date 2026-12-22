@@ -1,0 +1,35 @@
+.export-filename-page{margin:0;background:#eadcc1;color:#251810;font:15px/1.45 system-ui,sans-serif}
+.export-filename-board{--file-ink:#251810;--file-red:#a02b20;--file-paper:#fff3d9;max-width:1030px;margin:auto;padding:clamp(13px,3.2vw,32px);background:var(--file-paper);border-inline:1px solid #a2896d}
+.export-filename-board *,koma-export-filename *{box-sizing:border-box}
+.export-filename-mast,.export-filename-kicker,.export-filename-plate figcaption{font:800 10px/1.2 ui-monospace,monospace;letter-spacing:.11em}
+.export-filename-mast{display:flex;justify-content:space-between;gap:9px;border-block:2px solid;padding-block:8px}
+.export-filename-mast span:last-child,.export-filename-kicker{color:var(--file-red)}
+.export-filename-intro{display:grid;grid-template-columns:1fr minmax(0,.88fr);align-items:center;gap:clamp(10px,3vw,26px);margin:15px 0}
+.export-filename-intro p{margin:0}
+.export-filename-intro p:not(.export-filename-kicker){font-size:13px;max-width:41ch}
+.export-filename-intro h1{font:900 clamp(38px,7.75vw,80px)/.89 Georgia,serif;letter-spacing:-.075em;margin:6px 0 10px}
+.export-filename-intro em{color:var(--file-red)}
+.export-filename-plate{border:2px solid;box-shadow:4px 4px var(--file-ink);margin:0;transform:rotate(.6deg)}
+.export-filename-plate img{display:block;width:100%;height:clamp(84px,16vw,147px);object-fit:cover}
+.export-filename-plate figcaption{border-top:2px solid;padding:5px 8px;font-size:9px}
+koma-export-filename{--file-ink:#251810;--file-red:#a02b20;--file-paper:#fff3d9;display:block;min-width:0;color:var(--file-ink);font:14px/1.4 system-ui,sans-serif}
+.export-filename-ticket{display:grid;grid-template-columns:1.03fr .97fr;border:2px solid var(--file-ink);background:#f6e6c5;box-shadow:4px 4px var(--file-red)}
+.export-filename-editor,.export-filename-proof{min-width:0;padding:clamp(9px,2.1vw,18px)}
+.export-filename-proof{background:#fff8e8;border-left:2px dashed #917355}
+.export-filename-ticket h2{font:900 24px/1.05 Georgia,serif;letter-spacing:-.035em;margin:3px 0 8px}
+.export-filename-ticket .export-filename-kicker{margin:0}
+.export-filename-fields{display:grid;grid-template-columns:minmax(0,1fr) 86px;gap:8px}
+.export-filename-fields label{display:block;font-weight:800;font-size:12px;margin-bottom:3px}
+.export-filename-fields input,.export-filename-fields select{width:100%;min-width:0;min-height:44px;border:1px solid var(--file-ink);border-radius:0;background:#fff9e8;color:inherit;padding:4px 6px;font:16px/1.2 ui-monospace,monospace}
+.export-filename-fields input[aria-invalid=true]{border:2px solid var(--file-red)}
+.export-filename-note,.export-filename-error,.export-filename-result{font-size:12px;margin:4px 0}
+.export-filename-error,.export-filename-result{color:var(--file-red);font-weight:800;min-height:17px;overflow-wrap:anywhere}
+.export-filename-buttons{display:flex;flex-wrap:wrap;gap:6px}
+.export-filename-buttons button{min-height:44px;padding:4px 7px;border:1px solid var(--file-ink);color:var(--file-ink);background:#fff8e7;font:800 12px/1.15 system-ui,sans-serif;cursor:pointer}
+.export-filename-buttons button[type=submit]{background:var(--file-ink);color:#fff}
+.export-filename-buttons button:disabled{opacity:.5;cursor:default}
+.export-filename-buttons button:hover:not(:disabled){box-shadow:2px 2px var(--file-red)}
+.export-filename-value{display:block;min-height:45px;border-block:2px solid var(--file-red);padding:6px 0;color:var(--file-red);font:800 18px/1.2 ui-monospace,monospace;overflow-wrap:anywhere}
+.export-filename-proof pre{margin:8px 0 0;padding:7px;border:1px dashed #a38060;white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.38 ui-monospace,monospace}
+koma-export-filename :is(button,input,select):focus-visible{outline:2px solid var(--file-red);outline-offset:2px}
+@media(max-width:550px){.export-filename-intro,.export-filename-ticket{grid-template-columns:1fr}.export-filename-intro{gap:8px;margin-block:11px}.export-filename-intro h1{font-size:clamp(34px,9.7vw,50px)}.export-filename-plate img{height:69px}.export-filename-proof{border-left:0;border-top:2px dashed #917355}}
