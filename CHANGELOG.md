@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 38 adds CSV Import Preview, CSV Export, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 37 adds Rank with Ties, Missing Data Inspector, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 36 adds Donut Allocation Chart, Heatmap, with dedicated original artwork, real behavior and local package verification.
