@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Press Compression · Koma Press</title><link rel="stylesheet" href="press-compression.css"><script type="module" src="press-compression.js"></script></head>
+<body class="compress-demo">
+<main class="compress-sheet">
+  <header><p><span>KOMA PRESS / PREPRESS LAB</span><span>FIELD NOTES / 084</span></p><h1>Less ink, <em>same page.</em></h1></header>
+  <figure class="compress-art"><img src="plate-compression.webp" width="1440" height="480" alt="A manga printing plate beside a stack of offset proofs."><figcaption>FIG. 84 / THE PROOF PRESS</figcaption></figure>
+  <koma-press-compression>
+    <div class="compress-setup">
+      <div class="compress-picker">
+        <label for="compress-file">Source image</label>
+        <input type="file" id="compress-file" accept="image/png,image/jpeg,image/webp" data-source aria-describedby="compress-limits">
+        <p id="compress-limits">PNG, JPEG or WebP. Up to 12 MiB and 16 megapixels.</p>
+      </div>
+      <div class="compress-settings">
+        <label for="compress-format">Output format</label>
+        <select id="compress-format" data-format><option value="image/webp">WebP</option><option value="image/jpeg">JPEG</option></select>
+        <label for="compress-quality">Quality <output data-quality-label for="compress-quality">76</output></label>
+        <input id="compress-quality" type="range" min="10" max="100" step="1" value="76" data-quality>
+      </div>
+    </div>
+    <div class="compress-proofs" data-proofs hidden>
+      <figure><img data-original alt="Source image preview"><figcaption>01 / Original <output data-before>—</output></figcaption></figure>
+      <figure><img data-encoded alt="Re-encoded image preview" hidden><span data-pending class="compress-pending" aria-hidden="true">No current proof</span><figcaption>02 / Encoded <output data-after>—</output></figcaption></figure>
+    </div>
+    <div class="compress-foot">
+      <div><p data-status role="status">Choose an image to compare sizes.</p><p class="compress-note">Local processing only. Nothing is uploaded.</p></div>
+      <a data-download hidden>Download image</a>
+    </div>
+  </koma-press-compression>
+</main>
+</body></html>
