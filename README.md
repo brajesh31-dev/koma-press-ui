@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-132 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+134 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -179,6 +179,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Budget Breakdown | Edit bounded named expenses and calculate actual spent/remaining integer cents | [Open](./budget-breakdown/index.html) | [Folder](./budget-breakdown) |
 | Dual Numeric Range | Set actual lower/upper integer values with a minimum gap and exact FormData | [Open](./dual-numeric-range/index.html) | [Folder](./dual-numeric-range) |
 | Password Confirmation | Compare two masked demo password entries for exact match and length without secret serialization | [Open](./password-confirmation/index.html) | [Folder](./password-confirmation) |
+| Consent Summary | Review real named required and optional demo choices before local confirmation | [Open](./consent-summary/index.html) | [Folder](./consent-summary) |
+| FormData Review | Review native serialized fields and repeated values, validate then export actual JSON | [Open](./formdata-review/index.html) | [Folder](./formdata-review) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -318,6 +320,8 @@ npm pack ./discount-tax-calculator
 npm pack ./budget-breakdown
 npm pack ./dual-numeric-range
 npm pack ./password-confirmation
+npm pack ./consent-summary
+npm pack ./formdata-review
 npm pack
 ```
 
