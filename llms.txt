@@ -168,6 +168,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Nested Mega Menu](nested-mega-menu/README.md): Nested category disclosure navigation with actual selected details and hierarchical Escape.
 - [Collapsible Aside](collapsible-aside/README.md): Actual responsive nonmodal collapsible aside and reference action state.
 - [Reading Focus Mode](reading-focus-mode/README.md): Actual focus reading layout preserves paragraph position and selected article text.
+- [Letter Spacing Proof](letter-spacing-proof/README.md): Actual CSS tracking and measured rendered single-line width versus baseline.
+- [Line Height Proof](line-height-proof/README.md): Actual CSS line-height and measured wrapped text-block height.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
