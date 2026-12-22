@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Horizontal Tab Overflow | Koma Press UI</title>
+<link rel="stylesheet" href="horizontal-tab-overflow.css">
+<script src="horizontal-tab-overflow.js" defer></script>
+</head>
+<body><main>
+<header><p class="kicker">Koma Press / Horizontal Tab Overflow</p><h1>Before the ink dries.</h1></header>
+<div class="frame" data-tabs>
+<figure class="feature"><img src="coastal-press.webp" alt="Drying sheets hang across the entrance of a coastal print shop"><figcaption>Harbor press · workshop stations</figcaption></figure>
+<div class="tabbar"><button type="button" data-left aria-label="Scroll tabs left" aria-controls="stations">‹</button>
+<div id="stations" role="tablist" aria-label="Workshop stations">
+<button type="button" id="tab-0" role="tab" aria-controls="station-0" aria-selected="true" tabindex="0">Paper</button>
+<button type="button" id="tab-1" role="tab" aria-controls="station-1" aria-selected="false" tabindex="-1">Ink</button>
+<button type="button" id="tab-2" role="tab" aria-controls="station-2" aria-selected="false" tabindex="-1">Plates</button>
+<button type="button" id="tab-3" role="tab" aria-controls="station-3" aria-selected="false" tabindex="-1">Register</button>
+<button type="button" id="tab-4" role="tab" aria-controls="station-4" aria-selected="false" tabindex="-1">Proof</button>
+<button type="button" id="tab-5" role="tab" aria-controls="station-5" aria-selected="false" tabindex="-1">Drying</button>
+<button type="button" id="tab-6" role="tab" aria-controls="station-6" aria-selected="false" tabindex="-1">Trim</button>
+<button type="button" id="tab-7" role="tab" aria-controls="station-7" aria-selected="false" tabindex="-1">Bind</button>
+</div><button type="button" data-right aria-label="Scroll tabs right" aria-controls="stations">›</button></div>
+<section id="station-0" role="tabpanel" aria-labelledby="tab-0" tabindex="0"><p class="kicker">Paper</p><h2>Uncoated stock</h2><p>The fibers catch the first pass of ink. Leave a little space around the smallest marks.</p></section>
+<section id="station-1" role="tabpanel" aria-labelledby="tab-1" tabindex="0" hidden><p class="kicker">Ink</p><h2>Mix the black</h2><p>Stir the black ink until it flows evenly from the spatula.</p></section>
+<section id="station-2" role="tabpanel" aria-labelledby="tab-2" tabindex="0" hidden><p class="kicker">Plates</p><h2>Set the plate</h2><p>Align the etched plate against the corner stops.</p></section>
+<section id="station-3" role="tabpanel" aria-labelledby="tab-3" tabindex="0" hidden><p class="kicker">Register</p><h2>Check alignment</h2><p>Match the marks before adding the red pass.</p></section>
+<section id="station-4" role="tabpanel" aria-labelledby="tab-4" tabindex="0" hidden><p class="kicker">Proof</p><h2>Pull a proof</h2><p>Inspect the smallest reversed lettering under a bench lamp.</p></section>
+<section id="station-5" role="tabpanel" aria-labelledby="tab-5" tabindex="0" hidden><p class="kicker">Drying</p><h2>Hang the sheets</h2><p>Leave room between sheets so the edges dry evenly.</p></section>
+<section id="station-6" role="tabpanel" aria-labelledby="tab-6" tabindex="0" hidden><p class="kicker">Trim</p><h2>Square the stack</h2><p>Use the guide to keep the printed margins consistent.</p></section>
+<section id="station-7" role="tabpanel" aria-labelledby="tab-7" tabindex="0" hidden><p class="kicker">Bind</p><h2>Fold the issue</h2><p>Crease each gathering before nesting the sheets.</p></section>
+</div>
+</main></body>
+</html>
