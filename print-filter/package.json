@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-print-filter",
+  "version": "0.1.0",
+  "description": "Multi-select archive filter chips with native pressed state and manga ink-stamp motion",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "print-filter.js",
+    "print-filter.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./print-filter.js",
+    "./style.css": "./print-filter.css",
+    "./demo": "./index.html"
+  }
+}
