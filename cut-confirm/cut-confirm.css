@@ -1,0 +1,43 @@
+koma-cut-confirm{--koma-cut-ink:#221b16;--koma-cut-red:#a42e24;--koma-cut-paper:#fff6e7;display:block;color:var(--koma-cut-ink)}
+koma-cut-confirm [hidden]{display:none!important}
+.cut-scene{border:2px solid var(--koma-cut-ink);margin:0;position:relative;overflow:hidden;background:#efdcc6}
+.cut-scene img{display:block;width:100%;height:clamp(135px,23vw,240px);object-fit:cover;object-position:50% 50%}
+.cut-scene figcaption{display:flex;justify-content:space-between;gap:8px;background:var(--koma-cut-paper);font:800 10px/1.2 ui-monospace,monospace;letter-spacing:.08em;border-top:1px solid var(--koma-cut-ink);padding:6px 8px}
+.cut-rack{position:relative;margin:10px 0 0;padding:11px;background:#f6e7d3;border:1px solid var(--koma-cut-ink);box-shadow:4px 4px var(--koma-cut-ink)}
+.cut-rack-head{display:flex;justify-content:space-between;align-items:center;gap:8px}.cut-rack-head h2{margin:0;font:800 22px/1.1 Georgia,serif}
+.cut-rack-head span{font:800 11px ui-monospace,monospace;color:#972b21}
+.cut-rack ul{list-style:none;margin:8px 0 0;padding:0}
+.cut-rack li{display:grid;grid-template-columns:30px minmax(0,1fr) auto;align-items:center;gap:8px;padding:4px 7px;background:var(--koma-cut-paper);border:1px solid var(--koma-cut-ink);border-bottom:0}
+.cut-rack li:last-child{border-bottom:1px solid var(--koma-cut-ink)}
+.cut-number{font:800 12px ui-monospace,monospace;color:#9d3024}
+.cut-title{font:800 clamp(15px,2.2vw,20px)/1.2 Georgia,serif;overflow-wrap:anywhere}
+.cut-rack button,.cut-dialog-actions button{border:1px solid var(--koma-cut-ink);min-height:44px;padding:7px 10px;background:var(--koma-cut-paper);color:var(--koma-cut-ink);font:750 12px/1.25 system-ui,sans-serif;cursor:pointer;border-radius:0}
+.cut-rack button:hover,.cut-dialog-actions button:first-child:hover{background:#f2dbbc}
+.cut-rack button:focus-visible,.cut-dialog-actions button:focus-visible,.cut-rack h2:focus-visible{outline:3px solid var(--koma-cut-red);outline-offset:2px}
+.cut-undo{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px;margin-top:6px}
+.cut-rack p{font:12px/1.35 system-ui,sans-serif;margin:3px 0;color:#564734}
+.cut-undo button{font-weight:850;flex-shrink:0}
+koma-cut-confirm dialog{width:min(430px,calc(100% - 20px));max-height:calc(100% - 20px);padding:0;border:2px solid #261c15;background:var(--koma-cut-paper);color:var(--koma-cut-ink);box-shadow:7px 7px #261c15;overscroll-behavior:contain}
+koma-cut-confirm dialog::backdrop{background:#261917b5}
+.cut-dialog-paper{overflow:hidden}
+dialog[open] .cut-dialog-paper{animation:cut-paper-in .24s cubic-bezier(.16,.73,.26,1) both}
+.cut-dialog-flag{padding:9px 10px;margin:0;border-bottom:1px solid var(--koma-cut-ink);color:#962e22;font:800 11px/1.2 ui-monospace,monospace;letter-spacing:.1em}
+.cut-dialog-paper img{width:100%;height:100px;display:block;object-fit:cover;object-position:60% 50%}
+.cut-line{height:4px;transform-origin:0 50%;background:var(--koma-cut-red)}
+dialog[open] .cut-line{animation:cut-rule-in .34s cubic-bezier(.1,.78,.22,1) both}
+.cut-dialog-body{padding:12px}
+.cut-dialog-body h2{margin:0 0 7px;font:800 clamp(24px,5vw,34px)/1 Georgia,serif;letter-spacing:-.045em}
+.cut-dialog-body p{font:14px/1.45 system-ui,sans-serif;margin:0;overflow-wrap:anywhere}
+.cut-dialog-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:11px}
+.cut-dialog-actions button:last-child{background:#962e22;color:#fff9ed}
+.cut-dialog-actions button:last-child:hover{background:#752218}
+@keyframes cut-paper-in{from{opacity:.65;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes cut-rule-in{from{transform:scaleX(.08)}to{transform:scaleX(1)}}
+.cut-demo,.cut-demo *{box-sizing:border-box}
+.cut-demo{padding:clamp(10px,3vw,29px);margin:0;background:#ece2d4;color:#241c16}
+.trim-bench{max-width:850px;margin:auto}
+.cut-head p{display:flex;justify-content:space-between;gap:8px;margin:0;padding-bottom:8px;border-bottom:2px solid;font:800 10px/1.2 ui-monospace,monospace;letter-spacing:.09em}
+.cut-head p span:last-child{color:#922e22}
+.cut-head h1{margin:13px 0;font:900 clamp(39px,7.5vw,75px)/.87 Georgia,serif;letter-spacing:-.085em}
+.cut-head em{color:#a33326;font-weight:normal}
+@media(prefers-reduced-motion:reduce){dialog[open] :is(.cut-dialog-paper,.cut-line){animation:none}}
