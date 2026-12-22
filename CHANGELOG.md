@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 28 adds Aspect Ratio Calculator, Print Shipping Weight, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 27 adds Reading Session Log, Percentage Calculator, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 26 adds Date Range Picker, Schedule Overlap, with dedicated original artwork, real behavior and local package verification.
