@@ -142,6 +142,8 @@
     "print-shipping-weight",
     "discount-tax-calculator",
     "budget-breakdown",
+    "dual-numeric-range",
+    "password-confirmation",
     "docs",
     "README.md",
     "LICENSE",
