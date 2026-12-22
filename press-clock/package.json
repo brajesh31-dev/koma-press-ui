@@ -1,0 +1,12 @@
+{
+  "name": "@brajesh31-dev/koma-press-clock",
+  "version": "0.1.0",
+  "description": "Local time entry with a reversible hour and minute clock dial",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {"type":"git","url":"git+https://github.com/brajesh31-dev/koma-press-ui.git","directory":"press-clock"},
+  "files": ["index.html","press-clock.js","press-clock.css","clockmaker.webp","README.md","LICENSE","NOTICE.md"],
+  "publishConfig": {"access":"public"},
+  "exports": {".":"./press-clock.js","./style.css":"./press-clock.css","./demo":"./index.html"}
+}
