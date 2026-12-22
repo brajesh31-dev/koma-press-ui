@@ -1,6 +1,7 @@
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
+const {createHash}=require('node:crypto');
 const root=path.resolve(__dirname,'..');
 const readJSON=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const rootManifest=readJSON(path.join(root,'package.json'));
@@ -10,7 +11,7 @@ const gallery=fs.readFileSync(path.join(root,'index.html'),'utf8');
 const galleryEntries=[...gallery.matchAll(/<iframe[^>]+src="([^/]+)\/index\.html"/g)].map(m=>m[1]);
 assert.equal(galleryEntries.length,dirs.length,'gallery/manifest count');
 assert.deepEqual([...galleryEntries].sort(),[...dirs].sort(),'gallery/manifest membership');
-const names=new Set();let artwork=0;
+const names=new Set(), artDigests=new Map();let artwork=0;
 for(const d of dirs){
  const folder=path.join(root,d),p=readJSON(path.join(folder,'package.json'));
  assert.equal(p.name,'@brajesh31-dev/koma-'+d,'package identity: '+d);
@@ -23,7 +24,7 @@ for(const d of dirs){
  for(const key of ['dependencies','optionalDependencies','peerDependencies'])assert(!Object.keys(p[key]||{}).length,d+' added runtime dependency; update the security review');
  const images=fs.readdirSync(folder).filter(f=>f.endsWith('.webp'));
  assert(images.length>0,d+' lacks original WebP');
- for(const f of images){const b=fs.readFileSync(path.join(folder,f));assert.equal(b.toString('ascii',0,4),'RIFF',d+'/'+f);assert.equal(b.toString('ascii',8,12),'WEBP',d+'/'+f);artwork++}
+ for(const f of images){const b=fs.readFileSync(path.join(folder,f));assert.equal(b.toString('ascii',0,4),'RIFF',d+'/'+f);assert.equal(b.toString('ascii',8,12),'WEBP',d+'/'+f);const digest=createHash('sha256').update(b).digest('hex');assert(!artDigests.has(digest),d+'/'+f+' reuses exact artwork from '+artDigests.get(digest));artDigests.set(digest,d+'/'+f);artwork++}
  const html=fs.readFileSync(path.join(folder,'index.html'),'utf8');
  assert(!/<script[^>]+src=["']https?:\/\//i.test(html),d+' external runtime script');
  assert(!/<iframe[^>]+src=["']https?:\/\//i.test(html),d+' external embedded frame');
