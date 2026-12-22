@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-164 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+166 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -211,6 +211,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Native Popover Action | Native auto popover with real proof status selection and light dismissal | [Open](./native-popover-action/index.html) | [Folder](./native-popover-action) |
 | Dismissible Banner | Dismissible notice with local persistence and explicit restoration | [Open](./dismissible-banner/index.html) | [Folder](./dismissible-banner) |
 | Keyboard Focus Order Inspector | Actual bounded keyboard Tab focus audit recording control names and missing items | [Open](./keyboard-focus-order-inspector/index.html) | [Folder](./keyboard-focus-order-inspector) |
+| Sticky Action Header | Real sticky actions and scroll-driven active station with per-station review state | [Open](./sticky-action-header/index.html) | [Folder](./sticky-action-header) |
+| Nested Mega Menu | Nested category disclosure navigation with actual selected details and hierarchical Escape | [Open](./nested-mega-menu/index.html) | [Folder](./nested-mega-menu) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -382,6 +384,8 @@ npm pack ./side-sheet
 npm pack ./native-popover-action
 npm pack ./dismissible-banner
 npm pack ./keyboard-focus-order-inspector
+npm pack ./sticky-action-header
+npm pack ./nested-mega-menu
 npm pack
 ```
 
