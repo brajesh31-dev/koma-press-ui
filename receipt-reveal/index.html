@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Receipt Reveal • Koma Press UI</title>
+<link rel="stylesheet" href="./receipt-reveal.css">
+<script type="module" src="./receipt-reveal.js"></script>
+</head><body class="rr-demo">
+<main class="rr-layout">
+  <header class="rr-mast"><span>KOMA PRESS / SALES COUNTER</span><span>NO. 29</span></header>
+  <figure class="rr-counter">
+    <img src="./ticket-printer.webp" alt="A hand-cranked printer feeds a blank receipt across an inked bookshop counter." width="1080" height="720">
+    <figcaption><span>COUNTER 02 / THE PAPER TRAIL</span><h1>Receipt <em>Reveal.</em></h1></figcaption>
+  </figure>
+  <koma-receipt-reveal>
+    <noscript>Enable JavaScript to see the demo receipt.</noscript>
+  </koma-receipt-reveal>
+  <footer class="rr-foot">SAMPLE RECEIPT / NO PAYMENT OR ORDER</footer>
+</main>
+<script type="module">
+await customElements.whenDefined('koma-receipt-reveal');
+document.querySelector('koma-receipt-reveal').order={
+ number:'KP–029', label:'Demo receipt',
+ items:[
+  {label:'Last Train Home', quantity:2, unitCents:1495},
+  {label:'Night Edition zine', quantity:1, unitCents:800},
+  {label:'Rooftop postcard', quantity:3, unitCents:125}
+ ],
+ discountCents:350, taxCents:322
+};
+</script></body></html>
