@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 39 adds JSON Validator, Delimiter Sniffer, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 38 adds CSV Import Preview, CSV Export, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 37 adds Rank with Ties, Missing Data Inspector, with dedicated original artwork, real behavior and local package verification.
