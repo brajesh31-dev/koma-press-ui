@@ -330,3 +330,7 @@ Keyboard Focus Order Inspector: Explicit start/end, native controls, no focus tr
 Sticky Action Header: Labeled scroll region, native previous/next and review controls, active station/status in text.
 
 Nested Mega Menu: Native disclosure buttons with aria-expanded/controls, nested group focus and destination heading focus.
+
+Collapsible Aside: Native disclosure button with expanded state, aside content hidden from focus, Escape and focus recovery.
+
+Reading Focus Mode: Native pressed mode toggle, original text remains accessible, exact reading position preserved.
