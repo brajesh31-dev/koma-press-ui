@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-schedule-overlap",
+  "version": "0.1.0",
+  "description": "Compute actual minute intersection of two same-day local time ranges",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "schedule-overlap"
+  },
+  "files": [
+    "index.html",
+    "schedule-overlap.js",
+    "schedule-overlap.css",
+    "schedule-overlap.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./schedule-overlap.js",
+    "./style.css": "./schedule-overlap.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
