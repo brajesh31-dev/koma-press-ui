@@ -218,3 +218,7 @@ Waveform Cut: Two named native range controls, numeric sample count/duration, in
 Fade Envelope: Native named ranges and radio audition, explicit activation and readable durations.
 
 Press Metronome: Native tempo range and meter select, explicit start/stop, reduced-motion pendulum and status.
+
+Contact Sheet Builder: Native file and column controls, exact dimensions, previous valid selection maintained on failure.
+
+Metadata-Clean Copy: Native file input, explicit measured PNG limitations, sample/clear and output download.
