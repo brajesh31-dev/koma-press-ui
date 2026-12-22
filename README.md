@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-130 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+132 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -177,6 +177,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Print Shipping Weight | Estimate paper and packing mass from entered dimensions, GSM, count and tare | [Open](./print-shipping-weight/index.html) | [Folder](./print-shipping-weight) |
 | Discount and Tax | Calculate unit subtotal, discount, after-discount tax and total with exact cent rounding | [Open](./discount-tax-calculator/index.html) | [Folder](./discount-tax-calculator) |
 | Budget Breakdown | Edit bounded named expenses and calculate actual spent/remaining integer cents | [Open](./budget-breakdown/index.html) | [Folder](./budget-breakdown) |
+| Dual Numeric Range | Set actual lower/upper integer values with a minimum gap and exact FormData | [Open](./dual-numeric-range/index.html) | [Folder](./dual-numeric-range) |
+| Password Confirmation | Compare two masked demo password entries for exact match and length without secret serialization | [Open](./password-confirmation/index.html) | [Folder](./password-confirmation) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -314,6 +316,8 @@ npm pack ./aspect-ratio-calculator
 npm pack ./print-shipping-weight
 npm pack ./discount-tax-calculator
 npm pack ./budget-breakdown
+npm pack ./dual-numeric-range
+npm pack ./password-confirmation
 npm pack
 ```
 
