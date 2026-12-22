@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-86 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+92 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -133,6 +133,12 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Press Compression | Measure actual JPEG or WebP compression and download it | [Open](./press-compression/index.html) | [Folder](./press-compression) |
 | Export Filename | Validate a portable filename and download exact content | [Open](./export-filename/index.html) | [Folder](./export-filename) |
 | Attachment Sequence | Reorder actual local file objects in form submission order | [Open](./attachment-sequence/index.html) | [Folder](./attachment-sequence) |
+| Notation Pairs | Edit coupled term and definition pairs with real validation | [Open](./notation-pairs/index.html) | [Folder](./notation-pairs) |
+| Proof Lanes | Move actual proof jobs across bounded status lanes | [Open](./proof-lanes/index.html) | [Folder](./proof-lanes) |
+| Proof Row Select | Select visible filtered rows without losing hidden choices | [Open](./proof-row-select/index.html) | [Folder](./proof-row-select) |
+| Proof Cell Edit | Edit quantities and calculate exact integer-cent row totals | [Open](./proof-cell-edit/index.html) | [Folder](./proof-cell-edit) |
+| Ledger Widths | Resize real bounded table columns without losing content | [Open](./ledger-widths/index.html) | [Folder](./ledger-widths) |
+| Proof Row Details | Expand independent inspection rows and preserve matching job IDs | [Open](./proof-row-details/index.html) | [Folder](./proof-row-details) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -226,6 +232,12 @@ npm pack ./turn-negative
 npm pack ./press-compression
 npm pack ./export-filename
 npm pack ./attachment-sequence
+npm pack ./notation-pairs
+npm pack ./proof-lanes
+npm pack ./proof-row-select
+npm pack ./proof-cell-edit
+npm pack ./ledger-widths
+npm pack ./proof-row-details
 npm pack
 ```
 
