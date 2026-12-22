@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drop Proof · Koma Press</title><link rel="stylesheet" href="drop-proof.css"><script type="module" src="drop-proof.js"></script></head>
+<body class="proof-demo">
+<main class="intake-page">
+  <header class="intake-head"><p><span>KOMA PRESS</span><span>PRODUCTION DESK / 012</span></p><h1>Leave a <em>proof.</em></h1></header>
+  <koma-drop-proof>
+    <div class="proof-tray" data-drop-target>
+      <img class="proof-cabinet" src="proof-cabinet.webp" width="1440" height="480" alt="" aria-hidden="true">
+      <div class="intake-slot" aria-hidden="true"><span class="intake-sheet">PROOF<span>012</span></span><span class="intake-louver"></span></div>
+      <div class="intake-controls">
+        <div><p class="intake-label">Proof intake</p><p id="proof-limits">Drop up to 4 PNG, JPEG or WebP images, 5 MiB each.</p></div>
+        <input type="file" accept="image/png,image/jpeg,image/webp" multiple hidden data-picker>
+        <button type="button" data-browse aria-describedby="proof-limits">Choose images <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+      </div>
+    </div>
+    <section class="intake-receipts" aria-labelledby="intake-heading">
+      <h2 id="intake-heading">On the proof rack <span data-count>0 / 4</span></h2>
+      <p data-status role="status">Previews stay on this device. Nothing is uploaded.</p>
+      <ul data-previews aria-label="Selected image previews"></ul>
+    </section>
+  </koma-drop-proof>
+</main>
+</body>
+</html>
