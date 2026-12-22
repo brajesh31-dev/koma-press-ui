@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Bookmark • Koma Press UI</title>
+<link rel="stylesheet" href="./paper-bookmark.css">
+<script type="module" src="./paper-bookmark.js"></script>
+</head>
+<body class="kb-demo">
+<main class="kb-sheet">
+  <header class="kb-mast"><span>KOMA PRESS / READER TOOLS</span><span>ISSUE 01 · 05</span></header>
+  <article class="kb-layout">
+    <figure class="kb-book">
+      <img src="./rooftop-cover.webp" alt="A scarf trails in the wind over ink-drawn rooftops at sunset." width="700" height="1050">
+      <span class="kb-tab" aria-hidden="true">MARKED</span>
+    </figure>
+    <section class="kb-copy">
+      <p class="kb-kicker">THE READING SHELF &nbsp; / &nbsp; VOL. I</p>
+      <h1>Last Train<br><em>Home.</em></h1>
+      <p class="kb-lede">An evening above the tracks. Slip a paper marker into this issue to keep it on your shelf.</p>
+      <koma-paper-bookmark item-id="last-train-home" item-label="Last Train Home" storage-key="koma.demo.bookmark.last-train">
+        <noscript>Enable JavaScript to use the bookmark demo.</noscript>
+      </koma-paper-bookmark>
+      <p class="kb-caption">A bookmark is saved on this device only.</p>
+    </section>
+  </article>
+  <footer class="kb-mast kb-foot"><span>STANDALONE WEB COMPONENT</span><span>KEYBOARD &amp; TOUCH</span></footer>
+</main>
+<script type="module">
+  await customElements.whenDefined('koma-paper-bookmark');
+  const mark=document.querySelector('koma-paper-bookmark');
+  const cover=document.querySelector('.kb-book');
+  const caption=document.querySelector('.kb-caption');
+  const sync=()=>{cover.dataset.saved=String(mark.saved);caption.textContent=mark.persistent?'A bookmark is saved on this device only.':'A bookmark is kept for this page only.'};
+  sync();
+  mark.addEventListener('koma-bookmark',sync);
+</script>
+</body>
+</html>
