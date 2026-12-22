@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-92 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+98 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -139,6 +139,12 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Proof Cell Edit | Edit quantities and calculate exact integer-cent row totals | [Open](./proof-cell-edit/index.html) | [Folder](./proof-cell-edit) |
 | Ledger Widths | Resize real bounded table columns without losing content | [Open](./ledger-widths/index.html) | [Folder](./ledger-widths) |
 | Proof Row Details | Expand independent inspection rows and preserve matching job IDs | [Open](./proof-row-details/index.html) | [Folder](./proof-row-details) |
+| Proof Tree | Expand nested nodes and select a real path | [Open](./proof-tree/index.html) | [Folder](./proof-tree) |
+| Binding Checklist | Scoped bulk selection and mixed parent states | [Open](./binding-checklist/index.html) | [Folder](./binding-checklist) |
+| Press File Intake | Accept or reject files with explicit reasons and exact deduplication | [Open](./press-file-intake/index.html) | [Folder](./press-file-intake) |
+| Chapter Snap | Native multi-visible chapter strip with settled active chapter | [Open](./chapter-snap/index.html) | [Folder](./chapter-snap) |
+| Animation Timeline | Control an authored three-track panel animation at its real elapsed position | [Open](./animation-timeline/index.html) | [Folder](./animation-timeline) |
+| Margin Annotation | Attach editable local notes to exact passage IDs | [Open](./margin-annotation/index.html) | [Folder](./margin-annotation) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -238,6 +244,12 @@ npm pack ./proof-row-select
 npm pack ./proof-cell-edit
 npm pack ./ledger-widths
 npm pack ./proof-row-details
+npm pack ./proof-tree
+npm pack ./binding-checklist
+npm pack ./press-file-intake
+npm pack ./chapter-snap
+npm pack ./animation-timeline
+npm pack ./margin-annotation
 npm pack
 ```
 
