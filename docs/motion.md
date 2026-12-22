@@ -262,3 +262,7 @@ Budget Breakdown: Spent strip and remaining amount update on real changes and ov
 Dual Numeric Range: Twin stops clamp and synchronize to valid native slider and numeric values, invalid draft leaves prior band.
 
 Password Confirmation: Two seals reflect the actual boolean validation state.
+
+Consent Summary: Reviewed choice sheet reflects the actual checkbox snapshot and invalidates when changed.
+
+FormData Review: Review table renders actual ordered checked fields and invalidates when edited.
