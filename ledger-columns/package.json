@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/koma-ledger-columns",
+  "version": "0.1.0",
+  "description": "Native artwork inventory with selectable table columns",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "ledger-columns"
+  },
+  "files": [
+    "index.html",
+    "ledger-columns.js",
+    "ledger-columns.css",
+    "bindery.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "exports": {
+    ".": "./ledger-columns.js",
+    "./style.css": "./ledger-columns.css",
+    "./demo": "./index.html"
+  }
+}
