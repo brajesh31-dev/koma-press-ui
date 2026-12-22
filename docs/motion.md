@@ -202,3 +202,7 @@ Signature Allocation: Stack bars update to actual integer quantities; undo resto
 Press Audio Transport: Tape reels rotate with actual media playback and stop when paused.
 
 Paper Measure: Ruler strip follows actual converted millimetres; reverse preserves physical length.
+
+Press Countdown: Hourglass and native progress follow actual remaining time through pause and terminal zero.
+
+Interval Cues: Phase stations, round and progress follow actual remaining time and phase changes.
