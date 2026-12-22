@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-interval-cues",
+  "version": "0.1.0",
+  "description": "Actual alternating work/rest timing with configured rounds",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "interval-cues"
+  },
+  "files": [
+    "index.html",
+    "interval-cues.js",
+    "interval-cues.css",
+    "interval-cues.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./interval-cues.js",
+    "./style.css": "./interval-cues.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
