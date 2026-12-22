@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-indentation-proof",
+  "version": "0.1.0",
+  "description": "Actual CSS first-line indentation and rendered glyph offset",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "indentation-proof"
+  },
+  "files": [
+    "index.html",
+    "indentation-proof.js",
+    "indentation-proof.css",
+    "indentation-proof.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./indentation-proof.js",
+    "./style.css": "./indentation-proof.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
