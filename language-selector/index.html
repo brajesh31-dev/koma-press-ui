@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Language Selector · Koma Press</title>
+  <link rel="stylesheet" href="./language-selector.css">
+  <script type="module" src="./language-selector.js"></script>
+</head>
+<body>
+  <main class="language-sheet">
+    <header><p>KOMA PRESS / INTERNATIONAL EDITION</p><h1>Language Selector<span>.</span></h1></header>
+    <form data-language-selector>
+      <div class="edition-controls">
+        <label for="edition-language">Dispatch language</label>
+        <select id="edition-language" name="language" aria-controls="harbor-preview">
+          <option value="en" lang="en" selected>English</option>
+          <option value="ja" lang="ja">日本語</option>
+          <option value="ar" lang="ar" dir="rtl">العربية</option>
+        </select>
+        <button type="reset">Reset</button>
+      </div>
+      <article class="dispatch" id="harbor-preview" aria-labelledby="dispatch-title" lang="en" dir="ltr">
+        <div class="dispatch-copy">
+          <p class="section" data-message="station">Harbor dispatch</p>
+          <h2 id="dispatch-title" data-message="title">The lantern ferry</h2>
+          <p data-message="body">The harbor lantern turns red as the ferry slips away from the stone pier.</p>
+          <dl>
+            <dt data-message="departure">Last sailing</dt>
+            <dd><time datetime="23:40" dir="ltr" data-message="time">23:40</time></dd>
+          </dl>
+        </div>
+        <figure>
+          <img src="./lantern-ferry.webp" alt="A lantern-lit ferry at a stone harbor beneath a red moon">
+        </figure>
+      </article>
+    </form>
+  </main>
+</body>
+</html>
