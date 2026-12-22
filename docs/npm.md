@@ -129,6 +129,8 @@ npm pack ./panel-cut
 | [metadata-clean-copy](../metadata-clean-copy/README.md) | `npm i @brajesh31-dev/koma-metadata-clean-copy` |
 | [batch-digest-queue](../batch-digest-queue/README.md) | `npm i @brajesh31-dev/koma-batch-digest-queue` |
 | [image-matte](../image-matte/README.md) | `npm i @brajesh31-dev/koma-image-matte` |
+| [pixel-sampler](../pixel-sampler/README.md) | `npm i @brajesh31-dev/koma-pixel-sampler` |
+| [palette-extractor](../palette-extractor/README.md) | `npm i @brajesh31-dev/koma-palette-extractor` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
