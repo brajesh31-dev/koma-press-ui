@@ -1,0 +1,12 @@
+{
+  "name": "@brajesh31-dev/koma-manga-glossary",
+  "version": "0.1.0",
+  "description": "Semantic manga print glossary with local search and an alphabetical index",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {"type":"git","url":"git+https://github.com/brajesh31-dev/koma-press-ui.git","directory":"manga-glossary"},
+  "files": ["index.html", "manga-glossary.js", "manga-glossary.css", "*.webp", "README.md", "LICENSE", "NOTICE.md"],
+  "publishConfig": {"access":"public"},
+  "exports": {".":"./manga-glossary.js", "./style.css":"./manga-glossary.css", "./demo":"./index.html"}
+}
