@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-142 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+144 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -189,6 +189,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Sparkline | Actual numeric series sparkline with selectable sample and accessible values | [Open](./sparkline/index.html) | [Folder](./sparkline) |
 | Bar Chart | Editable signed bar values with real shared zero baseline and exact selected category | [Open](./bar-chart/index.html) | [Folder](./bar-chart) |
 | Stacked Bars | Actual group category quantities and visible subtotals with keyboard legend filtering | [Open](./stacked-bars/index.html) | [Folder](./stacked-bars) |
+| Donut Allocation Chart | Actual proportional allocation ring, numeric table and category selection | [Open](./donut-allocation-chart/index.html) | [Folder](./donut-allocation-chart) |
+| Heatmap | Editable numeric heatmap with keyboard cell selection, fixed scale and exact values | [Open](./heatmap/index.html) | [Folder](./heatmap) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -338,6 +340,8 @@ npm pack ./dataset-diff-table
 npm pack ./sparkline
 npm pack ./bar-chart
 npm pack ./stacked-bars
+npm pack ./donut-allocation-chart
+npm pack ./heatmap
 npm pack
 ```
 
