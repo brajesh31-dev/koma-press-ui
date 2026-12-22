@@ -1,0 +1,1 @@
+Gutter Fold was made for Koma Press UI. The original, generated pressroom illustration is fictional and does not depict licensed characters or use outside image assets. See LICENSE for the component code.
