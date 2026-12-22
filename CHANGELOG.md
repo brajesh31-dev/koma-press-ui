@@ -4,6 +4,9 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 09 adds eight independent controls: Viewport Proof, Language Selector, Jump to Page, Horizontal Tab Overflow, Text Direction, Gallery Density, Cascading Select, and Editable Chip List, each with dedicated original WebP artwork.
+- Gallery search recognizes common plain-language interaction names; the catalog rejects byte-identical artwork across components.
+
 - Manga-print controls grouped by navigation, forms, data display, media, feedback, editing, preferences, typography, utility and accessible layout.
 - Dedicated original WebP assets and separate HTML, CSS and JavaScript source.
 - Searchable full-width interactive gallery; full demo and individual planned package link for each component.
