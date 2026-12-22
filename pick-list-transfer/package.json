@@ -1,0 +1,12 @@
+{
+  "name": "@brajesh31-dev/koma-pick-list-transfer",
+  "version": "0.1.0",
+  "description": "Semantic dual-tray checkbox transfer with native form values",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {"type":"git","url":"git+https://github.com/brajesh31-dev/koma-press-ui.git","directory":"pick-list-transfer"},
+  "files": ["index.html", "pick-list-transfer.js", "pick-list-transfer.css", "*.webp", "README.md", "LICENSE", "NOTICE.md"],
+  "publishConfig": {"access":"public"},
+  "exports": {".":"./pick-list-transfer.js", "./style.css":"./pick-list-transfer.css", "./demo":"./index.html"}
+}
