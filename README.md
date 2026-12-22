@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-152 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+154 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -199,6 +199,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Delimiter Sniffer | Quote-aware delimiter evidence and conservative ambiguous or inconsistent detection | [Open](./delimiter-sniffer/index.html) | [Folder](./delimiter-sniffer) |
 | Text Find/Replace | Literal find and replace with match stepping, Unicode whole word options and undo | [Open](./text-find-replace/index.html) | [Folder](./text-find-replace) |
 | Multi-step Undo/Redo | Bounded automatic edit history with actual multi-step undo, redo and branching | [Open](./multi-step-undo-redo/index.html) | [Folder](./multi-step-undo-redo) |
+| Duplicate List Checker | Actual duplicate grouping with optional normalization and original row references | [Open](./duplicate-list-checker/index.html) | [Folder](./duplicate-list-checker) |
+| Character Category Inspector | Grapheme segmentation with Unicode category analysis and exact selected cluster code points | [Open](./character-category-inspector/index.html) | [Folder](./character-category-inspector) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -358,6 +360,8 @@ npm pack ./json-validator
 npm pack ./delimiter-sniffer
 npm pack ./text-find-replace
 npm pack ./multi-step-undo-redo
+npm pack ./duplicate-list-checker
+npm pack ./character-category-inspector
 npm pack
 ```
 
