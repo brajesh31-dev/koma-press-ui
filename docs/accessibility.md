@@ -214,3 +214,7 @@ Tape Loop Region: Native numeric inputs, explicit validation, previous valid reg
 Press Playback Rate: Native speed selector, explicit sound activation and reduced-motion gears.
 
 Waveform Cut: Two named native range controls, numeric sample count/duration, invalid selection disables preview and export.
+
+Fade Envelope: Native named ranges and radio audition, explicit activation and readable durations.
+
+Press Metronome: Native tempo range and meter select, explicit start/stop, reduced-motion pendulum and status.
