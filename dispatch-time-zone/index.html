@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dispatch Time Zone • Koma Press UI</title>
+<link rel="stylesheet" href="./dispatch-time-zone.css">
+<script type="module" src="./dispatch-time-zone.js"></script>
+</head><body class="dt-demo">
+<main class="dt-page">
+ <header class="dt-mast"><span>KOMA PRESS / DISPATCH DESK</span><span>76 / TIME CONVERSION</span></header>
+ <div class="dt-lead"><figure><img src="./midnight-dispatch.webp" width="1080" height="450" alt="An inked station desk with clocks and a late train in the dark outside."></figure>
+  <div><p>FROM ONE NIGHT TO THE NEXT</p><h1>Dispatch<br><i>Time Zone.</i></h1></div>
+ </div>
+ <section data-time-zone-panel class="dt-panel" aria-label="Time zone conversion">
+  <form>
+   <fieldset class="dt-origin">
+    <legend>Departure clock</legend>
+    <label>Date <input name="date" type="date" value="2026-01-01" min="2000-01-01" max="2099-12-31" required></label>
+    <label>Local time <input name="clock" type="time" value="23:30" step="60" required></label>
+    <label>From <select name="origin">
+     <option value="UTC">UTC</option><option value="America/New_York" selected>New York</option><option value="Europe/London">London</option>
+     <option value="Asia/Tokyo">Tokyo</option><option value="Asia/Kathmandu">Kathmandu</option><option value="Australia/Lord_Howe">Lord Howe Island</option><option value="Pacific/Auckland">Auckland</option>
+    </select></label>
+   </fieldset>
+   <fieldset class="dt-destination">
+    <legend>Destination clock</legend>
+    <label>To <select name="destination">
+     <option value="UTC">UTC</option><option value="America/New_York">New York</option><option value="Europe/London">London</option>
+     <option value="Asia/Tokyo" selected>Tokyo</option><option value="Asia/Kathmandu">Kathmandu</option><option value="Australia/Lord_Howe">Lord Howe Island</option><option value="Pacific/Auckland">Auckland</option>
+    </select></label>
+    <button type="reset">Reset clocks</button>
+   </fieldset>
+   <fieldset class="dt-dupe" hidden>
+    <legend>This time occurs twice. Choose the occurrence.</legend>
+    <label><input type="radio" name="occurrence" value="earlier"><span data-occurrence="earlier">Earlier</span></label>
+    <label><input type="radio" name="occurrence" value="later"><span data-occurrence="later">Later</span></label>
+   </fieldset>
+  </form>
+  <div class="dt-answer" role="status" aria-atomic="true">
+   <p data-message>Converting…</p>
+   <div data-result hidden><time data-time></time><span data-offset></span><span data-day></span></div>
+  </div>
+ </section>
+ <footer class="dt-foot">LOCAL CLOCK CONVERSION · NOT A BOOKING OR TIMETABLE</footer>
+</main>
+</body></html>
