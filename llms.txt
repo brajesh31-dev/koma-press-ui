@@ -178,6 +178,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Manifest Index Export](manifest-index-export/README.md): Actual generated component package index with search and exact JSON download.
 - [Keyboard Shortcut Finder](keyboard-shortcut-finder/README.md): Searchable reference of actual implemented Koma Press keyboard operations.
 - [Shortcut Recorder](shortcut-recorder/README.md): Actual scoped keyboard chord recording, local conflict checks and test action.
+- [Focusable Reading Order](focusable-reading-order/README.md): Actual visual versus DOM focus order comparison and repair.
+- [Image Lightbox](image-lightbox/README.md): Native full-image modal gallery with actual image navigation, dimensions and focus restoration.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
