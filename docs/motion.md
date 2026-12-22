@@ -266,3 +266,7 @@ Password Confirmation: Two seals reflect the actual boolean validation state.
 Consent Summary: Reviewed choice sheet reflects the actual checkbox snapshot and invalidates when changed.
 
 FormData Review: Review table renders actual ordered checked fields and invalidates when edited.
+
+Dirty State Guard: Native modal appears only for actual changed draft and returns focus after cancel.
+
+Proof Selection Limit: Three proof slots reflect actual selected count, fourth selection rejected without changing previous choices.
