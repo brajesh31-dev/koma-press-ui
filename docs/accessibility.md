@@ -322,3 +322,7 @@ Overflow Action Toolbar: Real action buttons maintain pressed state, More disclo
 Side Sheet: Native modal dialog, labeled fields, validation, Escape dismissal and invoker focus restoration.
 
 Native Popover Action: Native popover and invoker, keyboard-accessible status choices, Escape/outside dismissal and live mark.
+
+Dismissible Banner: Labeled notice, distinct dismiss/restore controls, focus management and status for storage availability.
+
+Keyboard Focus Order Inspector: Explicit start/end, native controls, no focus trap; reports actual steps and missing controls as text.
