@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-image-overlay",
+  "version": "0.1.0",
+  "description": "Composite two actual local image layers with opacity and export PNG",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "image-overlay"
+  },
+  "files": [
+    "index.html",
+    "image-overlay.js",
+    "image-overlay.css",
+    "image-overlay.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./image-overlay.js",
+    "./style.css": "./image-overlay.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
