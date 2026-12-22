@@ -258,3 +258,7 @@ Print Shipping Weight: Scale readout responds to real area and mass calculations
 Discount and Tax: Receipt line items update from real integer arithmetic.
 
 Budget Breakdown: Spent strip and remaining amount update on real changes and over-budget state.
+
+Dual Numeric Range: Twin stops clamp and synchronize to valid native slider and numeric values, invalid draft leaves prior band.
+
+Password Confirmation: Two seals reflect the actual boolean validation state.
