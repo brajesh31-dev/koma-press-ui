@@ -1,0 +1,1 @@
+This component includes original English, Japanese, and Arabic preview strings. The MIT license applies to code. Any bundled illustration is original project artwork; no existing manga, external illustration, franchise property, imported audio or CDN dependency is included.
