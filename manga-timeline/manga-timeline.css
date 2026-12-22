@@ -1,0 +1,37 @@
+.timeline-demo{margin:0;background:#f5eddf;color:#211b17;font:15px/1.4 Arial,sans-serif}
+.timeline-sheet{box-sizing:border-box;width:min(100%,910px);margin:auto;padding:22px 23px 35px}
+.timeline-mast{display:flex;justify-content:space-between;gap:10px;border-bottom:2px solid;padding-bottom:10px}
+.timeline-mast,.timeline-sheet header p:first-child,.timeline-bar label,.timeline-bar [data-count],.timeline-track time,.timeline-details article div p:first-child{font:700 10px/1.2 ui-monospace,monospace;letter-spacing:.1em}
+.timeline-sheet header{margin:20px 0}
+.timeline-sheet header p{margin:6px 0}.timeline-sheet header p:first-child{color:#922c20}
+.timeline-sheet h1{margin:7px 0 11px;font:normal clamp(37px,7.4vw,72px)/.94 Georgia,serif;letter-spacing:-.07em}
+.timeline-sheet h1 i{color:#a33323}
+koma-manga-timeline{display:block;--ink:#211b17;--pap:#fff7e9;--press:#a33323}
+.timeline-bar{display:flex;align-items:center;flex-wrap:wrap;gap:9px;padding:8px 10px;background:var(--pap);border:1px solid var(--ink)}
+.timeline-bar [data-count]{margin-left:auto;color:#604c40}
+.timeline-bar select{min-height:44px;max-width:100%;padding:5px 7px;border:1px solid var(--ink);border-radius:0;color:var(--ink);background:#fff9ef;font:400 16px Arial,sans-serif}
+.timeline-bar select:focus-visible,.timeline-track a:focus-visible{outline:3px dashed var(--press);outline-offset:2px}
+.timeline-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.28fr);gap:15px;margin-top:14px;align-items:start}
+.timeline-grid nav{border:1px solid var(--ink);background:var(--pap);padding:6px 10px}
+.timeline-track{list-style:none;margin:0;padding:0;position:relative}
+.timeline-track li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px;align-items:center;position:relative;padding:4px 0 4px 14px}
+.timeline-track li[hidden],.timeline-details article[hidden],[data-empty][hidden]{display:none}
+.timeline-track li::before{content:"";position:absolute;inset:-1px auto -1px 3px;width:1px;background:#867060}
+.timeline-track li::after{content:"";position:absolute;top:50%;left:0;transform:translateY(-50%) rotate(45deg);width:7px;height:7px;background:var(--pap);border:1px solid var(--ink);transition:background .16s ease}
+.timeline-track li:has([aria-current])::after{background:var(--press);border-color:var(--press)}
+.timeline-track time{color:#6b5142;font-size:9px}
+.timeline-track a{position:relative;display:flex;align-items:center;min-height:42px;box-sizing:border-box;padding:6px 7px;border:1px solid transparent;color:var(--ink);font:700 16px Georgia,serif;text-decoration:none}
+.timeline-track a::before{content:"";position:absolute;z-index:0;inset:auto 6px 3px;height:2px;background:var(--press);transform-origin:left;transform:scaleX(0);transition:transform .22s cubic-bezier(.2,.8,.2,1)}
+.timeline-track a:hover,.timeline-track a[aria-current]{background:#efe1ce}
+.timeline-track a[aria-current]::before{transform:scaleX(1)}
+.timeline-details article{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);min-height:235px;background:var(--pap);border:2px solid var(--ink);box-shadow:4px 4px var(--ink);scroll-margin-top:10px}
+.timeline-details article:focus-visible{outline:3px dashed var(--press)}
+.timeline-details img{display:block;width:100%;height:100%;min-height:235px;object-fit:cover;object-position:50% 45%;border-right:1px solid var(--ink)}
+.timeline-details article div{align-self:center;padding:11px 12px}
+.timeline-details article div p:first-child{color:#922c20;margin:0 0 8px}
+.timeline-details article h2{font:700 clamp(20px,4vw,34px)/1 Georgia,serif;letter-spacing:-.04em;margin:0 0 8px}
+.timeline-details article p:last-child{margin:0;font-size:14px;color:#584c42}
+koma-manga-timeline:not([data-has-detail]) .timeline-details:has(article[hidden]){display:none}
+[data-empty]{margin:5px;color:#6d473a;font-size:13px}
+@media(max-width:560px){.timeline-sheet{padding:14px 12px 24px}.timeline-mast{font-size:8.5px}.timeline-sheet header{margin:15px 0}.timeline-grid{grid-template-columns:1fr;gap:10px}.timeline-track li{padding-block:0}.timeline-details article{min-height:175px}.timeline-details img{min-height:175px}.timeline-details article p:last-child{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.timeline-track a::before,.timeline-track li::after{transition:none}}
