@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-nested-mega-menu",
+  "version": "0.1.0",
+  "description": "Nested category disclosure navigation with actual selected details and hierarchical Escape",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "nested-mega-menu"
+  },
+  "files": [
+    "index.html",
+    "nested-mega-menu.js",
+    "nested-mega-menu.css",
+    "nested-mega-menu.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./nested-mega-menu.js",
+    "./style.css": "./nested-mega-menu.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
