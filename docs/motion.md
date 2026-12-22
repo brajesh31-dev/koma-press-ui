@@ -206,3 +206,7 @@ Paper Measure: Ruler strip follows actual converted millimetres; reverse preserv
 Press Countdown: Hourglass and native progress follow actual remaining time through pause and terminal zero.
 
 Interval Cues: Phase stations, round and progress follow actual remaining time and phase changes.
+
+Ink Stereo Balance: Twin gain bars reflect actual configured left/right gains; explicit stop and center.
+
+Tape Loop Region: Tape band follows applied sample bounds; moving stripe runs only while actual loop plays.
