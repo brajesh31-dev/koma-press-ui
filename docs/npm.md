@@ -127,6 +127,8 @@ npm pack ./panel-cut
 | [press-metronome](../press-metronome/README.md) | `npm i @brajesh31-dev/koma-press-metronome` |
 | [contact-sheet-builder](../contact-sheet-builder/README.md) | `npm i @brajesh31-dev/koma-contact-sheet-builder` |
 | [metadata-clean-copy](../metadata-clean-copy/README.md) | `npm i @brajesh31-dev/koma-metadata-clean-copy` |
+| [batch-digest-queue](../batch-digest-queue/README.md) | `npm i @brajesh31-dev/koma-batch-digest-queue` |
+| [image-matte](../image-matte/README.md) | `npm i @brajesh31-dev/koma-image-matte` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
