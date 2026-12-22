@@ -94,6 +94,13 @@ npm pack ./panel-cut
 | [press-weekdays](../press-weekdays/README.md) | `npm i @brajesh31-dev/koma-press-weekdays` |
 | [imprint-month](../imprint-month/README.md) | `npm i @brajesh31-dev/koma-imprint-month` |
 | [edition-week](../edition-week/README.md) | `npm i @brajesh31-dev/koma-edition-week` |
+| [press-slot-grid](../press-slot-grid/README.md) | `npm i @brajesh31-dev/koma-press-slot-grid` |
+| [image-inspector](../image-inspector/README.md) | `npm i @brajesh31-dev/koma-image-inspector` |
+| [crop-window](../crop-window/README.md) | `npm i @brajesh31-dev/koma-crop-window` |
+| [turn-negative](../turn-negative/README.md) | `npm i @brajesh31-dev/koma-turn-negative` |
+| [press-compression](../press-compression/README.md) | `npm i @brajesh31-dev/koma-press-compression` |
+| [export-filename](../export-filename/README.md) | `npm i @brajesh31-dev/koma-export-filename` |
+| [attachment-sequence](../attachment-sequence/README.md) | `npm i @brajesh31-dev/koma-attachment-sequence` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
