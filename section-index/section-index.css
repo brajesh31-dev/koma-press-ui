@@ -1,0 +1,30 @@
+/* Core styles scope to the explicit index; other rules are local demo framing. */
+[data-section-index]{position:sticky;z-index:1;top:0;border-block:2px solid;background:var(--si-paper,#f5edda);color:var(--si-ink,#211a15);padding:6px 0}
+[data-section-index] *{box-sizing:border-box}
+[data-section-index] ul{margin:0;padding:0;list-style:none;display:flex;gap:6px}
+[data-section-index] li{flex:1;min-width:0}
+[data-section-index] a{display:grid;align-items:center;min-height:44px;color:inherit;text-decoration:none;padding:3px 6px;text-align:center;border:1px solid;overflow-wrap:anywhere;transition:background-color .16s ease,color .16s ease}
+[data-section-index] a[aria-current=location]{background:var(--si-rust,#932a1d);color:#fff5e2;box-shadow:inset 0 -3px #211a15}
+[data-section-index] a:hover:not([aria-current]){background:#e9dac0}
+[data-section-index] a:focus-visible,.si-log section:focus-visible{outline:3px solid #9b2d20;outline-offset:2px}
+.si-demo{margin:0;background:#f5edda;color:#211a15;font:16px/1.55 Georgia,serif}
+.si-demo *{box-sizing:border-box}
+.si-page{max-width:1000px;margin:auto;padding:clamp(14px,4vw,42px)}
+.si-page :is(h1,h2,p,figure){margin:0}
+.si-page h1{font-size:clamp(2.7rem,8vw,5.7rem);line-height:.92;letter-spacing:-.065em;margin:.14em 0 .26em}
+.si-page h2{line-height:1.05;font-size:clamp(1.7rem,5vw,2.8rem)}
+.si-page p+p{margin-top:.7em}
+.si-page header{border-top:5px solid;padding-top:12px}
+.si-page :is(.kicker,nav,figcaption){font:700 .76rem/1.35 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.si-page .kicker{color:#982e20}
+.si-page figure{margin:16px 0;border:2px solid;background:#211a15;color:#fff5e2}
+.si-page figure img{display:block;width:100%;height:clamp(124px,27vw,270px);object-fit:cover;object-position:50% 43%}
+.si-page figcaption{padding:7px 12px}
+.si-log section{scroll-margin-top:var(--si-offset,78px);min-height:65vh;padding:clamp(16px,5vw,55px);border:1px solid;border-bottom:0;background:#fff7e5}
+.si-log section:nth-child(even){background:#eadcc0}
+.si-log section:last-child{border-bottom:1px solid;min-height:calc(100vh - var(--si-offset,78px))}
+.si-log section h2{margin:.16em 0 .4em}
+.si-log section p{max-width:45ch}
+@media(max-width:380px){.si-page nav a{font-size:.66rem;letter-spacing:.045em}}
+@media(prefers-reduced-motion:reduce){[data-section-index] a{transition:none}}
+@media(forced-colors:active){[data-section-index] a[aria-current]{outline:2px solid Highlight;outline-offset:-4px}}
