@@ -14,3 +14,15 @@ Gutter Fold: headings/buttons, aria-expanded, explicit panel association and ine
 Print Count: native integer input with min/max, exact FormData and validity; price is unavailable for invalid input, buttons have accessible bound status, and reset is native.
 
 Ink Compare: labeled range input with meaningful percentage text, keyboard and pointer support, visible focus and a shared alternative description.
+
+Ink Toast: announcements are available to assistive technology, dismissal controls are keyboard accessible, and pause conditions preserve reading time.
+
+Chapter Pagination: actual addressable links, aria-current, native page-size selector, focus continuity, and bounds. Back/forward updates the actual slice.
+
+Sealed Password: native labeled input preserves value, caret, validity and reset; the toggle exposes its true visibility state. No password is sent.
+
+Drop Proof: accessible native file chooser, local MIME/signature/decode/size/capacity checks, truthful rejection reasons, focus restoration after remove.
+
+Edition Select: native radio group with named form value, disabled option, keyboard navigation and native reset.
+
+Reading Progress: a focusable labeled scroll region, native progress value and clear percentage text, keyboard scrolling, actual first/end jump controls, no false claims of comprehension.
