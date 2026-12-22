@@ -1,0 +1,13 @@
+{
+  "name": "@brajesh31-dev/koma-edition-week",
+  "version": "0.1.0",
+  "description": "An exact ISO week-year input and Monday–Sunday date proof",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {"type":"git","url":"git+https://github.com/brajesh31-dev/koma-press-ui.git","directory":"edition-week"},
+  "files": ["index.html", "edition-week.js", "edition-week.css", "weekly-imposition.webp", "README.md", "LICENSE", "NOTICE.md", "verify.cjs"],
+  "publishConfig": {"access":"public"},
+  "exports": {".":"./edition-week.js", "./style.css":"./edition-week.css", "./demo":"./index.html"},
+  "scripts": {"test":"node verify.cjs"}
+}
