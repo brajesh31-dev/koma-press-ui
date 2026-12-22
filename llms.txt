@@ -98,6 +98,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Chapter Snap](chapter-snap/README.md): Native multi-visible chapter strip with settled active chapter.
 - [Animation Timeline](animation-timeline/README.md): Control an authored three-track panel animation at its real elapsed position.
 - [Margin Annotation](margin-annotation/README.md): Attach editable local notes to exact passage IDs.
+- [Press Stopwatch](press-stopwatch/README.md): Time actual elapsed runs, capture laps and split times with pause, resume and reset.
+- [Signature Allocation](signature-allocation/README.md): Transfer whole paper signatures across three piles while conserving the total.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
