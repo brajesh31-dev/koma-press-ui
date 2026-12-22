@@ -161,6 +161,8 @@ npm pack ./panel-cut
 | [heatmap](../heatmap/README.md) | `npm i @brajesh31-dev/koma-heatmap` |
 | [rank-with-ties](../rank-with-ties/README.md) | `npm i @brajesh31-dev/koma-rank-with-ties` |
 | [missing-data-inspector](../missing-data-inspector/README.md) | `npm i @brajesh31-dev/koma-missing-data-inspector` |
+| [csv-import-preview](../csv-import-preview/README.md) | `npm i @brajesh31-dev/koma-csv-import-preview` |
+| [csv-export](../csv-export/README.md) | `npm i @brajesh31-dev/koma-csv-export` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
