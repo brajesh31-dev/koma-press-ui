@@ -1,0 +1,26 @@
+{
+  "name": "@brajesh31-dev/koma-section-index",
+  "version": "0.1.0",
+  "description": "Sticky, scroll-aware native section links for manga chapter reading",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "files": [
+    "index.html",
+    "section-index.js",
+    "section-index.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./section-index.js",
+    "./style.css": "./section-index.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs --pack"
+  }
+}
