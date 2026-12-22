@@ -164,6 +164,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Native Popover Action](native-popover-action/README.md): Native auto popover with real proof status selection and light dismissal.
 - [Dismissible Banner](dismissible-banner/README.md): Dismissible notice with local persistence and explicit restoration.
 - [Keyboard Focus Order Inspector](keyboard-focus-order-inspector/README.md): Actual bounded keyboard Tab focus audit recording control names and missing items.
+- [Sticky Action Header](sticky-action-header/README.md): Real sticky actions and scroll-driven active station with per-station review state.
+- [Nested Mega Menu](nested-mega-menu/README.md): Nested category disclosure navigation with actual selected details and hierarchical Escape.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
