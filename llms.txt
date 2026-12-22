@@ -142,6 +142,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Sparkline](sparkline/README.md): Actual numeric series sparkline with selectable sample and accessible values.
 - [Bar Chart](bar-chart/README.md): Editable signed bar values with real shared zero baseline and exact selected category.
 - [Stacked Bars](stacked-bars/README.md): Actual group category quantities and visible subtotals with keyboard legend filtering.
+- [Donut Allocation Chart](donut-allocation-chart/README.md): Actual proportional allocation ring, numeric table and category selection.
+- [Heatmap](heatmap/README.md): Editable numeric heatmap with keyboard cell selection, fixed scale and exact values.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
