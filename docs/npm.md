@@ -181,6 +181,8 @@ npm pack ./panel-cut
 | [keyboard-focus-order-inspector](../keyboard-focus-order-inspector/README.md) | `npm i @brajesh31-dev/koma-keyboard-focus-order-inspector` |
 | [sticky-action-header](../sticky-action-header/README.md) | `npm i @brajesh31-dev/koma-sticky-action-header` |
 | [nested-mega-menu](../nested-mega-menu/README.md) | `npm i @brajesh31-dev/koma-nested-mega-menu` |
+| [collapsible-aside](../collapsible-aside/README.md) | `npm i @brajesh31-dev/koma-collapsible-aside` |
+| [reading-focus-mode](../reading-focus-mode/README.md) | `npm i @brajesh31-dev/koma-reading-focus-mode` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
