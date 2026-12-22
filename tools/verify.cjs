@@ -66,6 +66,8 @@ try {
  assert.deepEqual(errors,[]);
  await require("../ledger-sort/verify.cjs")(page,base,width);
  assert.deepEqual(errors,[]);
+ await require("../receipt-reveal/verify.cjs")(page,base,width);
+ assert.deepEqual(errors,[]);
  await context.close();
  }
  await require("../station-nav/verify.cjs")(browser,base);
