@@ -302,3 +302,7 @@ Delimiter Sniffer: Labeled multiline input; real candidate results, row counts a
 Text Find/Replace: Native labels and controls, match count, actual text selection, undo and live status.
 
 Multi-step Undo/Redo: Native labeled textarea, undo/redo buttons, local keyboard shortcut handling and exact history counts.
+
+Duplicate List Checker: Labeled textarea, native checkboxes, text counts and table with actual line numbers.
+
+Character Category Inspector: Labeled textarea, category and cluster selects, actual numeric counts and code points in accessible text.
