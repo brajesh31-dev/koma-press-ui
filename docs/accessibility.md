@@ -354,3 +354,7 @@ Manifest Index Export: Labeled search and export scope, explicit counts, exact r
 Keyboard Shortcut Finder: Native search, select and result buttons, focus moves to actual shortcut detail heading.
 
 Shortcut Recorder: Native controls, focusable capture and test regions, Escape/Tab cancel without trapping or global binding.
+
+Focusable Reading Order: Named sample controls, actual visual and DOM order readouts, keyboard focus feedback, nontrapping Tab.
+
+Image Lightbox: Named thumbnail buttons, native modal, descriptive image alternatives and caption, Arrow/Escape and focus restoration.
