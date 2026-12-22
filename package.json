@@ -1,0 +1,25 @@
+{
+  "name": "@brajesh31-dev/koma-press-ui",
+  "version": "0.1.0",
+  "description": "Original manga-style interactive web components",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "panel-cut",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "SKILL.md",
+    "llms.txt"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
