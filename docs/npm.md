@@ -175,6 +175,8 @@ npm pack ./panel-cut
 | [pinned-quick-actions](../pinned-quick-actions/README.md) | `npm i @brajesh31-dev/koma-pinned-quick-actions` |
 | [list-grouping](../list-grouping/README.md) | `npm i @brajesh31-dev/koma-list-grouping` |
 | [overflow-action-toolbar](../overflow-action-toolbar/README.md) | `npm i @brajesh31-dev/koma-overflow-action-toolbar` |
+| [side-sheet](../side-sheet/README.md) | `npm i @brajesh31-dev/koma-side-sheet` |
+| [native-popover-action](../native-popover-action/README.md) | `npm i @brajesh31-dev/koma-native-popover-action` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
