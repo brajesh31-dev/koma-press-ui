@@ -120,6 +120,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Channel Inspector](channel-inspector/README.md): Extract true red, green, blue or alpha byte values as opaque grayscale PNG.
 - [Image Overlay](image-overlay/README.md): Blend a second local image over actual base pixels with selected opacity and PNG export.
 - [Image Histogram](image-histogram/README.md): Count actual image brightness bins, inspect exact pixel counts and export JSON.
+- [Recurrence Preview](recurrence-preview/README.md): Preview true weekly/monthly recurrence with month-end clamping and CSV export.
+- [Business Day Counter](business-day-counter/README.md): Count real Gregorian weekdays and weekends with explicit end-date inclusion.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
