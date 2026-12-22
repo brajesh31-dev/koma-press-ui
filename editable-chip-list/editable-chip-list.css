@@ -1,0 +1,36 @@
+koma-editable-chip-list{display:block;color:var(--chip-ink,#261d16);--chip-edge:#382a20;--chip-surface:#fff4dc;--chip-red:#a23226}
+koma-editable-chip-list [hidden]{display:none!important}
+.chip-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid var(--chip-edge);padding-bottom:6px}
+.chip-toolbar p{color:#534438;font:13px/1.35 system-ui,sans-serif;margin:0}
+koma-editable-chip-list ul{list-style:none;display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0;padding:0}
+koma-editable-chip-list li{display:flex;gap:5px;align-items:center;position:relative;max-width:100%;padding:5px;background:var(--chip-surface);border:1px solid var(--chip-edge);box-shadow:2px 2px var(--chip-edge)}
+koma-editable-chip-list li:has(.chip-editor){width:100%}
+koma-editable-chip-list [data-label]{font:800 15px/1.15 Georgia,serif;overflow-wrap:anywhere;padding:2px 4px;min-width:0}
+koma-editable-chip-list button{border:1px solid var(--chip-edge);border-radius:0;background:#fff9eb;color:var(--chip-ink,#261d16);cursor:pointer;min-height:44px;padding:5px 8px;text-wrap:nowrap;font:800 11px/1.15 system-ui,sans-serif}
+koma-editable-chip-list button:hover:not(:disabled){background:#edcdb1}
+koma-editable-chip-list button[data-save]{background:var(--chip-red);color:#fff9e9}
+koma-editable-chip-list button[data-save]:hover{background:#7c261d}
+koma-editable-chip-list button:disabled{opacity:.57;cursor:not-allowed}
+koma-editable-chip-list :is(input,button):focus-visible{outline:3px solid var(--chip-red);outline-offset:2px}
+.chip-editor{width:100%;padding:5px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:6px;animation:chip-open .22s cubic-bezier(.13,.7,.23,1) both}
+.chip-editor label{display:grid;gap:3px;min-width:0;font:800 11px ui-monospace,monospace;color:#603427;text-transform:uppercase;letter-spacing:.08em}
+.chip-editor input{width:100%;min-width:0;min-height:44px;border:1px solid var(--chip-edge);border-radius:0;background:#fffbef;color:#261d16;font:700 15px/1.1 system-ui,sans-serif;padding:4px 6px}
+.chip-editor input[aria-invalid=true]{border:2px solid var(--chip-red)}
+.chip-editor div{display:flex;gap:4px}
+.chip-editor [data-edit-error]{grid-column:1/-1;color:#8e2d21;font:800 11px/1.25 system-ui,sans-serif;margin:0}
+koma-editable-chip-list [data-empty]{font:12px/1.35 system-ui,sans-serif;margin:10px 0 0}
+.chip-demo,.chip-demo *{box-sizing:border-box}
+.chip-demo{margin:0;padding:clamp(10px,3vw,27px);background:#eee3d3;color:#261d16;--chip-ink:#261d16}
+.chip-sheet{max-width:850px;margin:auto}
+.chip-sheet header p{display:flex;justify-content:space-between;gap:8px;border-bottom:2px solid;margin:0;padding-bottom:6px;font:800 10px ui-monospace,monospace;letter-spacing:.09em}
+.chip-sheet header p span{color:#932e23}
+.chip-sheet h1{margin:11px 0;font:900 clamp(42px,8vw,79px)/.86 Georgia,serif;letter-spacing:-.083em}
+.chip-sheet h1 em{font-weight:400;color:#a33227}
+.chip-art{margin:0;position:relative;border:2px solid #261d16;background:#e4d2b6}
+.chip-art img{display:block;width:100%;height:clamp(112px,27vw,225px);object-fit:cover;object-position:50% 52%}
+.chip-art figcaption{font:800 9px ui-monospace,monospace;letter-spacing:.06em;position:absolute;top:6px;left:6px;background:#fff3d9;padding:5px 6px;border:1px solid}
+.chip-sheet form{position:relative;width:calc(100% - 12px);margin:-12px auto 0;padding:9px 10px;background:#fbefd8;border:2px solid #261d16;box-shadow:4px 4px #261d16}
+@keyframes chip-open{from{transform:translateY(3px);opacity:.65}to{transform:translateY(0);opacity:1}}
+@media(max-width:480px){koma-editable-chip-list li{width:100%}.chip-sheet form{width:100%}}
+@media(prefers-reduced-motion:reduce){.chip-editor{animation:none}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
