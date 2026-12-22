@@ -8,6 +8,12 @@ Original manga-inspired, dependency-free interactive controls.
 - [Gutter Fold](gutter-fold/README.md): Single-open accordion with interruptible paper folds and focus management.
 - [Print Count](print-count/README.md): Bounded native quantity, exact subtotal, form reset and validation.
 - [Ink Compare](ink-compare/README.md): Registered manga printing plates with reversible accessible comparison.
+- [Ink Toast](ink-toast/README.md): Typed live notices with individual/all dismissal and timer pause.
+- [Chapter Pagination](chapter-pagination/README.md): Real page slices, native links, browser history and page size.
+- [Sealed Password](sealed-password/README.md): Native password toggle, exact form value, length validation.
+- [Drop Proof](drop-proof/README.md): Local file intake with decode validation, preview, remove and re-add.
+- [Edition Select](edition-select/README.md): Illustrated print edition radio choice, disabled option and reset.
+- [Reading Progress](reading-progress/README.md): Actual scroll-position progress and jump controls.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [License](LICENSE) and [Notice](NOTICE.md)
