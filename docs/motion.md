@@ -210,3 +210,7 @@ Interval Cues: Phase stations, round and progress follow actual remaining time a
 Ink Stereo Balance: Twin gain bars reflect actual configured left/right gains; explicit stop and center.
 
 Tape Loop Region: Tape band follows applied sample bounds; moving stripe runs only while actual loop plays.
+
+Press Playback Rate: Mechanical gear movement follows actual playback and selected drive ratio.
+
+Waveform Cut: Waveform drawn from actual sample extrema; strip follows selected indices.
