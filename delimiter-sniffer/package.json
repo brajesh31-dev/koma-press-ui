@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-delimiter-sniffer",
+  "version": "0.1.0",
+  "description": "Quote-aware delimiter evidence and conservative ambiguous or inconsistent detection",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "delimiter-sniffer"
+  },
+  "files": [
+    "index.html",
+    "delimiter-sniffer.js",
+    "delimiter-sniffer.css",
+    "delimiter-sniffer.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./delimiter-sniffer.js",
+    "./style.css": "./delimiter-sniffer.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
