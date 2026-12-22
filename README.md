@@ -4,9 +4,46 @@ A manga-print UI library, with original character artwork, tactile ink choreogra
 
 [Live gallery](https://brajesh31-dev.github.io/koma-press-ui/) · [Component documentation](./panel-cut/README.md)
 
+<p align="center">
+  <img src="panel-cut/arrival.webp" width="30%" alt="Original illustrated manga chapter panel">
+  <img src="station-nav/bookshop.webp" width="30%" alt="Original rainbound bookshop scene">
+  <img src="ink-compare/rooftop-tone.webp" width="30%" alt="Original inked manga printing plate">
+</p>
+
+<p align="center">
+  <a href="https://brajesh31-dev.github.io/koma-press-ui/">Explore the live gallery</a> ·
+  <a href="docs/integration.md">Integration guide</a> ·
+  <a href="docs/motion.md">Motion design</a> ·
+  <a href="docs/accessibility.md">Accessibility</a>
+</p>
+
+## Table of contents
+
+- [Components](#components)
+- [Install](#install)
+- [Design system](#design-system)
+- [Development](#development)
+- [License](#license)
+
+## Project structure
+
+The root gallery displays the actual standalone demos and filters by category, not pre-rendered screenshots. Each component ships its own HTML, CSS, JavaScript, original WebP assets, package manifest and usage documentation. Runtime dependencies are not required.
+
+```text
+koma-press-ui/
+├── index.html          Interactive component gallery
+├── gallery.js          Search and category filtering
+├── <component>/        Independent source, artwork, package and README
+├── docs/               Architecture, accessibility, integration and choreography
+├── tools/              Catalog, browser and clean-package verification
+└── .github/workflows/  Required GitHub Actions verification and Pages deployment
+```
+
+See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and [planned roadmap](docs/roadmap.md). Planned component names are not release claims.
+
 ## Components
 
-56 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+64 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -66,6 +103,14 @@ A manga-print UI library, with original character artwork, tactile ink choreogra
 | Channel Preferences | Independent native channel checkboxes and actual form values | [Open](./channel-preferences/index.html) | [Folder](./channel-preferences) |
 | Reference URL | Native HTTP/HTTPS-only URL validation and exact local preview | [Open](./reference-url/index.html) | [Folder](./reference-url) |
 | Export Split Button | Actual local text or JSON download with accurate object URL lifecycle | [Open](./export-split-button/index.html) | [Folder](./export-split-button) |
+| Manga Glossary | Semantic searchable glossary with actual terms and alphabetical jump links | [Open](./manga-glossary/index.html) | [Folder](./manga-glossary) |
+| Ink Progress Steps | Real controlled step statuses, optional skipping and exact advance/Undo | [Open](./ink-progress-steps/index.html) | [Folder](./ink-progress-steps) |
+| Proof Checklist | Native checklist with indeterminate master and disabled item handling | [Open](./proof-checklist/index.html) | [Folder](./proof-checklist) |
+| Offset Grid | Real responsive column preference with bounded available choices | [Open](./offset-grid/index.html) | [Folder](./offset-grid) |
+| Ink Calendar Grid | Actual date grid with month/year navigation and unavailable dates | [Open](./ink-calendar-grid/index.html) | [Folder](./ink-calendar-grid) |
+| Form Draft Save | Consent-based real browser draft save, restore and clear | [Open](./form-draft-save/index.html) | [Folder](./form-draft-save) |
+| Input Mask | Actual leading-zero fictional reference formatting and unmasked form value | [Open](./input-mask/index.html) | [Folder](./input-mask) |
+| Ink Color Input | Native color input synchronized with validated editable hex and proof preview | [Open](./ink-color-input/index.html) | [Folder](./ink-color-input) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -129,6 +174,14 @@ npm pack ./local-file-digest
 npm pack ./channel-preferences
 npm pack ./reference-url
 npm pack ./export-split-button
+npm pack ./manga-glossary
+npm pack ./ink-progress-steps
+npm pack ./proof-checklist
+npm pack ./offset-grid
+npm pack ./ink-calendar-grid
+npm pack ./form-draft-save
+npm pack ./input-mask
+npm pack ./ink-color-input
 npm pack
 ```
 
@@ -138,6 +191,8 @@ Every component has HTML, JavaScript, CSS, its own WebP artwork, documentation a
 Cream paper, one vermilion spot ink, strong black gutters, hand-inked fictional manga composition. Animation responds to a real interaction, with a coherent reverse path and optional sound. Never rely on sound or artwork alone to convey state. See [motion](docs/motion.md) and [accessibility](docs/accessibility.md).
 
 ## Development
+
+See [the npm install guide](docs/npm.md), [support](SUPPORT.md), [contribution guide](CONTRIBUTING.md), and [security reporting](SECURITY.md).
 ```sh
 python -m http.server 8000
 ```
