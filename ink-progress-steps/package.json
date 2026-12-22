@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/koma-ink-progress-steps",
+  "version": "0.1.0",
+  "description": "Controlled, accessible manga workflow status tracker",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "ink-progress-steps.js",
+    "ink-progress-steps.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "workflow-demo.js"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./ink-progress-steps.js",
+    "./style.css": "./ink-progress-steps.css",
+    "./demo": "./index.html"
+  }
+}
