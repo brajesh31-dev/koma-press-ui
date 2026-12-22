@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>Image Inspector | Koma Press</title><link rel="stylesheet" href="image-inspector.css"><script type="module" src="image-inspector.js"></script></head>
+<body class="inspector-demo"><main class="inspector-page">
+<header class="inspector-mast"><span>KOMA PRESS / DARKROOM</span><span>81 • IMAGE METADATA</span></header>
+<figure class="inspector-art"><img src="negative-reader.webp" alt="A manga darkroom worker checks a strip of negatives under a viewing lamp" width="1248" height="832"><figcaption><span>LOCAL DARKROOM / 81</span><h1>Image <em>inspector.</em></h1></figcaption></figure>
+<koma-image-inspector>
+<div class="inspector-chooser"><div><label for="inspect-file">Choose a local picture</label><p id="inspect-help">PNG, JPEG or WebP, up to 16 MiB. Never uploaded.</p><input id="inspect-file" type="file" accept="image/png,image/jpeg,image/webp" data-inspect-file aria-describedby="inspect-help" disabled></div><button type="button" data-inspect-clear disabled>Clear</button></div>
+<p class="inspector-status" role="status" data-inspect-status>Choose a picture to inspect.</p>
+<figure class="inspector-proof" data-inspect-result hidden>
+<img data-inspect-preview alt="Selected local picture">
+<figcaption><h2 data-inspect-name></h2><dl><div><dt>Format</dt><dd data-inspect-format></dd></div><div><dt>Decoded size</dt><dd data-inspect-dimensions></dd></div><div><dt>Aspect</dt><dd data-inspect-aspect></dd></div><div><dt>File size</dt><dd data-inspect-bytes></dd></div><div><dt>Orientation metadata</dt><dd data-inspect-orientation></dd></div></dl></figcaption>
+</figure>
+</koma-image-inspector>
+</main></body></html>
