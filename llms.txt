@@ -174,6 +174,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Hyphenation Proof](hyphenation-proof/README.md): Native CSS hyphenation controls with language and measurable wrapping effects.
 - [Font Family Proof](font-family-proof/README.md): Native generic font family selector and measured text metrics.
 - [Text Emphasis Editor](text-emphasis-editor/README.md): Real selected-text emphasis ranges with overlapping marks and safe literal preview.
+- [Code Wrap Preview](code-wrap-preview/README.md): Actual preformatted code wrapping and measured horizontal overflow.
+- [Manifest Index Export](manifest-index-export/README.md): Actual generated component package index with search and exact JSON download.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
