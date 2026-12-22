@@ -250,3 +250,7 @@ Schedule Overlap: Full-day timeline highlights only the genuine shared interval.
 Reading Session Log: Active elapsed clock runs from monotonic time and saved history displays real durations.
 
 Percentage Calculator: Proportion strip follows actual bounded percentage magnitude and signed state.
+
+Aspect Ratio Calculator: Preview frame represents the actual resulting ratio and shows reduced target/actual values.
+
+Print Shipping Weight: Scale readout responds to real area and mass calculations, not a simulated weighing claim.
