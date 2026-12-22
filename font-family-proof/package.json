@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-font-family-proof",
+  "version": "0.1.0",
+  "description": "Native generic font family selector and measured text metrics",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "font-family-proof"
+  },
+  "files": [
+    "index.html",
+    "font-family-proof.js",
+    "font-family-proof.css",
+    "font-family-proof.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./font-family-proof.js",
+    "./style.css": "./font-family-proof.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
