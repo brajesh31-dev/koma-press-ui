@@ -290,3 +290,7 @@ Heatmap: Real table, row and column labels, exact numeric values, fixed-scale le
 Rank with Ties: Labeled score fields and method controls, real table, explicit tied rank and live summary.
 
 Missing Data Inspector: Labeled editor, explicit state labels, header cells and summary counts; invalid data clears stale results.
+
+CSV Import Preview: Labeled paste and file controls, explicit parse errors and accessible preview table.
+
+CSV Export: Native input labels, explicit spreadsheet formula protection, exact textual preview and keyboard-accessible download.
