@@ -150,6 +150,8 @@
     "proof-selection-limit",
     "dependent-numeric-bounds",
     "deadline-difference",
+    "dataset-diff-table",
+    "sparkline",
     "docs",
     "README.md",
     "LICENSE",
