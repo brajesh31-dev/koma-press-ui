@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-missing-data-inspector",
+  "version": "0.1.0",
+  "description": "Actual absent/null/blank versus zero/false/present classifications with filters",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "missing-data-inspector"
+  },
+  "files": [
+    "index.html",
+    "missing-data-inspector.js",
+    "missing-data-inspector.css",
+    "missing-data-inspector.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./missing-data-inspector.js",
+    "./style.css": "./missing-data-inspector.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
