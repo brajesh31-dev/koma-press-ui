@@ -1,0 +1,115 @@
+.night-mode-switch, .night-mode-switch * { box-sizing: border-box; }
+.nm-demo { margin: 0; font-family: Georgia, serif; }
+.night-mode-switch {
+  --paper: #eee3cd;
+  --page: #fff4db;
+  --ink: #211910;
+  --accent: #942b1c;
+  --caption: #fff4db;
+  --caption-bg: #211910;
+  --track: #dfccb0;
+  color-scheme: light;
+  background: var(--paper);
+  color: var(--ink);
+  min-height: 100vh;
+  padding: clamp(16px, 4vw, 40px) max(14px, calc((100vw - 882px) / 2));
+  transition: background-color .25s ease, color .25s ease;
+}
+.night-mode-switch[data-theme="night"] {
+  --paper: #1b1717;
+  --page: #2d2224;
+  --ink: #f7e6c6;
+  --accent: #ff957c;
+  --caption: #f7e6c6;
+  --caption-bg: #1b1717;
+  --track: #9a3226;
+  color-scheme: dark;
+}
+.night-mode-switch header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 12px;
+  border-block: 3px solid;
+  padding: 10px 0;
+  margin-bottom: clamp(18px, 4vw, 40px);
+}
+.night-mode-switch header, .night-mode-switch .plate, .night-mode-switch figcaption, .night-mode-switch label {
+  font: bold .72rem/1.4 ui-monospace, monospace;
+  letter-spacing: .09em;
+}
+.night-mode-switch .reading-room {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  border: 3px solid;
+  background: var(--page);
+  box-shadow: 5px 5px var(--accent);
+  transition: background-color .25s ease;
+}
+.night-mode-switch .copy { align-self: center; padding: clamp(14px, 3.7vw, 39px); }
+.night-mode-switch .copy h1 {
+  margin: .3em 0;
+  font-size: clamp(2.85rem, 7.2vw, 5.5rem);
+  line-height: .86;
+  letter-spacing: -.065em; word-spacing: .06em;
+}
+.night-mode-switch .copy h1 span, .night-mode-switch .plate { color: var(--accent); }
+.night-mode-switch .copy p:not(.plate) { font-size: 1.08rem; line-height: 1.42; max-width: 27ch; }
+.night-mode-switch .copy label {
+  border-top: 1px solid;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 52px;
+  cursor: pointer;
+  margin-top: 26px;
+}
+.night-mode-switch .copy label[hidden] { display: none; }
+.night-mode-switch .copy input { position: absolute; right: 0; width: 56px; height: 44px; opacity: 0; margin: 0; cursor: pointer; }
+.night-mode-switch .track {
+  display: block;
+  width: 56px;
+  height: 29px;
+  border: 2px solid;
+  border-radius: 20px;
+  background: var(--track);
+  padding: 3px;
+  pointer-events: none;
+}
+.night-mode-switch .track::before {
+  content: '';
+  display: block;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  background: var(--ink);
+  transition: transform .18s ease-out;
+}
+.night-mode-switch .copy input:checked + .track::before { transform: translateX(25px); }
+.night-mode-switch .copy input:focus-visible + .track { outline: 3px solid var(--accent); outline-offset: 4px; }
+.night-mode-switch .reading-room figure { margin: 0; border-left: 3px solid; display: grid; grid-template-rows: 1fr auto; min-width: 0; }
+.night-mode-switch .reading-room img { display: block; width: 100%; height: 100%; min-height: 0; aspect-ratio: 1; object-fit: cover; }
+.night-mode-switch .reading-room figcaption { padding: 9px 13px; color: var(--caption); background: var(--caption-bg); }
+@media (max-width: 650px) {
+  .night-mode-switch .reading-room { grid-template-columns: minmax(0, 1fr); }
+  .night-mode-switch .reading-room figure { border-left: 0; border-top: 3px solid; }
+  .night-mode-switch .reading-room img { aspect-ratio: 3 / 2; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .night-mode-switch, .night-mode-switch .reading-room, .night-mode-switch .track::before { transition: none; }
+}
+
+.night-mode-switch .nm-settings { display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;font:11px/1.2 ui-monospace,monospace; }
+.night-mode-switch [data-night-mode-reset] { background:transparent;border:0;border-bottom:1px solid;padding:5px 1px;min-height:44px;color:var(--accent);font:700 10px/1 ui-monospace,monospace;cursor:pointer; }
+.night-mode-switch [data-night-mode-reset]:disabled { opacity:.65;cursor:default; }
+.night-mode-switch [data-night-mode-reset]:focus-visible { outline:2px solid var(--accent);outline-offset:3px; }
+@media(max-width:650px){
+ .night-mode-switch header {margin-bottom:10px;padding-block:8px;font-size:10px}
+ .night-mode-switch .copy h1 {font-size:clamp(2.25rem,9.5vw,3.65rem)}
+ .night-mode-switch .copy p:not(.plate) {font-size:.9rem;line-height:1.4}
+ .night-mode-switch .copy label {margin-top:14px}
+ .night-mode-switch .reading-room img {height:auto;aspect-ratio:1.8}
+}
+@media(forced-colors:active){.night-mode-switch .track::before{background:ButtonText;forced-color-adjust:none}}
