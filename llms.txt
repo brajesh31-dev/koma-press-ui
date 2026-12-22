@@ -110,6 +110,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Waveform Cut](waveform-cut/README.md): Select, audition and download exact sample bounds as a WAV.
 - [Fade Envelope](fade-envelope/README.md): Apply genuine fade-in and fade-out, compare amplitude, audition and export processed audio.
 - [Press Metronome](press-metronome/README.md): Schedule audible local accented clicks at selectable BPM and beats per measure.
+- [Contact Sheet Builder](contact-sheet-builder/README.md): Arrange real local image pixels in a selected grid and export composited PNG.
+- [Metadata-Clean Copy](metadata-clean-copy/README.md): Re-encode decoded image pixels into a fresh PNG and measure known PNG text/Exif chunks.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
