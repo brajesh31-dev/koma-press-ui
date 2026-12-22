@@ -176,6 +176,8 @@
     "native-popover-action",
     "dismissible-banner",
     "keyboard-focus-order-inspector",
+    "sticky-action-header",
+    "nested-mega-menu",
     "docs",
     "README.md",
     "LICENSE",
