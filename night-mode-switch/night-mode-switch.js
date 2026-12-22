@@ -37,6 +37,14 @@ export function mountNightModeSwitch(root){
   if(key)try{win.localStorage.setItem(key,override);stored=true;}catch{/* Continue in memory. */}
   paint();publish();
  }
+ // Some touch-capable Chromium sessions deliver Space down/up to a focused checkbox without issuing the native click.
+ // Handle only Space, prevent its native activation on both phases, and invoke exactly one checkbox click on keyup.
+ let spacePressed=false;
+ const isSpace=e=>e.key===' '||e.key==='Spacebar';
+ function onKeyDown(e){if(!isSpace(e))return;e.preventDefault();if(!e.repeat)spacePressed=true;}
+ function onKeyUp(e){if(!isSpace(e))return;e.preventDefault();const pressed=spacePressed;spacePressed=false;if(pressed&&!control.disabled&&docActive())control.click();}
+ function docActive(){return root.ownerDocument.activeElement===control;}
+ function onBlur(){spacePressed=false;}
  function followDevice(){
   if(!override)return;
   override=undefined;stored=false;
@@ -50,6 +58,9 @@ export function mountNightModeSwitch(root){
   destroy(){
    system.removeEventListener('change',onDevice);
    control.removeEventListener('change',onToggle);
+   control.removeEventListener('keydown',onKeyDown);
+   control.removeEventListener('keyup',onKeyUp);
+   control.removeEventListener('blur',onBlur);
    reset?.removeEventListener('click',followDevice);
    mounted.delete(root);
   }
@@ -57,6 +68,9 @@ export function mountNightModeSwitch(root){
  mounted.set(root,controller);
  system.addEventListener('change',onDevice);
  control.addEventListener('change',onToggle);
+ control.addEventListener('keydown',onKeyDown);
+ control.addEventListener('keyup',onKeyUp);
+ control.addEventListener('blur',onBlur);
  reset?.addEventListener('click',followDevice);
  paint();
  if(label)label.hidden=false;
