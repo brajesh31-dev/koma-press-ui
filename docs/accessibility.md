@@ -274,3 +274,7 @@ Proof Selection Limit: Native checkbox semantics, understandable capacity status
 Dependent Numeric Bounds: Stock and count labels, explicit bounds, aria-invalid and status; invalid count excluded from submission.
 
 Deadline Difference: Native labeled date-time fields, explicit timezone, live text summary and keyboard-accessible swap/reset.
+
+Dataset Diff Table: Labeled inputs, real table with headers and status text; change classes never depend on color alone.
+
+Sparkline: Labeled input and native sample slider, text summary and complete accessible sample list.
