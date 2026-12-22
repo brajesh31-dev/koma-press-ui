@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-126 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+128 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -173,6 +173,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Schedule Overlap | Measure actual overlap of two same-day time sessions in minutes | [Open](./schedule-overlap/index.html) | [Folder](./schedule-overlap) |
 | Reading Session Log | Record actual elapsed reading sessions, persist completed history, remove and total entries | [Open](./reading-session-log/index.html) | [Folder](./reading-session-log) |
 | Percentage Calculator | Compute percentage of, part as percent and signed relative change with exact local result | [Open](./percentage-calculator/index.html) | [Folder](./percentage-calculator) |
+| Aspect Ratio Calculator | Compute exact rounded proportional dimensions with one dimension locked | [Open](./aspect-ratio-calculator/index.html) | [Folder](./aspect-ratio-calculator) |
+| Print Shipping Weight | Estimate paper and packing mass from entered dimensions, GSM, count and tare | [Open](./print-shipping-weight/index.html) | [Folder](./print-shipping-weight) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -306,6 +308,8 @@ npm pack ./date-range-picker
 npm pack ./schedule-overlap
 npm pack ./reading-session-log
 npm pack ./percentage-calculator
+npm pack ./aspect-ratio-calculator
+npm pack ./print-shipping-weight
 npm pack
 ```
 
