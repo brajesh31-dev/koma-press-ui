@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ledger Columns · Koma Press</title>
+<link rel="stylesheet" href="./ledger-columns.css">
+<script src="./ledger-columns.js" defer></script>
+</head>
+<body>
+<main>
+<header class="mast"><strong>KOMA PRESS</strong><span>PRODUCTION LEDGER</span></header>
+<div class="intro"><h1>Ledger Columns</h1><p>Choose which details appear in the artwork inventory.</p></div>
+<img class="banner" src="./bindery.webp" alt="Letterpress tools and a vermilion ink dish on a bindery worktable">
+<section class="ledger" aria-labelledby="inventory">
+  <form id="column-settings">
+    <fieldset>
+      <legend>Visible columns</legend>
+      <label><input type="checkbox" name="title" checked disabled> Title <small>required</small></label>
+      <label><input type="checkbox" name="component" checked> Component</label>
+      <label><input type="checkbox" name="file" checked> Source file</label>
+      <label><input type="checkbox" name="format"> Format</label>
+    </fieldset>
+    <button type="reset">Reset columns</button>
+  </form>
+  <table>
+    <caption id="inventory">Koma Press artwork inventory</caption>
+    <thead><tr><th scope="col">Title</th><th scope="col" data-column="component">Component</th><th scope="col" data-column="file">Source file</th><th scope="col" data-column="format" hidden>Format</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Arrival</th><td data-column="component">Panel Cut</td><td data-column="file">arrival.webp</td><td data-column="format" hidden>WebP</td></tr>
+      <tr><th scope="row">Horizon</th><td data-column="component">Panel Cut</td><td data-column="file">horizon.webp</td><td data-column="format" hidden>WebP</td></tr>
+      <tr><th scope="row">Turn</th><td data-column="component">Panel Cut</td><td data-column="file">turn.webp</td><td data-column="format" hidden>WebP</td></tr>
+      <tr><th scope="row">Ink Studio</th><td data-column="component">Speech Note</td><td data-column="file">ink-studio.webp</td><td data-column="format" hidden>WebP</td></tr>
+    </tbody>
+  </table>
+</section>
+</main>
+</body>
+</html>
