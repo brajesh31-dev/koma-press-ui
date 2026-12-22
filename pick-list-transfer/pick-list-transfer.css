@@ -1,0 +1,48 @@
+.koma-pick-page{margin:0;background:#e8dac0;color:#281b13;font:15px/1.45 system-ui,sans-serif}
+.koma-pick-workbench{--pick-ink:#281b13;--pick-red:#a83022;--pick-sheet:#fcf0d8;max-width:1050px;margin:auto;padding:clamp(13px,3vw,30px);border-inline:1px solid #a18a6b;background:var(--pick-sheet)}
+.koma-pick-workbench *,koma-pick-list-transfer *{box-sizing:border-box}
+:is(.koma-pick-workbench,koma-pick-list-transfer) [hidden]{display:none!important}
+.koma-pick-mast,.koma-pick-kicker,.koma-pick-plate figcaption,.koma-pick-output strong,.koma-pick-pane legend span{font:800 11px/1.2 ui-monospace,monospace;letter-spacing:.1em}
+.koma-pick-mast{display:flex;justify-content:space-between;gap:10px;border-block:2px solid;padding:8px 0}
+.koma-pick-mast span:last-child,.koma-pick-kicker{color:var(--pick-red)}
+.koma-pick-lead{display:grid;grid-template-columns:1fr minmax(170px,29ch);align-items:end;gap:10px 20px;margin:14px 0}
+.koma-pick-lead p{margin:0}
+.koma-pick-lead>p{font-size:13px}
+.koma-pick-lead h1{font:900 clamp(34px,7.1vw,75px)/.9 Georgia,serif;letter-spacing:-.075em;margin:6px 0 0}
+.koma-pick-lead h1 em{color:var(--pick-red)}
+.koma-pick-plate{margin:0 0 17px;border:2px solid;box-shadow:4px 4px var(--pick-ink);position:relative}
+.koma-pick-plate img{display:block;width:100%;height:clamp(85px,19vw,156px);object-fit:cover;object-position:50% 63%}
+.koma-pick-plate figcaption{border-top:1px solid;padding:5px 8px;font-size:9px}
+koma-pick-list-transfer{--pick-ink:#281b13;--pick-red:#a83022;--pick-sheet:#fcf0d8;display:block;min-width:0;color:var(--pick-ink);font:14px/1.4 system-ui,sans-serif}
+.koma-pick-panes{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.koma-pick-pane{margin:0;padding:9px;border:2px solid var(--pick-ink);min-width:0;background:#eddcc0;display:flex;flex-direction:column}
+.koma-pick-pane[data-pane="chosen"]{border-color:var(--pick-red);background:#f3e1c1}
+.koma-pick-pane legend{font:900 23px/1.1 Georgia,serif;padding-inline:4px;letter-spacing:-.03em}
+.koma-pick-pane legend span{padding:3px 4px;color:#fff;background:var(--pick-ink);vertical-align:middle}
+.koma-pick-pane[data-pane="chosen"] legend span{background:var(--pick-red)}
+.koma-pick-rows{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:5px;max-height:260px;overflow:auto;overscroll-behavior:contain}
+.koma-pick-rows li{border:1px solid #a18165;border-left:3px solid #705642;background:#fff8e8}
+.koma-pick-rows li:has(input:checked){border-left-color:var(--pick-red);background:#fcebd1}
+.koma-pick-rows li label{display:grid;grid-template-columns:18px minmax(0,1fr);align-items:center;column-gap:8px;min-height:44px;padding:4px 6px;cursor:pointer;overflow-wrap:anywhere}
+.koma-pick-rows strong,.koma-pick-rows small{display:block}
+.koma-pick-rows strong{font:800 15px/1.15 Georgia,serif}
+.koma-pick-rows small{font-size:11px;line-height:1.15;margin-top:2px}
+.koma-pick-checkbox{accent-color:var(--pick-red);width:17px;height:17px;margin:0}
+.koma-pick-pane button,.koma-pick-form-actions button,.koma-pick-bar button{font:800 12px/1.16 system-ui,sans-serif;min-height:44px;padding:5px 8px;border:1px solid var(--pick-ink);color:var(--pick-ink);background:#fff8e8;cursor:pointer}
+.koma-pick-pane button{width:100%;margin-top:auto}
+.koma-pick-pane [data-move],.koma-pick-form-actions button[type=submit]{background:var(--pick-ink);color:#fff}
+.koma-pick-pane button:disabled,.koma-pick-bar button:disabled{opacity:.56;cursor:default}
+.koma-pick-pane button:hover:not(:disabled),.koma-pick-bar button:hover:not(:disabled),.koma-pick-form-actions button:hover{box-shadow:2px 2px var(--pick-red)}
+.koma-pick-empty{min-height:42px;margin:0 0 7px;font-size:12px}
+.koma-pick-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;min-height:44px;gap:4px 8px;margin-top:5px}
+.koma-pick-bar p{margin:0;font-size:12px;font-weight:800;color:var(--pick-red)}
+.koma-pick-bar button{margin-left:auto}
+.koma-pick-form-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:7px;padding-top:8px;border-top:1px dashed #866650;font-size:12px}
+.koma-pick-output{display:block;font:12px/1.4 ui-monospace,monospace;margin-top:6px;overflow-wrap:anywhere}
+.koma-pick-output strong{color:var(--pick-red)}
+:is(.koma-pick-workbench,koma-pick-list-transfer) :is(button,input):focus-visible{outline:2px solid var(--pick-red);outline-offset:2px}
+.koma-pick-rows [data-transfer="forward"]{--koma-pick-from:-13px;animation:koma-pick-slip .26s cubic-bezier(.17,.8,.35,1) both}
+.koma-pick-rows [data-transfer="back"]{--koma-pick-from:13px;animation:koma-pick-slip .26s cubic-bezier(.17,.8,.35,1) both}
+@keyframes koma-pick-slip{from{opacity:.45;transform:translateX(var(--koma-pick-from)) rotate(-1deg)}to{opacity:1;transform:none}}
+@media(max-width:500px){.koma-pick-lead{grid-template-columns:1fr;gap:4px}.koma-pick-lead h1{font-size:clamp(30px,9.25vw,48px)}.koma-pick-panes{gap:7px}.koma-pick-pane{padding:5px}.koma-pick-rows li label{column-gap:5px;padding:4px}.koma-pick-rows strong{font-size:13px}.koma-pick-rows small{font-size:10px}.koma-pick-pane legend{font-size:19px}}
+@media(prefers-reduced-motion:reduce){.koma-pick-rows [data-transfer]{animation:none}}
