@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/koma-inline-edit",
+  "version": "0.1.0",
+  "description": "Inline editor for a local galley record",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "inline-edit"
+  },
+  "files": [
+    "index.html",
+    "inline-edit.js",
+    "inline-edit.css",
+    "galley.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "exports": {
+    ".": "./inline-edit.js",
+    "./style.css": "./inline-edit.css",
+    "./demo": "./index.html"
+  }
+}
