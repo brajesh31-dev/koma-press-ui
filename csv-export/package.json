@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-csv-export",
+  "version": "0.1.0",
+  "description": "Editable local records with RFC-style quoted CSV, optional formula protection and actual download",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "csv-export"
+  },
+  "files": [
+    "index.html",
+    "csv-export.js",
+    "csv-export.css",
+    "csv-export.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./csv-export.js",
+    "./style.css": "./csv-export.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
