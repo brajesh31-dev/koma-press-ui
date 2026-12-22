@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-bar-chart",
+  "version": "0.1.0",
+  "description": "Editable signed bar values with real shared zero baseline and exact selected category",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "bar-chart"
+  },
+  "files": [
+    "index.html",
+    "bar-chart.js",
+    "bar-chart.css",
+    "bar-chart.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./bar-chart.js",
+    "./style.css": "./bar-chart.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
