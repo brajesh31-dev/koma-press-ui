@@ -122,6 +122,8 @@
     "waveform-cut",
     "fade-envelope",
     "press-metronome",
+    "contact-sheet-builder",
+    "metadata-clean-copy",
     "docs",
     "README.md",
     "LICENSE",
