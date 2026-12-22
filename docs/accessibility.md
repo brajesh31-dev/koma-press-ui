@@ -298,3 +298,7 @@ CSV Export: Native input labels, explicit spreadsheet formula protection, exact 
 JSON Validator: Labeled multiline input, invalid state and literal parser errors; numeric structure counts available as text.
 
 Delimiter Sniffer: Labeled multiline input; real candidate results, row counts and ambiguity in text; keyboard-accessible inspection.
+
+Text Find/Replace: Native labels and controls, match count, actual text selection, undo and live status.
+
+Multi-step Undo/Redo: Native labeled textarea, undo/redo buttons, local keyboard shortcut handling and exact history counts.
