@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-press-metronome",
+  "version": "0.1.0",
+  "description": "Local Web Audio metronome with real selectable BPM and audible measure accents",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "press-metronome"
+  },
+  "files": [
+    "index.html",
+    "press-metronome.js",
+    "press-metronome.css",
+    "press-metronome.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./press-metronome.js",
+    "./style.css": "./press-metronome.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
