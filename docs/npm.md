@@ -115,6 +115,8 @@ npm pack ./panel-cut
 | [margin-annotation](../margin-annotation/README.md) | `npm i @brajesh31-dev/koma-margin-annotation` |
 | [press-stopwatch](../press-stopwatch/README.md) | `npm i @brajesh31-dev/koma-press-stopwatch` |
 | [signature-allocation](../signature-allocation/README.md) | `npm i @brajesh31-dev/koma-signature-allocation` |
+| [press-audio-transport](../press-audio-transport/README.md) | `npm i @brajesh31-dev/koma-press-audio-transport` |
+| [paper-measure](../paper-measure/README.md) | `npm i @brajesh31-dev/koma-paper-measure` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
