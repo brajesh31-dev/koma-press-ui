@@ -346,3 +346,7 @@ Hyphenation Proof: Text reflows directly, without animation.
 Font Family Proof: Typeface and size update directly without animation.
 
 Text Emphasis Editor: Preview updates immediately; no decorative motion.
+
+Code Wrap Preview: Text reflows directly without nonessential motion.
+
+Manifest Index Export: Search and preview update in place with no decorative motion.
