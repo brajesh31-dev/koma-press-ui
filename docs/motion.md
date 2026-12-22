@@ -182,3 +182,15 @@ Proof Cell Edit: Committed edits update the real line and grand totals; per-row 
 Ledger Widths: Pointer and numeric changes affect measured widths; cancel and undo restore.
 
 Proof Row Details: Details open below the correct row; updated job data keeps still-valid IDs.
+
+Proof Tree: Disclosure reveals child branches and collapses safely.
+
+Binding Checklist: Branch checks roll up partial state and support undo.
+
+Press File Intake: Files enter accepted or rejected lists; local removal clears selection.
+
+Chapter Snap: Real touch/wheel scroll settles to chapter; navigation reverses and resize aligns.
+
+Animation Timeline: Pause freezes exact frame; scrub, restart, resume and end.
+
+Margin Annotation: A saved annotation marks its passage; remove and Undo restore specific note.
