@@ -158,6 +158,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Favorite Collection Manager](favorite-collection-manager/README.md): Multi-item favorites collection independent of a single bookmark toggle.
 - [Recent Item History](recent-item-history/README.md): Actual local detail navigation with bounded recent-item history and reopen actions.
 - [Pinned Quick Actions](pinned-quick-actions/README.md): Custom pinned action toolbar with real document transformations and ordering.
+- [List Grouping](list-grouping/README.md): Actual record grouping by chosen key with group counts and expansion controls.
+- [Overflow Action Toolbar](overflow-action-toolbar/README.md): Responsive measured toolbar moves real action buttons into an accessible disclosure.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
