@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proof Cell Edit · Koma Press</title><link rel="stylesheet" href="proof-cell-edit.css"><script type="module" src="proof-cell-edit.js"></script></head>
+<body class="cell-demo">
+<main class="cell-sheet">
+  <header><p><span>KOMA PRESS / ORDER DESK</span><span>FIELD NOTES / 090</span></p><h1>Mark the <em>quantity.</em></h1></header>
+  <figure class="cell-art"><img src="proof-invoice.webp" width="1440" height="480" alt="An inked manga studio invoice pinned below bundles of printed proof sheets."><figcaption>FIG. 90 / THE PRINTER’S ACCOUNT</figcaption></figure>
+  <form id="proof-order">
+    <koma-proof-cell-edit>
+      <h2 data-entry tabindex="-1">Proof order</h2>
+      <p class="cell-hint">Edit a quantity. Use Enter to save, Escape to cancel, or Tab to save and reach the next row.</p>
+      <table aria-label="Order proof line items">
+        <thead><tr><th scope="col">Edition</th><th scope="col">Unit</th><th scope="col">Qty</th><th scope="col">Line total</th></tr></thead>
+        <tbody>
+          <tr data-row="cover" data-unit-cents="875"><th scope="row">Cover proof</th><td>$8.75</td><td data-quantity><button type="button" data-edit aria-label="Edit Cover proof quantity, 3">3</button><input type="hidden" name="qty[cover]" value="3"></td><td data-subtotal>$26.25</td></tr>
+          <tr data-row="ink" data-unit-cents="1250"><th scope="row">Spot-ink pages</th><td>$12.50</td><td data-quantity><button type="button" data-edit aria-label="Edit Spot-ink pages quantity, 5">5</button><input type="hidden" name="qty[ink]" value="5"></td><td data-subtotal>$62.50</td></tr>
+          <tr data-row="binding" data-unit-cents="4525"><th scope="row">Binding dummy</th><td>$45.25</td><td data-quantity><button type="button" data-edit aria-label="Edit Binding dummy quantity, 2">2</button><input type="hidden" name="qty[binding]" value="2"></td><td data-subtotal>$90.50</td></tr>
+        </tbody>
+        <tfoot><tr><th colspan="3" scope="row">Proof total</th><td><output data-total>$179.25</output></td></tr></tfoot>
+      </table>
+      <p data-error class="cell-error" id="quantity-error" role="status" hidden></p>
+      <p data-status class="cell-status" role="status">No pending edits.</p>
+      <div class="cell-actions"><button type="button" data-undo disabled>Undo quantity</button><button type="submit" data-preview>Preview order</button></div>
+      <template data-editor>
+        <span class="cell-editor"><input type="number" min="1" max="99" step="1" inputmode="numeric" required aria-describedby="quantity-error"><span><button type="button" data-save>Save</button><button type="button" data-cancel>Cancel</button></span></span>
+      </template>
+    </koma-proof-cell-edit>
+    <p class="cell-preview" data-result role="status">Preview only. No order is sent.</p>
+  </form>
+</main>
+<script type="module">
+const form=document.querySelector('#proof-order'), output=form.querySelector('[data-result]');
+form.addEventListener('submit',event=>{
+  event.preventDefault();
+  const values=Array.from(new FormData(form).values());
+  output.textContent=`Order preview: ${values.join(' / ')} copies by row. No order sent.`;
+});
+form.addEventListener('koma-proof-lines',()=>{output.textContent='Preview only. No order is sent.';});
+</script>
+</body></html>
