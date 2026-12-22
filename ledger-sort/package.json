@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-ledger-sort",
+  "version": "0.1.0",
+  "description": "Sortable accessible manga print stock ledger",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "ledger-sort.js",
+    "ledger-sort.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./ledger-sort.js",
+    "./style.css": "./ledger-sort.css",
+    "./demo": "./index.html"
+  }
+}
