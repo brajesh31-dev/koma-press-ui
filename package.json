@@ -188,6 +188,8 @@
     "text-emphasis-editor",
     "code-wrap-preview",
     "manifest-index-export",
+    "keyboard-shortcut-finder",
+    "shortcut-recorder",
     "docs",
     "README.md",
     "LICENSE",
