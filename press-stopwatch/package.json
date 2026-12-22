@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-press-stopwatch",
+  "version": "0.1.0",
+  "description": "Actual monotonic stopwatch with real lap and split timings",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "press-stopwatch"
+  },
+  "files": [
+    "index.html",
+    "press-stopwatch.js",
+    "press-stopwatch.css",
+    "press-stopwatch.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./press-stopwatch.js",
+    "./style.css": "./press-stopwatch.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
