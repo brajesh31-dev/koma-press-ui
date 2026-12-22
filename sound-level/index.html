@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sound Level | Koma Press UI</title><link rel="stylesheet" href="./sound-level.css"><script type="module" src="./sound-level.js"></script></head>
+<body><main class="sheet"><header class="masthead"><span>KOMA PRESS UI</span><span>SOUND BOOTH</span></header>
+<div class="layout"><section class="work" aria-labelledby="title"><h1 id="title">Sound<br>Level</h1>
+<p>Play a quiet reference tone and set its level.</p>
+<div class="controls" data-sound>
+<div class="row"><label for="level">Preview level</label><output for="level" aria-live="off">30%</output></div>
+<input id="level" type="range" min="0" max="100" value="30" step="1" aria-valuetext="30 percent">
+<div class="row bounds" aria-hidden="true"><span>0%</span><span>100%</span></div>
+<div class="actions"><button type="button" data-play>Play preview</button><button type="button" data-mute aria-pressed="false">Mute preview</button></div>
+<p role="status">Preview off.</p>
+</div></section><figure><img src="./studio-speaker.webp" width="400" height="600" alt=""><figcaption>The booth speaker</figcaption></figure></div>
+</main></body></html>
