@@ -119,6 +119,8 @@ npm pack ./panel-cut
 | [paper-measure](../paper-measure/README.md) | `npm i @brajesh31-dev/koma-paper-measure` |
 | [press-countdown](../press-countdown/README.md) | `npm i @brajesh31-dev/koma-press-countdown` |
 | [interval-cues](../interval-cues/README.md) | `npm i @brajesh31-dev/koma-interval-cues` |
+| [ink-stereo-balance](../ink-stereo-balance/README.md) | `npm i @brajesh31-dev/koma-ink-stereo-balance` |
+| [tape-loop-region](../tape-loop-region/README.md) | `npm i @brajesh31-dev/koma-tape-loop-region` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
