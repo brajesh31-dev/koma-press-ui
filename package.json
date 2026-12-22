@@ -148,6 +148,8 @@
     "formdata-review",
     "dirty-state-guard",
     "proof-selection-limit",
+    "dependent-numeric-bounds",
+    "deadline-difference",
     "docs",
     "README.md",
     "LICENSE",
