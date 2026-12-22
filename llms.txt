@@ -118,6 +118,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Palette Extractor](palette-extractor/README.md): Extract measured dominant sampled color groups with counts, hex and JSON export.
 - [Image Resize](image-resize/README.md): Resize local image to actual selected dimensions, preserve fit or stretch and export PNG.
 - [Channel Inspector](channel-inspector/README.md): Extract true red, green, blue or alpha byte values as opaque grayscale PNG.
+- [Image Overlay](image-overlay/README.md): Blend a second local image over actual base pixels with selected opacity and PNG export.
+- [Image Histogram](image-histogram/README.md): Count actual image brightness bins, inspect exact pixel counts and export JSON.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
