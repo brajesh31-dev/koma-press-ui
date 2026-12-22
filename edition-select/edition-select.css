@@ -1,0 +1,39 @@
+.edition-demo{margin:0;color:#211b17;background:#f4ecdd;font:15px/1.4 Arial,sans-serif}
+.edition-sheet{box-sizing:border-box;max-width:890px;margin:auto;padding:24px 26px 36px}
+.edition-mast{display:flex;justify-content:space-between;gap:8px;border-bottom:2px solid;padding-bottom:10px}
+.edition-mast,.edition-sheet header p:first-child,.edition-index,.edition-stamp,.edition-status,.edition-docket p span,koma-edition-select legend{font:700 10px ui-monospace,monospace;letter-spacing:.13em}
+.edition-sheet header{margin:22px 0 19px}
+.edition-sheet header p{margin:6px 0}
+.edition-sheet header p:first-child{color:#982f20}
+.edition-sheet header h1{font:normal clamp(37px,7.2vw,72px)/.95 Georgia,serif;letter-spacing:-.075em;margin:4px 0 11px}
+.edition-sheet header h1 i{color:#a63726}
+koma-edition-select{display:block;--ink:#211b17;--verm:#a63726;--stock:#fff8e9}
+koma-edition-select fieldset{margin:0;padding:0;border:0;min-width:0}
+koma-edition-select legend{margin-bottom:8px}
+.edition-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.edition-card{position:relative;display:grid;grid-template-rows:auto 1fr auto;min-width:0;padding:7px;border:1px solid var(--ink);color:var(--ink);background:var(--stock);cursor:pointer;box-shadow:2px 3px var(--ink);transition:transform .16s ease,box-shadow .16s ease}
+.edition-card:hover:not(:has(input:disabled)){transform:translateY(-2px);box-shadow:2px 5px var(--ink)}
+.edition-card:has(input:checked){outline:2px solid var(--verm);outline-offset:-2px;box-shadow:3px 4px var(--verm)}
+.edition-card:has(input:focus-visible){outline:3px dashed var(--verm);outline-offset:3px}
+.edition-card:has(input:disabled){background:#e7dfd2;box-shadow:none;cursor:not-allowed}
+.edition-card input{position:absolute;z-index:2;top:12px;left:12px;width:20px;height:20px;margin:0;accent-color:var(--verm);cursor:inherit}
+.edition-art{position:relative;display:block;isolation:isolate;overflow:hidden;aspect-ratio: .84;border:1px solid var(--ink);background:#eeddc5}
+.edition-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 44%;transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.edition-card:has(input:checked) img{transform:scale(1.055)}
+.edition-card:has(input:disabled) img{filter:grayscale(1) contrast(.78)}
+.edition-index{position:absolute;top:4px;right:4px;padding:5px 6px;background:var(--stock);border:1px solid var(--ink)}
+.edition-stamp{position:absolute;right:5px;bottom:6px;transform:translateY(24px) rotate(-8deg);opacity:0;padding:5px 6px;border:2px solid var(--verm);color:var(--verm);background:var(--stock);transition:transform .23s ease,opacity .13s linear}
+.edition-card:has(input:checked) .edition-stamp{transform:translateY(0) rotate(-8deg);opacity:1}
+.edition-meta{display:grid;align-content:start;gap:3px;padding:8px 1px 7px}
+.edition-name{font:700 clamp(13px,3vw,25px)/1.05 Georgia,serif;overflow-wrap:anywhere}
+.edition-desc{color:#524339;font-size:12px}
+.edition-status{padding:5px 1px 2px;color:#674d3e;border-top:1px dotted #8f796c;font-size:9px;letter-spacing:.06em}
+.edition-card:has(input:checked) .edition-status{color:var(--verm)}
+.edition-docket{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:18px;padding:10px 12px;border:1px dashed var(--ink);background:var(--stock)}
+.edition-docket p{margin:0;display:grid;gap:3px}
+.edition-docket p span{color:var(--verm)}
+.edition-docket output{font:700 17px Georgia,serif}
+.edition-docket button{max-width:100%;min-height:44px;padding:8px 10px;background:var(--stock);color:var(--ink);border:1px solid var(--ink);font:700 11px ui-monospace,monospace;cursor:pointer}
+.edition-docket button:focus-visible{outline:3px dashed var(--verm);outline-offset:2px}
+@media(max-width:500px){.edition-sheet{padding:15px 12px 25px}.edition-sheet header{margin:15px 0}.edition-grid{gap:7px}.edition-card{padding:4px}.edition-card input{top:8px;left:8px;width:17px;height:17px}.edition-index{right:2px;top:2px;padding:3px}.edition-desc,.edition-status{font-size:9px}.edition-mast{font-size:8.5px}}
+@media(prefers-reduced-motion:reduce){.edition-card,.edition-art img,.edition-stamp{transition:none!important}}
