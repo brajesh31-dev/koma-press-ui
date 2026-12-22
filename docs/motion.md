@@ -234,3 +234,7 @@ Palette Extractor: Palette swatches are calculated from actual sampled pixel bin
 Image Resize: Proof preview redrawn to exact selected output geometry only after apply.
 
 Channel Inspector: Four physical channel choices redraw actual measured pixel plane and min/max/mean.
+
+Image Overlay: Registered overlay preview reflects real source-over canvas opacity and centered fit.
+
+Image Histogram: Histogram bars change with actual pixel distributions and selected bin count.
