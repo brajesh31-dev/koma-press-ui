@@ -37,17 +37,26 @@ const {chromium} = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       const phrase='  Four < test & dots  ';
       await field.fill(phrase);
       await field.evaluate(el=>el.setSelectionRange(2,7,'backward'));
-      if(width<500) await toggle.tap(); else {await toggle.focus();await toggle.press('Space');}
+      assert.deepEqual(await field.evaluate(el=>[el.selectionStart,el.selectionEnd,el.selectionDirection]),
+        [2,7,'backward'], `selection before toggle at ${width}px`);
+      if(width<500) await toggle.tap(); else {
+        await field.press('Tab');
+        assert(await toggle.evaluate(el=>el===document.activeElement));
+        await toggle.press('Space');
+      }
       assert.equal(await toggle.getAttribute('aria-pressed'),'true');
       assert.equal(await field.getAttribute('type'),'text');
       assert.equal(await field.inputValue(),phrase);
       assert.equal(await component.evaluate(el=>el.visible),true);
-      assert.deepEqual(await field.evaluate(el=>[el.selectionStart,el.selectionEnd,el.selectionDirection]),[2,7,'backward']);
+      assert.deepEqual(await field.evaluate(el=>[el.selectionStart,el.selectionEnd,el.selectionDirection]),[2,7,'backward'], `selection after reveal at ${width}px`);
       const readForm = ()=>field.evaluate(e=>new FormData(e.form).get('passphrase'));
       assert.equal(await readForm(),phrase);
       await toggle.press('Enter');
       assert.equal(await field.getAttribute('type'),'password');
       assert.equal(await toggle.getAttribute('aria-pressed'),'false');
+      await field.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))));
+      assert.deepEqual(await field.evaluate(el=>[el.selectionStart,el.selectionEnd,el.selectionDirection]),
+        [2,7,'backward'], `selection after reseal at ${width}px`);
       assert.equal(await readForm(),phrase);
       assert(await toggle.evaluate(el=>el===document.activeElement));
       await page.getByRole('button',{name:'Check length'}).click();
