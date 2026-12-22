@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-focusable-reading-order",
+  "version": "0.1.0",
+  "description": "Actual visual versus DOM focus order comparison and repair",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "focusable-reading-order"
+  },
+  "files": [
+    "index.html",
+    "focusable-reading-order.js",
+    "focusable-reading-order.css",
+    "focusable-reading-order.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./focusable-reading-order.js",
+    "./style.css": "./focusable-reading-order.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
