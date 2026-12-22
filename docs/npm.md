@@ -117,6 +117,8 @@ npm pack ./panel-cut
 | [signature-allocation](../signature-allocation/README.md) | `npm i @brajesh31-dev/koma-signature-allocation` |
 | [press-audio-transport](../press-audio-transport/README.md) | `npm i @brajesh31-dev/koma-press-audio-transport` |
 | [paper-measure](../paper-measure/README.md) | `npm i @brajesh31-dev/koma-paper-measure` |
+| [press-countdown](../press-countdown/README.md) | `npm i @brajesh31-dev/koma-press-countdown` |
+| [interval-cues](../interval-cues/README.md) | `npm i @brajesh31-dev/koma-interval-cues` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
