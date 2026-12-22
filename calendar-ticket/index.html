@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calendar Ticket · Koma Press</title>
+<link rel="stylesheet" href="./calendar-ticket.css"><script type="module" src="./calendar-ticket.js"></script>
+</head>
+<body class="ticket-demo"><main class="ticket-sheet">
+<div class="ticket-mast"><span>KOMA PRESS / 19</span><span>EXHIBITION NOTES • PLANNING</span></div>
+<header><p>COLOPHON GALLERY / WINTER SEASON</p><h1>Pick your <i>visit days.</i></h1><p>Plan a range for the winter manga exhibition. This makes a draft only, not a reservation.</p></header>
+<koma-calendar-ticket>
+  <form class="ticket-form">
+    <fieldset>
+      <legend>Visit dates</legend>
+      <p id="ticket-season" class="ticket-season">Demo season · 12 January–28 February 2027</p>
+      <div class="ticket-dates">
+        <label for="ticket-from">First day<input type="date" id="ticket-from" name="start" min="2027-01-12" max="2027-02-28" value="2027-01-23" required aria-describedby="ticket-season ticket-error"></label>
+        <label for="ticket-to">Last day<input type="date" id="ticket-to" name="end" min="2027-01-12" max="2027-02-28" value="2027-01-25" required aria-describedby="ticket-season ticket-error"></label>
+      </div>
+      <p id="ticket-error" class="ticket-error" role="status"></p>
+    </fieldset>
+    <figure class="ticket">
+      <img src="./colophon-gallery.webp" alt="" width="1536" height="1024">
+      <figcaption><span class="ticket-kind">VISIT DRAFT / NO ADMISSION</span><span class="ticket-span">3 days</span><span class="ticket-summary">23 January – 25 January 2027</span></figcaption>
+      <div class="ticket-state" aria-hidden="true"><span>DRAFT SET</span></div>
+    </figure>
+    <div class="ticket-controls">
+      <p data-status role="status">Draft not set.</p>
+      <div><button type="reset">Reset dates</button> <button type="submit">Set draft</button></div>
+    </div>
+  </form>
+</koma-calendar-ticket>
+</main></body></html>
