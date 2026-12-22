@@ -262,3 +262,7 @@ Budget Breakdown: Native labeled expense fields, independent remove and add, rea
 Dual Numeric Range: Native sliders and named number fields, explicit constraints, actual serialized range and reduced motion.
 
 Password Confirmation: Named native password inputs, readable checklist and errors, explicit clear, boolean-only FormData/events and no secret persistence.
+
+Consent Summary: Native checkbox semantics, explicit required condition, local confirm disabled until exact current review.
+
+FormData Review: Native inputs/fieldset controls, validation focus, literal safe text and actual export.
