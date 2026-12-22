@@ -290,3 +290,7 @@ Heatmap: Cell density changes on editing; reduced motion removes transitions.
 Rank with Ties: Rank rows fade after recalculation, disabled under reduced motion.
 
 Missing Data Inspector: Result rows fade on filter or input changes; reduced motion disables animation.
+
+CSV Import Preview: Valid result rows fade in briefly; reduced motion disables animation.
+
+CSV Export: Preview refreshes with edited data; no nonessential motion.
