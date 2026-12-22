@@ -152,6 +152,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Delimiter Sniffer](delimiter-sniffer/README.md): Quote-aware delimiter evidence and conservative ambiguous or inconsistent detection.
 - [Text Find/Replace](text-find-replace/README.md): Literal find and replace with match stepping, Unicode whole word options and undo.
 - [Multi-step Undo/Redo](multi-step-undo-redo/README.md): Bounded automatic edit history with actual multi-step undo, redo and branching.
+- [Duplicate List Checker](duplicate-list-checker/README.md): Actual duplicate grouping with optional normalization and original row references.
+- [Character Category Inspector](character-category-inspector/README.md): Grapheme segmentation with Unicode category analysis and exact selected cluster code points.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
