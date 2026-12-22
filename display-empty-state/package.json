@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/koma-display-empty-state",
+  "version": "0.1.0",
+  "description": "Display Empty State for Koma Press UI",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "display-empty-state"
+  },
+  "files": [
+    "index.html",
+    "display-empty-state.js",
+    "display-empty-state.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./display-empty-state.js",
+    "./style.css": "./display-empty-state.css",
+    "./demo": "./index.html"
+  }
+}
