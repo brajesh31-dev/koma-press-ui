@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ink Compare · Koma Press</title>
+  <link rel="stylesheet" href="./ink-compare.css">
+  <script type="module" src="./ink-compare.js"></script>
+</head>
+<body class="ink-compare-demo">
+<main class="ink-proof">
+  <div class="ink-colophon"><span>KOMA PRESS / 08</span><span>PREPRESS • IMAGE COMPARE</span></div>
+  <header>
+    <p>PRESS PROOF <b>003</b> / ROOFTOP CALL</p>
+    <h1>Between <i>the inks.</i></h1>
+    <p>Drag across one drawing to compare its raw contours with the finished screentone plate.</p>
+  </header>
+  <koma-ink-compare>
+    <figure>
+      <div class="ink-viewport" data-compare-stage>
+        <img class="ink-art" src="./rooftop-line.webp" width="1536" height="1024" alt="A crouching courier and a pigeon overlook a hillside city from a tiled rooftop.">
+        <img class="ink-art ink-tone" src="./rooftop-tone.webp" width="1536" height="1024" alt="" aria-hidden="true">
+        <span class="ink-tag ink-tag-tone" aria-hidden="true"><span>02</span> TONE</span>
+        <span class="ink-tag ink-tag-line" aria-hidden="true">LINE <span>01</span></span>
+        <span class="ink-rule" aria-hidden="true"></span>
+        <span class="ink-thumb" aria-hidden="true">‹<span></span>›</span>
+        <label class="ink-sr" for="ink-reveal">Screentone reveal</label>
+        <input id="ink-reveal" type="range" min="0" max="100" step="1" value="54" aria-describedby="ink-compare-hint">
+      </div>
+      <figcaption>
+        <div><strong>Rooftop Call</strong><span class="ink-credit">FRAME 08 / SAME DRAWING, TWO PASSES</span></div>
+        <output for="ink-reveal" aria-hidden="true"><b>54%</b> tone</output>
+      </figcaption>
+    </figure>
+    <div class="ink-docket">
+      <p id="ink-compare-hint">Drag or tap the picture. With the slider focused, use arrow keys to compare and Home or End for either plate.</p>
+      <button type="button" data-compare-reset>Split 50 / 50</button>
+    </div>
+  </koma-ink-compare>
+</main>
+</body>
+</html>
