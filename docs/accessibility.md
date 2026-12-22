@@ -110,3 +110,19 @@ Channel Preferences: Native labeled checkboxes, exact FormData, keyboard/touch a
 Reference URL: Native URL field, clear, validation, literal form value and no network.
 
 Export Split Button: Keyboard menu, Escape, focus, downloaded bytes and truthful status.
+
+Manga Glossary: Native dl, accent-insensitive search, heading focus, clear and no-JS dictionary.
+
+Ink Progress Steps: Ordered tracker, aria-current, exact status and count, native actions and reduced motion.
+
+Proof Checklist: Named checkboxes, master indeterminate, disabled respected and exact form order.
+
+Offset Grid: Native choices, disabled options, focus continuity, real effective count and reset.
+
+Ink Calendar Grid: Keyboard grid navigation, native chosen ISO FormData, unavailable/min/max rules and reduced motion.
+
+Form Draft Save: Native fields and consent, exact draft restore, explicit clear and truthful persistence status.
+
+Input Mask: Native field, exact unmasked FormData, selection/paste, validation and reset.
+
+Ink Color Input: Native color and hex inputs, actual validity and exact FormData, keyboard/touch and reduced motion.
