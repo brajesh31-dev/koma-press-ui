@@ -282,3 +282,7 @@ Sparkline: Selected sample moves on the actual plot; reduced motion removes the 
 Bar Chart: Bars resize with edited data; reduced motion removes width and position transitions.
 
 Stacked Bars: The grouped colored segments resize when values or legend filters change; reduced motion removes transition.
+
+Donut Allocation Chart: Ring sections and selected emphasis transition on change; reduced motion removes transitions.
+
+Heatmap: Cell density changes on editing; reduced motion removes transitions.
