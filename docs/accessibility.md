@@ -270,3 +270,7 @@ FormData Review: Native inputs/fieldset controls, validation focus, literal safe
 Dirty State Guard: Native labeled fields, dialog focus and Escape, accurate dirty status and conditional browser beforeunload.
 
 Proof Selection Limit: Native checkbox semantics, understandable capacity status, exact native FormData, keyboard/touch and reduced motion.
+
+Dependent Numeric Bounds: Stock and count labels, explicit bounds, aria-invalid and status; invalid count excluded from submission.
+
+Deadline Difference: Native labeled date-time fields, explicit timezone, live text summary and keyboard-accessible swap/reset.
