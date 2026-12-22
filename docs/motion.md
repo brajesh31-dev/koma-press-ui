@@ -254,3 +254,7 @@ Percentage Calculator: Proportion strip follows actual bounded percentage magnit
 Aspect Ratio Calculator: Preview frame represents the actual resulting ratio and shows reduced target/actual values.
 
 Print Shipping Weight: Scale readout responds to real area and mass calculations, not a simulated weighing claim.
+
+Discount and Tax: Receipt line items update from real integer arithmetic.
+
+Budget Breakdown: Spent strip and remaining amount update on real changes and over-budget state.
