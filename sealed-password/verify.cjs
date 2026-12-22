@@ -26,6 +26,20 @@ const {chromium} = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       const component = page.locator('koma-sealed-password');
       const field = page.getByLabel('Demo passphrase');
       const toggle=page.getByRole('button',{name:'Show passphrase'});
+      const expectRestoredSelection = async phase => {
+        const element = await field.elementHandle();
+        try {
+          // The browser may finish its touch default action before the next
+          // repaint restores the range; wait for the real DOM state.
+          await page.waitForFunction(el => el.selectionStart === 2
+            && el.selectionEnd === 7 && el.selectionDirection === 'backward',
+            element,{timeout:2000});
+        } catch (error) {
+          throw new Error(`Selection did not settle after ${phase} at ${width}px`,{cause:error});
+        } finally {await element.dispose();}
+        assert.deepEqual(await field.evaluate(el=>[el.selectionStart,el.selectionEnd,el.selectionDirection]),
+          [2,7,'backward'], `selection after ${phase} at ${width}px`);
+      };
       assert.equal(await field.getAttribute('type'),'password');
       assert.equal(await toggle.getAttribute('aria-pressed'),'false');
       await field.fill('👨‍👩‍👧‍👦á');
@@ -48,17 +62,20 @@ const {chromium} = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       assert.equal(await field.getAttribute('type'),'text');
       assert.equal(await field.inputValue(),phrase);
       assert.equal(await component.evaluate(el=>el.visible),true);
-      assert.deepEqual(await field.evaluate(el=>[el.selectionStart,el.selectionEnd,el.selectionDirection]),[2,7,'backward'], `selection after reveal at ${width}px`);
+      await expectRestoredSelection('reveal');
+      assert(await toggle.evaluate(el=>el===document.activeElement));
       const readForm = ()=>field.evaluate(e=>new FormData(e.form).get('passphrase'));
       assert.equal(await readForm(),phrase);
       await toggle.press('Enter');
       assert.equal(await field.getAttribute('type'),'password');
       assert.equal(await toggle.getAttribute('aria-pressed'),'false');
-      await field.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))));
-      assert.deepEqual(await field.evaluate(el=>[el.selectionStart,el.selectionEnd,el.selectionDirection]),
-        [2,7,'backward'], `selection after reseal at ${width}px`);
+      await expectRestoredSelection('reseal');
       assert.equal(await readForm(),phrase);
       assert(await toggle.evaluate(el=>el===document.activeElement));
+      await field.focus();
+      await page.keyboard.insertText('Z');
+      assert.equal(await readForm(),phrase.slice(0,2)+'Z'+phrase.slice(7),
+        `native typing replaces the restored selection after focus at ${width}px`);
       await page.getByRole('button',{name:'Check length'}).click();
       assert.equal(await page.getByRole('status').textContent(),'Meets the length requirement.');
       assert.equal(await field.getAttribute('aria-invalid'),'false');
