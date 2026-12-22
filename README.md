@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-116 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+118 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -163,6 +163,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Image Matte | Composite transparent pixels over a selected opaque matte and export JPEG | [Open](./image-matte/index.html) | [Folder](./image-matte) |
 | Pixel Sampler | Read actual decoded pixel RGBA values using pointer, coordinates or keyboard | [Open](./pixel-sampler/index.html) | [Folder](./pixel-sampler) |
 | Palette Extractor | Extract measured dominant sampled color groups with counts, hex and JSON export | [Open](./palette-extractor/index.html) | [Folder](./palette-extractor) |
+| Image Resize | Resize local image to actual selected dimensions, preserve fit or stretch and export PNG | [Open](./image-resize/index.html) | [Folder](./image-resize) |
+| Channel Inspector | Extract true red, green, blue or alpha byte values as opaque grayscale PNG | [Open](./channel-inspector/index.html) | [Folder](./channel-inspector) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -286,6 +288,8 @@ npm pack ./batch-digest-queue
 npm pack ./image-matte
 npm pack ./pixel-sampler
 npm pack ./palette-extractor
+npm pack ./image-resize
+npm pack ./channel-inspector
 npm pack
 ```
 
