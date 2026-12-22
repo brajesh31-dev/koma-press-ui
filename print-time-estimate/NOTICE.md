@@ -1,0 +1,1 @@
+Print Time Estimate was made for Koma Press UI. Its original generated letterpress-roller illustration depicts a fictional workshop and uses no outside image assets. See LICENSE for the calculator code.
