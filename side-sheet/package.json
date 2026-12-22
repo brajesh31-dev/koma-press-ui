@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-side-sheet",
+  "version": "0.1.0",
+  "description": "Native modal side drawer editing actual local record with commit/cancel",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "side-sheet"
+  },
+  "files": [
+    "index.html",
+    "side-sheet.js",
+    "side-sheet.css",
+    "side-sheet.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./side-sheet.js",
+    "./style.css": "./side-sheet.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
