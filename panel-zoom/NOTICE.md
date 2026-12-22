@@ -1,0 +1,1 @@
+Panel Zoom was made for Koma Press UI. The bundled illustration (`headland.webp`) was generated for the demo and depicts a fictional scene. The component source code is licensed under MIT. See LICENSE.
