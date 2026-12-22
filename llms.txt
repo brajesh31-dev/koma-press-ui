@@ -108,6 +108,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Tape Loop Region](tape-loop-region/README.md): Set valid start and end bounds for real repeating local PCM playback.
 - [Press Playback Rate](press-playback-rate/README.md): Change actual local audio playback speed and compare listening time with recording position.
 - [Waveform Cut](waveform-cut/README.md): Select, audition and download exact sample bounds as a WAV.
+- [Fade Envelope](fade-envelope/README.md): Apply genuine fade-in and fade-out, compare amplitude, audition and export processed audio.
+- [Press Metronome](press-metronome/README.md): Schedule audible local accented clicks at selectable BPM and beats per measure.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
