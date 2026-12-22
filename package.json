@@ -158,6 +158,8 @@
     "heatmap",
     "rank-with-ties",
     "missing-data-inspector",
+    "csv-import-preview",
+    "csv-export",
     "docs",
     "README.md",
     "LICENSE",
