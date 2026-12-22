@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proof Lanes • Koma Press UI</title>
+<link rel="stylesheet" href="./proof-lanes.css">
+<script type="module" src="./proof-lanes.js"></script>
+</head><body class="pl-demo">
+<main class="pl-leaf">
+ <header class="pl-mast"><span>KOMA PRESS / PROOF HANDOFF</span><span>88 / STATUS LANES</span></header>
+ <div class="pl-cover"><div><p>THE MORNING REVIEW RUN</p><h1>Proof <i>Lanes.</i></h1><span>Route proofs between the queue, review desk and approved stack.</span></div>
+ <figure><img src="./proof-routing.webp" width="1080" height="450" alt="Three print trays in an ink-drawn manga review room."></figure></div>
+ <koma-proof-lanes><noscript>Enable JavaScript to move or reorder local proof cards.</noscript></koma-proof-lanes>
+ <footer class="pl-foot">DEMO ONLY / NO FILES OR STATUS UPDATES ARE SENT</footer>
+</main>
+<script type="module">
+await customElements.whenDefined('koma-proof-lanes');
+document.querySelector('koma-proof-lanes').model = {
+ lanes:[
+  {id:'queue',label:'Queued'},
+  {id:'review',label:'In review',capacity:2},
+  {id:'approved',label:'Approved'}
+ ],
+ tasks:[
+  {id:'bridge',title:'Bridge Proof',lane:'queue'},
+  {id:'night',title:'Night Edition',lane:'queue'},
+  {id:'shore',title:'Shoreline Map',lane:'queue'},
+  {id:'umbrellas',title:'Umbrella Study',lane:'review'},
+  {id:'windows',title:'Windows at Dawn',lane:'review'},
+  {id:'counter',title:'Cloud Counter',lane:'approved'}
+ ]
+};
+</script></body></html>
