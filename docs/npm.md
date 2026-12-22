@@ -159,6 +159,8 @@ npm pack ./panel-cut
 | [stacked-bars](../stacked-bars/README.md) | `npm i @brajesh31-dev/koma-stacked-bars` |
 | [donut-allocation-chart](../donut-allocation-chart/README.md) | `npm i @brajesh31-dev/koma-donut-allocation-chart` |
 | [heatmap](../heatmap/README.md) | `npm i @brajesh31-dev/koma-heatmap` |
+| [rank-with-ties](../rank-with-ties/README.md) | `npm i @brajesh31-dev/koma-rank-with-ties` |
+| [missing-data-inspector](../missing-data-inspector/README.md) | `npm i @brajesh31-dev/koma-missing-data-inspector` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
