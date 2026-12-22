@@ -10,6 +10,18 @@ async function main() {
   assert.equal(estimateMinutes(3, 7, '2.5'), '8.4');
   assert.equal(estimateMinutes(9007199254740991, 9007199254740991, '1'), '81129638414606663681390495662081');
 
+  assert.equal(estimateMinutes(1, 1, '.5'), '2');
+  assert.equal(estimateMinutes(1, 1, '2.'), '0.5');
+  assert.equal(estimateMinutes(1, 1, '0002.5E+1'), '0.04');
+  assert.equal(estimateMinutes(1, 1, '1e-3'), '1000');
+  // Untrusted excessive/malformed input must be rejected before exact arithmetic.
+  assert.equal(estimateMinutes(1, 1, '9'.repeat(100000) + '!'), null);
+  assert.equal(estimateMinutes(1, 1, '0'.repeat(128) + '1'), null);
+  assert.equal(estimateMinutes(1, 1, '1e' + '9'.repeat(120)), null);
+  for (const rate of ['.', '1..2', '1e+', '1e-', '1e', '1e1.2', ' 1', '+1', '1\n', '1e-513']) {
+    assert.equal(estimateMinutes(1, 1, rate), null);
+  }
+
   for (const args of [[0, 1, '1'], [1, 1.5, '1'], [1, 1, '0'], [1, 1, '-2'], [1, 1, '1e600'], [1, 1, ''], [1, 1, '0x10']]) {
     assert.equal(estimateMinutes(...args), null);
   }
