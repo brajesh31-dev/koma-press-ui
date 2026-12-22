@@ -170,3 +170,15 @@ Press Compression: Quality changes encode the latest local result and show real 
 Export Filename: The filename preview changes with basename and fixed extension.
 
 Attachment Sequence: Move up/down and undo change exact file order, not merely labels.
+
+Notation Pairs: Each row keeps its stable identity during add/remove/undo.
+
+Proof Lanes: Cards transfer across real statuses, with capacity blocking and reversible order.
+
+Proof Row Select: Master selection changes only visible eligible rows; totals follow all selected IDs.
+
+Proof Cell Edit: Committed edits update the real line and grand totals; per-row undo restores.
+
+Ledger Widths: Pointer and numeric changes affect measured widths; cancel and undo restore.
+
+Proof Row Details: Details open below the correct row; updated job data keeps still-valid IDs.
