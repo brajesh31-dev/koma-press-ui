@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #211915; background: #28201d; font-family: Georgia, serif; }
+.language-sheet { width: min(890px, 100% - 32px); margin: clamp(16px, 5vw, 46px) auto; border: 3px solid #211915; background: #f7ead0; box-shadow: 5px 5px #a93625; }
+.language-sheet header { padding: clamp(14px, 4vw, 32px); border-bottom: 3px solid; }
+.language-sheet header p, .edition-controls, .edition-controls button { font: 700 .8rem/1.4 ui-monospace, monospace; }
+.language-sheet header p { margin: 0 0 .65rem; }
+.language-sheet h1 { margin: 0; font-size: clamp(2.45rem, 8vw, 5.75rem); line-height: .9; letter-spacing: -.065em; }
+.language-sheet h1 span, .dispatch .section { color: #942b1c; }
+.edition-controls { padding: .8rem clamp(14px, 4vw, 32px); display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .75rem; }
+.edition-controls select, .edition-controls button { min-height: 44px; padding: .4rem .6rem; border: 2px solid #211915; color: inherit; background: #fff8ea; border-radius: 0; }
+.edition-controls select { font-size: 1rem; }
+.edition-controls button { cursor: pointer; }
+.language-sheet :focus-visible { outline: 3px solid #942b1c; outline-offset: 3px; }
+.dispatch { margin: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); border-top: 3px solid; background: #fff8ea; }
+.dispatch-copy { align-self: center; padding: clamp(14px, 4vw, 32px); min-width: 0; }
+.dispatch:lang(ja), .dispatch:lang(ar) { font-family: system-ui, sans-serif; }
+.dispatch .section { margin: 0; font-weight: 700; }
+.dispatch h2 { margin: .2em 0; font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.08; }
+.dispatch p { line-height: 1.55; }
+.dispatch dl { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .35rem .75rem; padding-top: .6rem; margin-bottom: 0; border-top: 2px solid; }
+.dispatch dt { font-weight: 700; }
+.dispatch dd { margin: 0; }
+.dispatch figure { margin: 0; border-inline-start: 3px solid; }
+.dispatch img { width: 100%; height: 100%; display: block; aspect-ratio: 3 / 2; object-fit: cover; }
+@media (max-width: 620px) {
+  .dispatch { grid-template-columns: minmax(0, 1fr); }
+  .dispatch figure { border-inline-start: 0; border-top: 3px solid; }
+}
