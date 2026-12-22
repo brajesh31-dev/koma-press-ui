@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inline Edit · Koma Press</title>
+<link rel="stylesheet" href="./inline-edit.css">
+<script src="./inline-edit.js" defer></script>
+</head>
+<body>
+<main>
+<header class="mast"><strong>KOMA PRESS</strong><span>COPY DESK</span></header>
+<div class="intro"><h1>Inline Edit</h1><p>Revise the title on a local galley record.</p></div>
+<div class="proof">
+  <img src="./galley.webp" alt="An editor holds a vermilion pencil above a galley proof">
+  <section aria-labelledby="record-title">
+    <h2 id="record-title">Galley record</h2>
+    <div id="read-view">
+      <p class="field-name">Title</p>
+      <p id="value">The Last Impression</p>
+      <div class="actions">
+        <button type="button" id="edit">Edit title</button>
+        <button type="button" id="undo" disabled>Undo last save</button>
+      </div>
+    </div>
+    <form id="edit-view" hidden novalidate>
+      <label class="field-name" for="title">Title</label>
+      <input type="text" id="title" name="title" required autocomplete="off" aria-describedby="limits error">
+      <p class="help" id="limits">Use 1–80 characters. Escape cancels editing.</p>
+      <p id="error" aria-live="polite"></p>
+      <div class="actions"><button type="submit">Save</button><button type="button" id="cancel">Cancel</button></div>
+    </form>
+    <p id="status" role="status"></p>
+  </section>
+</div>
+</main>
+</body>
+</html>
