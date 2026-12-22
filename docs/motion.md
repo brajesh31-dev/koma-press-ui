@@ -306,3 +306,7 @@ Multi-step Undo/Redo: History state indicator updates with every transition; red
 Duplicate List Checker: Matched rows fade briefly after changes; reduced motion removes animation.
 
 Character Category Inspector: Selected cluster proof changes on input; no animation necessary.
+
+Tag Cloud Filter: Tags resize by real counts and selected states; reduced motion removes transitions.
+
+Favorite Collection Manager: Collection items settle when added and removed; reduced motion disables animation.
