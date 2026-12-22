@@ -1,0 +1,61 @@
+.reference-copy * { box-sizing: border-box; }
+.reference-copy-page {
+  margin: 0;
+  background: #eee3cd;
+  color: #211910;
+  font-family: Georgia, serif;
+}
+.reference-copy {
+  width: min(100% - 32px, 882px);
+  margin: 0 auto;
+  padding-block: clamp(20px, 5vw, 54px);
+}
+.reference-copy header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 12px;
+  border-block: 3px solid;
+  padding: 10px 0;
+}
+.reference-copy header, .reference-copy .edition, .reference-copy figcaption, .reference-copy label {
+  font: bold .72rem/1.4 ui-monospace, monospace;
+  letter-spacing: .09em;
+}
+.reference-copy h1 {
+  margin: .3em 0;
+  font-size: clamp(3rem, 10.5vw, 6.5rem);
+  line-height: .81;
+  letter-spacing: -.085em;
+  font-style: italic;
+}
+.reference-copy h1 span, .reference-copy .edition { color: #962b1c; }
+.reference-copy .ticket {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  border: 3px solid;
+  box-shadow: 5px 5px #211910;
+  background: #fff4db;
+}
+.reference-copy .ticket figure { margin: 0; display: grid; grid-template-rows: 1fr auto; min-width: 0; }
+.reference-copy .ticket img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; aspect-ratio: 3 / 2; }
+.reference-copy .ticket figcaption { padding: 11px 14px; color: #fff4db; background: #211910; }
+.reference-copy .stub { min-width: 0; border-left: 2px dashed; padding: clamp(14px, 3.5vw, 34px); }
+.reference-copy .stub h2 { margin: .25em 0 .6em; font-size: clamp(1.9rem, 4.8vw, 3rem); line-height: .98; letter-spacing: -.055em; }
+.reference-copy .stub label { display: block; margin-bottom: 6px; }
+.reference-copy .stub textarea, .reference-copy .stub input, .reference-copy .stub button { font: 600 .87rem/1.2 ui-monospace, monospace; border: 2px solid #211910; border-radius: 0; }
+.reference-copy .stub textarea, .reference-copy .stub input { display: block; width: 100%; background: #eee3cd; color: inherit; min-height: 54px; padding: 7px; resize: vertical; }
+.reference-copy .stub button { display: flex; justify-content: space-between; align-items: center; gap: 10px; background: #962b1c; color: #fff4db; margin-top: 9px; padding: 8px 12px; min-height: 44px; width: 100%; cursor: pointer; }
+.reference-copy .stub button:hover { background: #722114; }
+.reference-copy .stub button[hidden] { display: none; }
+.reference-copy .stub :focus-visible { outline: 3px solid #962b1c; outline-offset: 3px; }
+.reference-copy .feedback { font-size: .9rem; min-height: 2.5em; margin: 10px 0 0; }
+@media (max-width: 600px) {
+  .reference-copy .ticket { grid-template-columns: minmax(0, 1fr); }
+  .reference-copy .stub { border-left: 0; border-top: 2px dashed; }
+}
+
+.reference-copy .feedback[data-copy-state="copied"] { color: #772319; font-weight: 800; animation: koma-reference-imprint .22s ease-out both; transform-origin: left center; }
+.reference-copy .feedback[data-copy-state="manual"] { font-weight: 700; }
+@keyframes koma-reference-imprint { from { opacity: .6; transform: translateY(-3px) scale(1.04); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .reference-copy .feedback[data-copy-state="copied"] { animation: none; } }
