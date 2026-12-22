@@ -138,6 +138,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Proof Selection Limit](proof-selection-limit/README.md): Enforce a real maximum of three selected native proof checkboxes.
 - [Dependent Numeric Bounds](dependent-numeric-bounds/README.md): Stock-specific minimum, maximum and increment validation with named valid form data.
 - [Deadline Difference](deadline-difference/README.md): Signed actual UTC deadline difference with swap and reset.
+- [Dataset Diff Table](dataset-diff-table/README.md): Compare keyed record sets and filter actual added, removed, changed and unchanged rows.
+- [Sparkline](sparkline/README.md): Actual numeric series sparkline with selectable sample and accessible values.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
