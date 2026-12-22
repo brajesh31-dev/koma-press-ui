@@ -298,3 +298,7 @@ CSV Export: Preview refreshes with edited data; no nonessential motion.
 JSON Validator: Valid structure cards reveal briefly on edit; reduced motion disables animation.
 
 Delimiter Sniffer: Candidate rows fade briefly on new evidence; reduced motion disables animation.
+
+Text Find/Replace: Selection highlights actual match; no decorative motion.
+
+Multi-step Undo/Redo: History state indicator updates with every transition; reduced motion disables transitions.
