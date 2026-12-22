@@ -104,6 +104,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Paper Measure](paper-measure/README.md): Convert real print length across mm, cm, inches and points.
 - [Press Countdown](press-countdown/README.md): Count down from a configured duration using a monotonic deadline.
 - [Interval Cues](interval-cues/README.md): Run a genuine timed sequence of work and rest phases with skip and rounds.
+- [Ink Stereo Balance](ink-stereo-balance/README.md): Adjust real equal-power stereo output between left and right audio channels.
+- [Tape Loop Region](tape-loop-region/README.md): Set valid start and end bounds for real repeating local PCM playback.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
