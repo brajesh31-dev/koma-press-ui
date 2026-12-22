@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-dataset-diff-table",
+  "version": "0.1.0",
+  "description": "Compare keyed record sets and filter actual added, removed, changed and unchanged rows",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "dataset-diff-table"
+  },
+  "files": [
+    "index.html",
+    "dataset-diff-table.js",
+    "dataset-diff-table.css",
+    "dataset-diff-table.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./dataset-diff-table.js",
+    "./style.css": "./dataset-diff-table.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
