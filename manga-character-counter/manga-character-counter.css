@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #ebe0c8; color: #201916; font-family: Georgia, serif; }
+.counter { width: min(890px, 100% - 32px); margin: auto; padding: clamp(18px, 4vw, 48px) 0; }
+.counter header { border-block: 3px solid; padding: .6rem 0; }
+.counter header, .counter label, .counter output, .counter button {
+  font: 700 .82rem/1.4 ui-monospace, monospace;
+}
+.counter h1 { margin: .22em 0; font-size: clamp(2.6rem, 9vw, 6rem); line-height: .88; letter-spacing: -.075em; }
+.counter h1 span { color: #9e2f1c; }
+.counter .intro { font: 15px/1.4 Arial,sans-serif; margin: 0 0 14px; }
+#draft-method { font: 12px/1.4 Arial,sans-serif; margin: 2px 0 11px; color: #55473d; }
+.counter form { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); border: 3px solid; background: #fff4dd; box-shadow: 5px 5px #201916; }
+.manuscript { padding: clamp(14px, 3vw, 28px); min-width: 0; }
+.counter label { display: block; margin-bottom: .5rem; }
+.counter textarea {
+  display: block; width: 100%; min-height: 15rem; resize: vertical; border: 2px solid #201916;
+  padding: .65rem; font: 1rem/1.6 Georgia, serif; color: inherit; background: #fff9ec;
+}
+.counter output { display: block; margin-top: .75rem; min-height: 2.5em; }
+.counter button {
+  min-height: 44px; padding: .5rem 1rem; border: 2px solid #201916; border-radius: 0;
+  color: #fff4dd; background: #9e2f1c; cursor: pointer;
+}
+.counter :focus-visible { outline: 3px solid #9e2f1c; outline-offset: 3px; }
+.counter figure { margin: 0; border-left: 3px solid; background: #201916; color: #fff4dd; display: flex; flex-direction: column; }
+.counter img { display: block; width: 100%; min-height: 0; height: 0; flex: 1; object-fit: cover; object-position: 53% center; }
+.counter figcaption { padding: .65rem; font: 700 .72rem/1.4 ui-monospace, monospace; }
+@media (max-width: 640px) {
+  .counter form { grid-template-columns: minmax(0, 1fr); }
+  .counter figure { border-left: 0; border-top: 3px solid; }
+  .counter img { height: auto; aspect-ratio: 3 / 2; }
+}
