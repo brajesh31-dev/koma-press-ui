@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-text-find-replace",
+  "version": "0.1.0",
+  "description": "Literal find and replace with match stepping, Unicode whole word options and undo",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "text-find-replace"
+  },
+  "files": [
+    "index.html",
+    "text-find-replace.js",
+    "text-find-replace.css",
+    "text-find-replace.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./text-find-replace.js",
+    "./style.css": "./text-find-replace.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
