@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-170 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+172 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -217,6 +217,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Reading Focus Mode | Actual focus reading layout preserves paragraph position and selected article text | [Open](./reading-focus-mode/index.html) | [Folder](./reading-focus-mode) |
 | Letter Spacing Proof | Actual CSS tracking and measured rendered single-line width versus baseline | [Open](./letter-spacing-proof/index.html) | [Folder](./letter-spacing-proof) |
 | Line Height Proof | Actual CSS line-height and measured wrapped text-block height | [Open](./line-height-proof/index.html) | [Folder](./line-height-proof) |
+| Indentation Proof | Actual CSS first-line indentation and rendered glyph offset | [Open](./indentation-proof/index.html) | [Folder](./indentation-proof) |
+| Hyphenation Proof | Native CSS hyphenation controls with language and measurable wrapping effects | [Open](./hyphenation-proof/index.html) | [Folder](./hyphenation-proof) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -394,6 +396,8 @@ npm pack ./collapsible-aside
 npm pack ./reading-focus-mode
 npm pack ./letter-spacing-proof
 npm pack ./line-height-proof
+npm pack ./indentation-proof
+npm pack ./hyphenation-proof
 npm pack
 ```
 
