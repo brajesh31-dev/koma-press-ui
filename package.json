@@ -118,6 +118,8 @@
     "interval-cues",
     "ink-stereo-balance",
     "tape-loop-region",
+    "press-playback-rate",
+    "waveform-cut",
     "docs",
     "README.md",
     "LICENSE",
