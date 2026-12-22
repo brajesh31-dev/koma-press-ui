@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>Contrast Proof | Koma Press</title><link rel="stylesheet" href="contrast-proof.css"><script type="module" src="contrast-proof.js"></script></head>
+<body class="proof-demo"><main class="proof-page">
+<header class="proof-mast"><span>KOMA PRESS / TYPE LAB</span><span>31 • WCAG CONTRAST</span></header>
+<figure class="proof-art"><img src="press-loupe.webp" alt="A manga print compositor examines metal type and contrasting ink swatches through a loupe" width="1308" height="872"><figcaption><span>FIELD PROOF / 31</span><h1>Ink<br><em>against</em><br>paper.</h1></figcaption></figure>
+<koma-contrast-proof>
+<div class="proof-sample" data-proof-sample style="color:#262019;background-color:#fbefdc">
+<span class="proof-mini">TEXT SPECIMEN / 02</span><p class="proof-large">Read the ink.</p><p class="proof-normal">This line shows what ordinary body text looks like in the selected color pair.</p>
+</div>
+<div class="proof-inspector">
+<div class="proof-pickers">
+<label for="proof-ink">Ink <span>Foreground</span></label><input id="proof-ink" type="color" value="#262019" data-proof-ink disabled><code data-proof-ink-hex>#262019</code>
+<label for="proof-paper">Paper <span>Background</span></label><input id="proof-paper" type="color" value="#fbefdc" data-proof-paper disabled><code data-proof-paper-hex>#FBEFDC</code>
+</div>
+<div class="proof-actions"><button type="button" data-proof-swap disabled><span aria-hidden="true">⇄</span> Swap colors</button><button type="button" data-proof-reset disabled>Reset</button></div>
+<div class="proof-findings">
+<div class="proof-ratio"><small>CONTRAST RATIO</small><strong data-proof-ratio>—</strong></div>
+<div class="proof-grades"><p><span>AA normal text <small>≥ 4.5:1</small></span><b data-proof-normal>—</b></p><p><span>AA large text <small>≥ 3:1</small></span><b data-proof-large>—</b></p></div>
+</div>
+<p class="proof-announcement" data-proof-announcement role="status"></p>
+</div>
+</koma-contrast-proof>
+<p class="proof-note">Checks this solid sRGB pair against the WCAG 2.2 AA text contrast thresholds, not overall accessibility. Large text means at least 24 CSS px, or 18.67 CSS px if bold. Ratios are shown truncated to two decimals; thresholds use the exact value.</p>
+</main></body></html>
