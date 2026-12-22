@@ -1,0 +1,1 @@
+Last Tram is original generated manga-inspired artwork created for this Koma Press UI component. No existing manga character, licensed franchise art, imported audio or CDN dependency appears. MIT applies to the component code.
