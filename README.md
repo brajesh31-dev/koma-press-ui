@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-156 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+158 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -203,6 +203,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Character Category Inspector | Grapheme segmentation with Unicode category analysis and exact selected cluster code points | [Open](./character-category-inspector/index.html) | [Folder](./character-category-inspector) |
 | Tag Cloud Filter | Multi-tag AND/OR filters with real facet counts and result membership | [Open](./tag-cloud-filter/index.html) | [Folder](./tag-cloud-filter) |
 | Favorite Collection Manager | Multi-item favorites collection independent of a single bookmark toggle | [Open](./favorite-collection-manager/index.html) | [Folder](./favorite-collection-manager) |
+| Recent Item History | Actual local detail navigation with bounded recent-item history and reopen actions | [Open](./recent-item-history/index.html) | [Folder](./recent-item-history) |
+| Pinned Quick Actions | Custom pinned action toolbar with real document transformations and ordering | [Open](./pinned-quick-actions/index.html) | [Folder](./pinned-quick-actions) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -366,6 +368,8 @@ npm pack ./duplicate-list-checker
 npm pack ./character-category-inspector
 npm pack ./tag-cloud-filter
 npm pack ./favorite-collection-manager
+npm pack ./recent-item-history
+npm pack ./pinned-quick-actions
 npm pack
 ```
 
