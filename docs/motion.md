@@ -92,3 +92,21 @@ Pick List Transfer: Chosen slips physically move between trays when their actual
 Manga Back-to-Top: The return control appears at the true scroll threshold and moves the reading region back to the start.
 
 Section Index: Navigation follows actual on-page section position and reverses with scrolling.
+
+Manga Character Counter: Counts respond to actual textarea content; clearing resets all counts.
+
+Print Time Estimate: The print estimate reflects actual inputs; invalid values show no false time.
+
+Inline Validation Summary: The proof summary reflects actual validity and clears on reset, never submitting.
+
+Display Empty State: Clearing search restores actual entries; local draft creation produces a real new record.
+
+Receipt Currency: The printed receipt changes only formatted representation of a fixed amount.
+
+Local File Digest: The proof changes as the actual local digest completes; replacement/reset removes stale result.
+
+Channel Preferences: The selected count follows real choices; reset restores original channels.
+
+Reference URL: The reference card updates only for accepted input without automatically opening or fetching.
+
+Export Split Button: The primary action exports text; the alternative menu genuinely downloads JSON.
