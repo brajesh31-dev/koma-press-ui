@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-overflow-action-toolbar",
+  "version": "0.1.0",
+  "description": "Responsive measured toolbar moves real action buttons into an accessible disclosure",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "overflow-action-toolbar"
+  },
+  "files": [
+    "index.html",
+    "overflow-action-toolbar.js",
+    "overflow-action-toolbar.css",
+    "overflow-action-toolbar.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./overflow-action-toolbar.js",
+    "./style.css": "./overflow-action-toolbar.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
