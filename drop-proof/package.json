@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-drop-proof",
+  "version": "0.1.0",
+  "description": "Manga print-intake image dropzone and local proof previews",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "drop-proof.js",
+    "drop-proof.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./drop-proof.js",
+    "./style.css": "./drop-proof.css",
+    "./demo": "./index.html"
+  }
+}
