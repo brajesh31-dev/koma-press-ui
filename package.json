@@ -144,6 +144,8 @@
     "budget-breakdown",
     "dual-numeric-range",
     "password-confirmation",
+    "consent-summary",
+    "formdata-review",
     "docs",
     "README.md",
     "LICENSE",
