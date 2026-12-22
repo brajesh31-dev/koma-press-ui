@@ -1,0 +1,7 @@
+# Image Inspector
+
+Read actual decoded metadata for a locally chosen PNG, JPEG or WebP. The inspector shows the browser-decoded dimensions, exact reduced aspect ratio, exact file byte count, and the JPEG EXIF orientation tag when present within the first 256 KiB. The dimensions describe the browser’s decoded orientation, not necessarily the raw JPEG matrix. No EXIF orientation check is performed for PNG or WebP. Neither files nor metadata are uploaded, persisted, or submitted.
+
+Serve `index.html` over HTTP. Import the component module and `/style.css` for reuse. Wrap a native file picker, preview image, result region, and live status in `<koma-image-inspector>`; the demo shows the `data-inspect-*` markup hooks. `inspect(file)` returns a Promise resolving to success or failure; `metadata` is a copy of the latest valid result or null; `clear()` revokes the preview URL and clears the input. New selections and removal also revoke URLs. Files over 16 MiB and files that do not identify as PNG, JPEG, or WebP are rejected. A recognized file must still be decoded by the browser.
+
+The planned npm name is `@brajesh31-dev/koma-image-inspector`. The original fictional `negative-reader.webp` (1248 × 832) depicts a darkroom worker inspecting negatives. Normal verification includes the artwork and installed package. The `--functional-only` test mode checks local controls with generated test fixtures, not artwork or release readiness.
