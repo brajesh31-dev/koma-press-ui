@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 46 adds Dismissible Banner, Keyboard Focus Order Inspector, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 45 adds Side Sheet, Native Popover Action, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 44 adds List Grouping, Overflow Action Toolbar, with dedicated original artwork, real behavior and local package verification.
