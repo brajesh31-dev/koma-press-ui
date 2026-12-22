@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-press-compression",
+  "version": "0.1.0",
+  "description": "Local manga-themed JPEG and WebP encoding with measured size comparison",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "press-compression.js",
+    "press-compression.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./press-compression.js",
+    "./style.css": "./press-compression.css",
+    "./demo": "./index.html"
+  }
+}
