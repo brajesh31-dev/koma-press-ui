@@ -1,0 +1,29 @@
+body.estimate-demo { margin: 0; background: #f6ede0; color: #241914; color-scheme: light; }
+.estimate, .estimate * { box-sizing: border-box; }
+.estimate { width: min(890px, 100% - 32px); margin: clamp(16px, 5vw, 46px) auto; background: #fff4df; border: 3px solid #241914; box-shadow: 5px 5px #a63220; }
+.estimate header { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border-bottom: 3px solid; }
+.estimate header div { padding: clamp(14px, 3.5vw, 32px); align-self: center; }
+.estimate header p, .estimate label, .estimate button, .estimate output {
+  font: 700 .82rem/1.4 ui-monospace, monospace;
+}
+.estimate header p { margin-top: 0; color: #912917; }
+.estimate h1 { margin: 0; font-size: clamp(2.55rem, 7vw, 5.2rem); line-height: .9; letter-spacing: -.07em; }
+.estimate h1 em { color: #912917; }
+.estimate header img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; aspect-ratio: 3 / 2; border-left: 3px solid; }
+.estimate form { padding: clamp(14px, 3.5vw, 32px); }
+.estimate .fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; }
+.estimate label { display: grid; gap: .35rem; }
+.estimate input, .estimate button { min-height: 44px; border: 2px solid #241914; color: inherit; border-radius: 0; }
+.estimate input { width: 100%; padding: .45rem; background: #fff8e8; font: 700 1rem/1.2 ui-monospace, monospace; }
+.estimate .actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+.estimate button { padding: .45rem .8rem; background: #fff8e8; cursor: pointer; transition: transform 130ms ease-out, box-shadow 130ms ease-out; box-shadow: 2px 2px #241914; }
+.estimate button:active { transform: translate(2px, 2px); box-shadow: none; }
+.estimate button[type=submit] { background: #912917; color: #fff8e8; }
+.estimate :focus-visible { outline: 3px solid #912917; outline-offset: 3px; }
+.estimate output { display: block; margin-top: 1rem; padding: .8rem; color: #fff8e8; background: #241914; overflow-wrap: anywhere; }
+.estimate-note { margin: .6rem 0 0; font: 650 .72rem/1.4 system-ui,sans-serif; }
+@media (prefers-reduced-motion: reduce) { .estimate button { transition: none; } }
+@media (max-width: 620px) {
+  .estimate header, .estimate .fields { grid-template-columns: minmax(0, 1fr); }
+  .estimate header img { height: clamp(128px, 42vw, 232px); border-left: 0; border-top: 3px solid; }
+}
