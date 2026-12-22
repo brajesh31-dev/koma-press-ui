@@ -1,6 +1,14 @@
 const maxBytes=12*1024*1024;
 const maxEdge=4096;
 const allowed=new Set(['image/png','image/jpeg','image/webp']);
+async function hasImageSignature(file){
+ const b=new Uint8Array(await file.slice(0,12).arrayBuffer());
+ const starts=(bytes,offset=0)=>bytes.every((value,index)=>b[index+offset]===value);
+ if(file.type==='image/png')return starts([137,80,78,71,13,10,26,10]);
+ if(file.type==='image/jpeg')return starts([255,216,255]);
+ if(file.type==='image/webp')return starts([82,73,70,70])&&starts([87,69,66,80],8);
+ return false;
+}
 const clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
 export function constrainCrop(box,width,height){
  const left=clamp(Math.round(box.x),0,width-1);
@@ -12,13 +20,13 @@ export function mountCropWindow(root){
  if(mounted.has(root))return;
  const file=root.querySelector('[data-file]'),clear=root.querySelector('[data-clear]');
  const stage=root.querySelector('[data-stage]'),frame=root.querySelector('[data-crop]');
- const work=root.querySelector('[data-work]'),img=root.querySelector('[data-source]');
+ const work=root.querySelector('[data-work]'),img=root.querySelector('img[data-source]');
  const button=root.querySelector('[data-export]'),download=root.querySelector('[data-download]');
  const undo=root.querySelector('[data-undo]'),status=root.querySelector('[data-status]');
  const fields=[...root.querySelectorAll('[data-box]')];
- if(!file||!clear||!stage||!frame||!work||!img||!button||!download||!undo||!status||fields.length!==4)return;
+ if(!file||!clear||!stage||!frame||!work||!(img instanceof HTMLImageElement)||!button||!download||!undo||!status||fields.length!==4)return;
  mounted.add(root);
- let sourceURL='',downloadURL='',pendingURL='',pixelWidth=0,pixelHeight=0;
+ let sourceURL='',downloadURL='',pixelWidth=0,pixelHeight=0;
  let box=null,history=[],drag=null,loadVersion=0,outputVersion=0;
  const write=text=>{status.textContent=text;};
  function invalidateDownload(){
@@ -49,8 +57,6 @@ export function mountCropWindow(root){
  }
  function clearAll(){
   loadVersion++;
-  if(pendingURL)URL.revokeObjectURL(pendingURL);
-  pendingURL='';
   if(sourceURL)URL.revokeObjectURL(sourceURL);
   sourceURL='';img.removeAttribute('src');
   box=null;history=[];drag=null;file.value='';
@@ -62,28 +68,33 @@ export function mountCropWindow(root){
   const selected=file.files[0];file.value='';
   if(!selected)return;
   const request=++loadVersion;
-  if(pendingURL)URL.revokeObjectURL(pendingURL);
-  pendingURL='';
   if(!allowed.has(selected.type)||selected.size>maxBytes){write('Choose a PNG, JPEG, or WebP up to 12 MB.');return;}
-  const url=URL.createObjectURL(selected);pendingURL=url;
-  const decoded=new Image();decoded.src=url;
   clear.disabled=false;write('Reading the local image…');
+  let bitmap;
   try {
-   await decoded.decode();
-   if(!decoded.naturalWidth||!decoded.naturalHeight||decoded.naturalWidth>maxEdge||decoded.naturalHeight>maxEdge)throw new RangeError('Image edges must be between 1 and 4096 pixels.');
+   if(!await hasImageSignature(selected))throw new TypeError('File signature does not match its declared PNG, JPEG or WebP type.');
    if(request!==loadVersion)return;
+   bitmap=await createImageBitmap(selected,{imageOrientation:'from-image'});
+   if(!bitmap.width||!bitmap.height||bitmap.width>maxEdge||bitmap.height>maxEdge)throw new RangeError('Image edges must be between 1 and 4096 pixels.');
+   if(request!==loadVersion)return;
+   // Paint decoded pixels into an image-only canvas; never attach user-supplied bytes or markup to the visible DOM.
+   const preview=document.createElement('canvas');preview.width=bitmap.width;preview.height=bitmap.height;
+   const ctx=preview.getContext('2d');if(!ctx)throw new Error('Canvas is unavailable.');ctx.drawImage(bitmap,0,0);
+   const safeBlob=await new Promise(resolve=>preview.toBlob(resolve,'image/png'));
+   if(request!==loadVersion)return;
+   if(!safeBlob||safeBlob.type!=='image/png')throw new Error('Could not create local image preview.');
+   const url=URL.createObjectURL(safeBlob);
    if(sourceURL)URL.revokeObjectURL(sourceURL);
-   pendingURL='';sourceURL=url;pixelWidth=decoded.naturalWidth;pixelHeight=decoded.naturalHeight;
-   img.src=url;img.style.aspectRatio=pixelWidth+'/'+pixelHeight;
+   sourceURL=url;pixelWidth=bitmap.width;pixelHeight=bitmap.height;
+   img.src=sourceURL;img.style.aspectRatio=pixelWidth+'/'+pixelHeight;
    stage.style.setProperty('--cw-ratio',String(pixelWidth/pixelHeight));
    history=[];drag=null;work.hidden=false;
    set({x:0,y:0,width:pixelWidth,height:pixelHeight});write(measure());
   }catch(error){
-   URL.revokeObjectURL(url);
    if(request!==loadVersion)return;
-   pendingURL='';clear.disabled=!box;
-   write(error instanceof RangeError?error.message:'This file could not be decoded as an image.');
-  }
+   clear.disabled=!box;
+   write(error instanceof RangeError||error instanceof TypeError?error.message:'This file could not be decoded as an image.');
+  }finally{bitmap?.close();}
  });
  for(const field of fields)field.addEventListener('change',()=>{
   if(!box)return;
