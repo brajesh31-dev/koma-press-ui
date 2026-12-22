@@ -164,6 +164,8 @@
     "delimiter-sniffer",
     "text-find-replace",
     "multi-step-undo-redo",
+    "duplicate-list-checker",
+    "character-category-inspector",
     "docs",
     "README.md",
     "LICENSE",
