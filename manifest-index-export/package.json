@@ -1,0 +1,37 @@
+{
+  "name": "@brajesh31-dev/koma-manifest-index-export",
+  "version": "0.1.0",
+  "description": "Actual generated component package index with search and exact JSON download",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "manifest-index-export"
+  },
+  "files": [
+    "index.html",
+    "manifest-index-export.js",
+    "manifest-index-export.css",
+    "manifest-index-export.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs",
+    "catalog-index.js",
+    "generate-index.cjs"
+  ],
+  "exports": {
+    ".": "./manifest-index-export.js",
+    "./style.css": "./manifest-index-export.css",
+    "./demo": "./index.html",
+    "./catalog": "./catalog-index.js"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
