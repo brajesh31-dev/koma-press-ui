@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 50 adds Indentation Proof, Hyphenation Proof, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 49 adds Letter Spacing Proof, Line Height Proof, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 48 adds Collapsible Aside, Reading Focus Mode, with dedicated original artwork, real behavior and local package verification.
