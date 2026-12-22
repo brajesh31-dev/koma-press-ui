@@ -153,6 +153,8 @@ npm pack ./panel-cut
 | [proof-selection-limit](../proof-selection-limit/README.md) | `npm i @brajesh31-dev/koma-proof-selection-limit` |
 | [dependent-numeric-bounds](../dependent-numeric-bounds/README.md) | `npm i @brajesh31-dev/koma-dependent-numeric-bounds` |
 | [deadline-difference](../deadline-difference/README.md) | `npm i @brajesh31-dev/koma-deadline-difference` |
+| [dataset-diff-table](../dataset-diff-table/README.md) | `npm i @brajesh31-dev/koma-dataset-diff-table` |
+| [sparkline](../sparkline/README.md) | `npm i @brajesh31-dev/koma-sparkline` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
