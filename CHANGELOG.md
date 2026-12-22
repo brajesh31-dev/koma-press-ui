@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 34 adds Dataset Diff Table, Sparkline, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 33 adds Dependent Numeric Bounds, Deadline Difference, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 32 adds Dirty State Guard, Proof Selection Limit, with dedicated original artwork, real behavior and local package verification.
