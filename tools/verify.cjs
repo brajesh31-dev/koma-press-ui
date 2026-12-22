@@ -61,11 +61,14 @@ try {
  assert.equal(await page.locator('.studio').evaluate(async e=>{await e.decode();return e.naturalWidth}),1536);
  await page.emulateMedia({reducedMotion:'reduce'});assert.equal(await page.locator('.stamp').evaluate(e=>getComputedStyle(e).animationName),'none');
  assert.deepEqual(errors,[]);
+ await require("../paper-bookmark/verify.cjs")(page,base,width);
+ assert.deepEqual(errors,[]);
  await context.close();
  }
+ await require("../station-nav/verify.cjs")(browser,base);
  const page=await browser.newPage({viewport:{width:1100,height:930}});
  await page.goto(base+'/index.html');
- assert.equal(await page.locator('iframe').count(),2);
+ assert.equal(await page.locator('iframe').count(),JSON.parse(fs.readFileSync(resolve(root,'package.json'))).files.filter(f=>fs.existsSync(resolve(root,f,'package.json'))).length);
  assert.equal(await page.frameLocator('iframe[src="panel-cut/index.html"]').locator('koma-panel-tabs').getAttribute('value'),'turn');
  await page.goto(base+'/speech-note/index.html');await page.evaluate(()=>customElements.whenDefined('koma-speech-note'));await page.screenshot({path:process.env.SCREENSHOT||'/tmp/koma-press-preview.png',fullPage:true});
  console.log('Panel Cut and Speech Note: interaction, reverse, validation, Unicode count, focus, literal FormData, reduced motion, artwork and gallery checks passed at 930/390/320.');
