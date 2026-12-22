@@ -202,3 +202,7 @@ Signature Allocation: Native select and number controls, explicit integer valida
 Press Audio Transport: Named native seek range, explicit sound activation, controls and reduced motion.
 
 Paper Measure: Native unit selectors and number control, bounds, invalid FormData cleared, reduced motion.
+
+Press Countdown: Native input and buttons, clear duration bounds, terminal status, reduced-motion glass.
+
+Interval Cues: Native validated inputs, clear work/rest status, pause/skip/reset and reduced motion.
