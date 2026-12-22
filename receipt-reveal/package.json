@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-receipt-reveal",
+  "version": "0.1.0",
+  "description": "Print-ready native disclosure for itemized manga shop receipts",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "receipt-reveal.js",
+    "receipt-reveal.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./receipt-reveal.js",
+    "./style.css": "./receipt-reveal.css",
+    "./demo": "./index.html"
+  }
+}
