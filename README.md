@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-154 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+156 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -201,6 +201,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Multi-step Undo/Redo | Bounded automatic edit history with actual multi-step undo, redo and branching | [Open](./multi-step-undo-redo/index.html) | [Folder](./multi-step-undo-redo) |
 | Duplicate List Checker | Actual duplicate grouping with optional normalization and original row references | [Open](./duplicate-list-checker/index.html) | [Folder](./duplicate-list-checker) |
 | Character Category Inspector | Grapheme segmentation with Unicode category analysis and exact selected cluster code points | [Open](./character-category-inspector/index.html) | [Folder](./character-category-inspector) |
+| Tag Cloud Filter | Multi-tag AND/OR filters with real facet counts and result membership | [Open](./tag-cloud-filter/index.html) | [Folder](./tag-cloud-filter) |
+| Favorite Collection Manager | Multi-item favorites collection independent of a single bookmark toggle | [Open](./favorite-collection-manager/index.html) | [Folder](./favorite-collection-manager) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -362,6 +364,8 @@ npm pack ./text-find-replace
 npm pack ./multi-step-undo-redo
 npm pack ./duplicate-list-checker
 npm pack ./character-category-inspector
+npm pack ./tag-cloud-filter
+npm pack ./favorite-collection-manager
 npm pack
 ```
 
