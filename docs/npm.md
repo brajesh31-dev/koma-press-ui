@@ -165,6 +165,8 @@ npm pack ./panel-cut
 | [csv-export](../csv-export/README.md) | `npm i @brajesh31-dev/koma-csv-export` |
 | [json-validator](../json-validator/README.md) | `npm i @brajesh31-dev/koma-json-validator` |
 | [delimiter-sniffer](../delimiter-sniffer/README.md) | `npm i @brajesh31-dev/koma-delimiter-sniffer` |
+| [text-find-replace](../text-find-replace/README.md) | `npm i @brajesh31-dev/koma-text-find-replace` |
+| [multi-step-undo-redo](../multi-step-undo-redo/README.md) | `npm i @brajesh31-dev/koma-multi-step-undo-redo` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
