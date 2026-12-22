@@ -1,0 +1,50 @@
+body:has(.meter-sheet) { margin: 0; background: #e1d3ba; color: #211915; }
+.meter-sheet {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr);
+  width: min(886px, calc(100% - 38px));
+  margin: clamp(14px, 5vw, 46px) auto;
+  border: 2px solid #211915;
+  background: #fff0d5;
+  box-shadow: 7px 8px #211915;
+}
+.meter-art { display: grid; grid-template-rows: 1fr auto; margin: 0; border-right: 2px solid #211915; background: #211915; }
+.meter-art img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: 50% 58%; }
+.meter-art figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; padding: 9px; color: #fff0d5; font: bold .7rem/1.25 monospace; letter-spacing: .05em; }
+.meter-desk { min-width: 0; padding: clamp(15px, 4vw, 36px); }
+.meter-desk h1 { margin: 0 0 20px; font: 900 clamp(2.35rem, 7.5vw, 5.7rem)/.86 Georgia, serif; letter-spacing: -.08em; }
+.meter-desk h1 em { display: block; color: #a92b1f; }
+koma-margin-meter { display: block; color: #211915; }
+koma-margin-meter .meter-label, koma-margin-meter .meter-limits { display: flex; align-items: center; justify-content: space-between; gap: 6px; font: bold .84rem/1.3 monospace; }
+koma-margin-meter output { padding: 3px 6px; color: #fff7e6; background: #a92b1f; font-variant-numeric: tabular-nums; }
+koma-margin-meter input[type="range"] { display: block; width: 100%; height: 44px; margin: 0; accent-color: #a92b1f; cursor: pointer; }
+koma-margin-meter .meter-limits { padding: 4px 0 0; border-top: 1px solid; color: #59443c; font-size: .72rem; }
+koma-margin-meter .meter-preview {
+  --writing-margin: 24px;
+  box-sizing: border-box;
+  min-height: 180px;
+  margin: 14px 0 10px;
+  padding-inline: var(--writing-margin);
+  border: 2px solid #211915;
+  background: repeating-linear-gradient(135deg, #edc9aa 0 4px, #f6d6b8 4px 8px);
+}
+koma-margin-meter .meter-copy {
+  box-sizing: border-box;
+  min-height: 178px;
+  padding: 11px clamp(7px, 2vw, 17px);
+  border-inline: 1px solid #a92b1f;
+  background: #fff8e8;
+  color: #211915;
+}
+koma-margin-meter .meter-copy h2 { margin: 0 0 9px; padding-bottom: 7px; border-bottom: 1px dashed #a92b1f; font: bold .77rem/1.2 monospace; text-transform: uppercase; }
+koma-margin-meter .meter-copy p { margin: 0 0 8px; font: 1rem/1.35 Georgia, serif; overflow-wrap: anywhere; }
+koma-margin-meter button { min-height: 44px; padding: 0 9px; border: 1px solid; color: #211915; background: transparent; font: bold .82rem/1 monospace; cursor: pointer; }
+koma-margin-meter button:hover { background: #211915; color: #fff0d5; }
+koma-margin-meter :focus-visible { outline: 3px solid #a92b1f; outline-offset: 2px; }
+koma-margin-meter :is(button, input[type="range"]) { -webkit-tap-highlight-color: #a92b1f30; }
+@media (max-width: 610px) {
+  .meter-sheet { grid-template-columns: minmax(0, 1fr); }
+  .meter-art { border-right: 0; }
+  .meter-art img { height: clamp(105px, 28vw, 160px); }
+}
