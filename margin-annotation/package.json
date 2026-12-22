@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/koma-margin-annotation",
+  "version": "0.1.0",
+  "description": "Passage-linked editorial annotations with local editing and undo",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "margin-annotation"
+  },
+  "files": [
+    "index.html",
+    "margin-annotation.js",
+    "margin-annotation.css",
+    "margin-annotation-desk.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./margin-annotation.js",
+    "./style.css": "./margin-annotation.css",
+    "./demo": "./index.html"
+  }
+}
