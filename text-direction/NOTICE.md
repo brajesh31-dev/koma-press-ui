@@ -1,0 +1,1 @@
+Text Direction was made for Koma Press UI. Its original fictional ribbon-letter illustration was generated specifically for this component; no existing franchise assets are included. See LICENSE for the MIT-licensed component code.
