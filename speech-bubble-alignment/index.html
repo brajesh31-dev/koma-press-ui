@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Speech Bubble Alignment · Koma Press</title>
+<link rel="stylesheet" href="speech-bubble-alignment.css">
+<script type="module" src="speech-bubble-alignment.js"></script>
+</head>
+<body>
+<main class="alignment-sheet">
+  <header class="alignment-header"><p>KOMA PRESS <span>LETTERING DESK / 37</span></p><h1>Speech bubble <em>alignment.</em></h1></header>
+  <form>
+    <koma-speech-bubble-alignment>
+      <div class="alignment-controls">
+        <fieldset>
+          <legend>Text alignment</legend>
+          <div class="alignment-options">
+            <label><input type="radio" name="alignment" value="left" checked><span>Left</span></label>
+            <label><input type="radio" name="alignment" value="center"><span>Center</span></label>
+            <label><input type="radio" name="alignment" value="right"><span>Right</span></label>
+          </div>
+        </fieldset>
+        <button type="reset">Reset</button>
+      </div>
+      <section class="alignment-panel" aria-label="Speech bubble preview">
+        <img src="midnight-dialogue.webp" width="930" height="620" alt="">
+        <div class="alignment-bubble" data-preview data-alignment="left">
+          <p>The last train left an hour ago.</p>
+          <p>If we start walking now, we’ll reach the river before sunrise.</p>
+        </div>
+      </section>
+    </koma-speech-bubble-alignment>
+  </form>
+</main>
+</body>
+</html>
