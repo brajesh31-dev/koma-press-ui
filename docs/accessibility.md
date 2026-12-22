@@ -266,3 +266,7 @@ Password Confirmation: Named native password inputs, readable checklist and erro
 Consent Summary: Native checkbox semantics, explicit required condition, local confirm disabled until exact current review.
 
 FormData Review: Native inputs/fieldset controls, validation focus, literal safe text and actual export.
+
+Dirty State Guard: Native labeled fields, dialog focus and Escape, accurate dirty status and conditional browser beforeunload.
+
+Proof Selection Limit: Native checkbox semantics, understandable capacity status, exact native FormData, keyboard/touch and reduced motion.
