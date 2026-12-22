@@ -6,7 +6,7 @@ A manga-print UI library, with original character artwork, tactile ink choreogra
 
 ## Components
 
-47 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+56 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -57,6 +57,15 @@ A manga-print UI library, with original character artwork, tactile ink choreogra
 | Pick List Transfer | Ordered available/chosen transfer with native checkboxes and form values | [Open](./pick-list-transfer/index.html) | [Folder](./pick-list-transfer) |
 | Manga Back-to-Top | Real scroll threshold and keyboard-accessible return to top | [Open](./manga-back-to-top/index.html) | [Folder](./manga-back-to-top) |
 | Section Index | Real section links and current-location tracking | [Open](./section-index/index.html) | [Folder](./section-index) |
+| Manga Character Counter | Actual grapheme, word and sentence counts with transparent fallback | [Open](./manga-character-counter/index.html) | [Folder](./manga-character-counter) |
+| Print Time Estimate | Real pages, copies and press-rate calculation with native validation | [Open](./print-time-estimate/index.html) | [Folder](./print-time-estimate) |
+| Inline Validation Summary | Native required input errors with summary links focusing offending fields | [Open](./inline-validation-summary/index.html) | [Folder](./inline-validation-summary) |
+| Display Empty State | Distinguishes real empty shelf, empty view and no search matches | [Open](./display-empty-state/index.html) | [Folder](./display-empty-state) |
+| Receipt Currency | Formats a fixed amount with actual Intl locale/currency values, no FX | [Open](./receipt-currency/index.html) | [Folder](./receipt-currency) |
+| Local File Digest | Computes genuine SHA-256 and exact byte count locally | [Open](./local-file-digest/index.html) | [Folder](./local-file-digest) |
+| Channel Preferences | Independent native channel checkboxes and actual form values | [Open](./channel-preferences/index.html) | [Folder](./channel-preferences) |
+| Reference URL | Native HTTP/HTTPS-only URL validation and exact local preview | [Open](./reference-url/index.html) | [Folder](./reference-url) |
+| Export Split Button | Actual local text or JSON download with accurate object URL lifecycle | [Open](./export-split-button/index.html) | [Folder](./export-split-button) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -111,6 +120,15 @@ npm pack ./draft-history
 npm pack ./pick-list-transfer
 npm pack ./manga-back-to-top
 npm pack ./section-index
+npm pack ./manga-character-counter
+npm pack ./print-time-estimate
+npm pack ./inline-validation-summary
+npm pack ./display-empty-state
+npm pack ./receipt-currency
+npm pack ./local-file-digest
+npm pack ./channel-preferences
+npm pack ./reference-url
+npm pack ./export-split-button
 npm pack
 ```
 
