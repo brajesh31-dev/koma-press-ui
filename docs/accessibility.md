@@ -306,3 +306,7 @@ Multi-step Undo/Redo: Native labeled textarea, undo/redo buttons, local keyboard
 Duplicate List Checker: Labeled textarea, native checkboxes, text counts and table with actual line numbers.
 
 Character Category Inspector: Labeled textarea, category and cluster selects, actual numeric counts and code points in accessible text.
+
+Tag Cloud Filter: Native pressed buttons and labeled matching mode, real result list and live counts.
+
+Favorite Collection Manager: Labeled search, stable favorite toggles, exact saved list, focus recovery on deletion and a live count.
