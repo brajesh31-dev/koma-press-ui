@@ -254,3 +254,7 @@ Percentage Calculator: Native mode selector and numeric fields, nonzero denomina
 Aspect Ratio Calculator: Native ratio and dimension inputs, width/height lock, invalid result removes FormData.
 
 Print Shipping Weight: Native bounded numeric controls, whole sheet quantity, actual estimated grams/kg and valid FormData.
+
+Discount and Tax: Named native amount and rate inputs, bounded whole quantity, invalid FormData removed and explicit rounding.
+
+Budget Breakdown: Native labeled expense fields, independent remove and add, readable over-budget result, valid FormData and reduced motion.
