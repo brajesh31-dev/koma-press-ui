@@ -113,6 +113,8 @@ npm pack ./panel-cut
 | [chapter-snap](../chapter-snap/README.md) | `npm i @brajesh31-dev/koma-chapter-snap` |
 | [animation-timeline](../animation-timeline/README.md) | `npm i @brajesh31-dev/koma-animation-timeline` |
 | [margin-annotation](../margin-annotation/README.md) | `npm i @brajesh31-dev/koma-margin-annotation` |
+| [press-stopwatch](../press-stopwatch/README.md) | `npm i @brajesh31-dev/koma-press-stopwatch` |
+| [signature-allocation](../signature-allocation/README.md) | `npm i @brajesh31-dev/koma-signature-allocation` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
