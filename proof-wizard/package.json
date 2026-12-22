@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/koma-proof-wizard",
+  "version": "0.1.0",
+  "description": "Proof Wizard for the Koma Press component library",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "proof-wizard"
+  },
+  "files": [
+    "index.html",
+    "proof-wizard.js",
+    "proof-wizard.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./proof-wizard.js",
+    "./style.css": "./proof-wizard.css",
+    "./demo": "./index.html"
+  }
+}
