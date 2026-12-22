@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-image-resize",
+  "version": "0.1.0",
+  "description": "Render actual exact image output dimensions with fit or stretch and PNG export",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "image-resize"
+  },
+  "files": [
+    "index.html",
+    "image-resize.js",
+    "image-resize.css",
+    "image-resize.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./image-resize.js",
+    "./style.css": "./image-resize.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
