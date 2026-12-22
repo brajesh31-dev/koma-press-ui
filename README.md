@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-98 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+100 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -145,6 +145,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Chapter Snap | Native multi-visible chapter strip with settled active chapter | [Open](./chapter-snap/index.html) | [Folder](./chapter-snap) |
 | Animation Timeline | Control an authored three-track panel animation at its real elapsed position | [Open](./animation-timeline/index.html) | [Folder](./animation-timeline) |
 | Margin Annotation | Attach editable local notes to exact passage IDs | [Open](./margin-annotation/index.html) | [Folder](./margin-annotation) |
+| Press Stopwatch | Time actual elapsed runs, capture laps and split times with pause, resume and reset | [Open](./press-stopwatch/index.html) | [Folder](./press-stopwatch) |
+| Signature Allocation | Transfer whole paper signatures across three piles while conserving the total | [Open](./signature-allocation/index.html) | [Folder](./signature-allocation) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -250,6 +252,8 @@ npm pack ./press-file-intake
 npm pack ./chapter-snap
 npm pack ./animation-timeline
 npm pack ./margin-annotation
+npm pack ./press-stopwatch
+npm pack ./signature-allocation
 npm pack
 ```
 
