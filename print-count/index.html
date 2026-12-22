@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Print Count · Koma Press</title>
+<link rel="stylesheet" href="print-count.css"><script type="module" src="print-count.js"></script>
+</head>
+<body class="print-demo">
+<main class="press-frame">
+  <figure class="press-art"><img src="platen-workshop.webp" width="880" height="1320" alt="An inked workshop scene: the printer checks manga proofs beside a vermilion flywheel."><figcaption>FIG. 07 <span>THE NIGHT SHIFT</span></figcaption></figure>
+  <section class="press-order" aria-labelledby="order-title">
+    <p class="press-kicker"><span>FIELD NOTES / 007</span><span>PRINT DESK</span></p>
+    <h1 id="order-title">Small<br><em>print run.</em></h1>
+    <p class="press-intro">After the Last Train <span>·</span> 32-page risograph manga</p>
+    <form id="print-order">
+      <koma-print-count data-unit-cents="1250" data-currency="USD">
+        <div class="press-stack" aria-hidden="true"><div class="press-paper"><span>AFTER THE<br>LAST TRAIN</span><b>07</b></div><div class="press-bed"></div></div>
+        <label for="print-quantity">Copies</label>
+        <div class="press-controls">
+          <button type="button" data-decrease aria-label="Remove one copy">−</button>
+          <input id="print-quantity" name="quantity" type="number" value="3" min="1" max="12" step="1" inputmode="numeric" required aria-describedby="print-range">
+          <button type="button" data-increase aria-label="Add one copy">+</button>
+        </div>
+        <p id="print-range" class="press-range">1–12 copies · $12.50 each</p>
+        <div class="press-price"><span>Print subtotal</span><output for="print-quantity" aria-label="Print subtotal" data-total>$37.50</output></div>
+      </koma-print-count>
+      <div class="press-actions"><button type="submit">Preview order <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M3 13 13 3M6 3h7v7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><button type="reset">Reset</button></div>
+      <p class="press-result" id="print-result" role="status">Preview only. No order is sent.</p>
+    </form>
+  </section>
+</main>
+<script type="module">
+const form=document.querySelector('#print-order'), result=document.querySelector('#print-result');
+form.addEventListener('submit',event=>{
+  event.preventDefault();
+  const n=new FormData(form).get('quantity');
+  result.textContent=`Proof: ${n} ${n==='1'?'copy':'copies'}, ${form.querySelector('[data-total]').textContent}. No order sent.`;
+});
+form.addEventListener('input',()=>result.textContent='Preview only. No order is sent.');
+form.addEventListener('reset',()=>result.textContent='Preview only. No order is sent.');
+</script>
+</body>
+</html>
