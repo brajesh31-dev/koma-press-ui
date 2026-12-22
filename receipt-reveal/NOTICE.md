@@ -1,0 +1,1 @@
+Ticket Printer is an original generated manga-inspired illustration made for this component. No external art, franchise, borrowed sound, third-party assets, or CDN dependencies are included. MIT covers component code.
