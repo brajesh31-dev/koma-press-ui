@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/koma-dispatch-time-zone",
+  "version": "0.1.0",
+  "description": "Actual native IANA wall-time conversion and DST disambiguation for a manga dispatch",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "dispatch-time-zone.js",
+    "dispatch-time-zone.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./dispatch-time-zone.js",
+    "./style.css": "./dispatch-time-zone.css",
+    "./demo": "./index.html"
+  }
+}
