@@ -222,3 +222,7 @@ Press Metronome: Native tempo range and meter select, explicit start/stop, reduc
 Contact Sheet Builder: Native file and column controls, exact dimensions, previous valid selection maintained on failure.
 
 Metadata-Clean Copy: Native file input, explicit measured PNG limitations, sample/clear and output download.
+
+Batch Digest Queue: Native file picker and progress, result/status text and cancellation.
+
+Image Matte: Native color/file controls, named presets with aria-pressed, readable selected color and dimensions.
