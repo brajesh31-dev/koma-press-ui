@@ -15,13 +15,14 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify catalog and local assets
+        run: node tools/verify-catalog.cjs
       - name: Verify interactive demos
         run: |
           npm install --prefix "$RUNNER_TEMP/koma-press-browser" --ignore-scripts --no-audit --no-fund playwright@1.56.0
           "$RUNNER_TEMP/koma-press-browser/node_modules/.bin/playwright" install --with-deps chromium
           export PLAYWRIGHT_MODULE="$RUNNER_TEMP/koma-press-browser/node_modules/playwright"
           node tools/verify.cjs
-          bash tools/verify-standalone.sh
       - name: Verify clean npm installs
         run: bash tools/verify-pack.sh
       - name: Stage public gallery
@@ -36,10 +37,29 @@ jobs:
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
         with:
           path: _site
+  standalone:
+    name: Standalone browser tests / ${{ matrix.shard }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify shard
+        env:
+          KOMA_SHARD_INDEX: ${{ matrix.shard }}
+          KOMA_SHARD_COUNT: 4
+        run: |
+          npm install --prefix "$RUNNER_TEMP/koma-press-browser" --ignore-scripts --no-audit --no-fund playwright@1.56.0
+          "$RUNNER_TEMP/koma-press-browser/node_modules/.bin/playwright" install --with-deps chromium
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/koma-press-browser/node_modules/playwright"
+          bash tools/verify-standalone.sh
   deploy:
     name: Publish verified gallery
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    needs: verify
+    needs: [verify, standalone]
     runs-on: ubuntu-24.04
     permissions:
       contents: read
