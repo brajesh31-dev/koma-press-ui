@@ -1,0 +1,1 @@
+Bindery Counter is an original generated illustration prepared for Koma Press UI. No existing franchise imagery, external audio, CDN asset, or trademark is part of this component. MIT applies to code.
