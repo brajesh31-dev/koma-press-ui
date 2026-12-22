@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-79 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+86 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -126,6 +126,13 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Press Weekdays | Preview actual selected weekday dates in a bounded interval | [Open](./press-weekdays/index.html) | [Folder](./press-weekdays) |
 | Imprint Month | Select a bounded archive month and year | [Open](./imprint-month/index.html) | [Folder](./imprint-month) |
 | Edition Week | Select an ISO week and display its true seven dates | [Open](./edition-week/index.html) | [Folder](./edition-week) |
+| Press Slot Grid | Select an open slot in an actual availability matrix | [Open](./press-slot-grid/index.html) | [Folder](./press-slot-grid) |
+| Image Inspector | Read actual decoded local image dimensions, bytes and orientation | [Open](./image-inspector/index.html) | [Folder](./image-inspector) |
+| Crop Window | Crop a real local image and download exact pixels | [Open](./crop-window/index.html) | [Folder](./crop-window) |
+| Turn Negative | Rotate or flip local pixels and download transformed PNG | [Open](./turn-negative/index.html) | [Folder](./turn-negative) |
+| Press Compression | Measure actual JPEG or WebP compression and download it | [Open](./press-compression/index.html) | [Folder](./press-compression) |
+| Export Filename | Validate a portable filename and download exact content | [Open](./export-filename/index.html) | [Folder](./export-filename) |
+| Attachment Sequence | Reorder actual local file objects in form submission order | [Open](./attachment-sequence/index.html) | [Folder](./attachment-sequence) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -212,6 +219,13 @@ npm pack ./dispatch-time-zone
 npm pack ./press-weekdays
 npm pack ./imprint-month
 npm pack ./edition-week
+npm pack ./press-slot-grid
+npm pack ./image-inspector
+npm pack ./crop-window
+npm pack ./turn-negative
+npm pack ./press-compression
+npm pack ./export-filename
+npm pack ./attachment-sequence
 npm pack
 ```
 
