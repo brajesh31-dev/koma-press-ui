@@ -136,6 +136,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [FormData Review](formdata-review/README.md): Review native serialized fields and repeated values, validate then export actual JSON.
 - [Dirty State Guard](dirty-state-guard/README.md): Compare local draft against saved snapshot and guard dirty navigation with save/discard/keep.
 - [Proof Selection Limit](proof-selection-limit/README.md): Enforce a real maximum of three selected native proof checkboxes.
+- [Dependent Numeric Bounds](dependent-numeric-bounds/README.md): Stock-specific minimum, maximum and increment validation with named valid form data.
+- [Deadline Difference](deadline-difference/README.md): Signed actual UTC deadline difference with swap and reset.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
