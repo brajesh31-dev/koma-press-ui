@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-dirty-state-guard",
+  "version": "0.1.0",
+  "description": "Actual draft/saved snapshot comparison and before-leave guard",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "dirty-state-guard"
+  },
+  "files": [
+    "index.html",
+    "dirty-state-guard.js",
+    "dirty-state-guard.css",
+    "dirty-state-guard.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./dirty-state-guard.js",
+    "./style.css": "./dirty-state-guard.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
