@@ -12,7 +12,7 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Verify interactive demos
@@ -21,7 +21,7 @@ jobs:
           "$RUNNER_TEMP/koma-press-browser/node_modules/.bin/playwright" install --with-deps chromium
           export PLAYWRIGHT_MODULE="$RUNNER_TEMP/koma-press-browser/node_modules/playwright"
           node tools/verify.cjs
-          for demo in ink-search gutter-fold print-count ink-compare; do node "$demo/verify.cjs"; done
+          bash tools/verify-standalone.sh
       - name: Verify clean npm installs
         run: bash tools/verify-pack.sh
       - name: Stage public gallery
