@@ -314,3 +314,7 @@ Favorite Collection Manager: Labeled search, stable favorite toggles, exact save
 Recent Item History: Native open buttons with selection indication, ordered recent list, timestamps and live status.
 
 Pinned Quick Actions: Native pin toggles, move buttons and actual action buttons, focus recovery and live status.
+
+List Grouping: Native select and details/summary, actual membership counts, expand/collapse group controls.
+
+Overflow Action Toolbar: Real action buttons maintain pressed state, More disclosure, Escape dismissal and focus restoration on resize.
