@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 32 adds Dirty State Guard, Proof Selection Limit, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 31 adds Consent Summary, FormData Review, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 30 adds Dual Numeric Range, Password Confirmation, with dedicated original artwork, real behavior and local package verification.
