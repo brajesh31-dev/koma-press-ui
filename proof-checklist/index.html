@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proof Checklist · Koma Press</title><link rel="stylesheet" href="proof-checklist.css"><script type="module" src="proof-checklist.js"></script></head>
+<body class="check-demo">
+<main class="check-sheet">
+  <header class="check-masthead"><span>KOMA PRESS / PREPRESS</span><span>FIELD NOTES / 059</span></header>
+  <h1>Before it <em>prints.</em></h1>
+  <figure class="check-art"><img src="preflight-table.webp" width="1440" height="480" alt="A print editor checks ink registration and trim guides on three manga proofs."><figcaption>FIG. 59 / MARKING THE PROOFS</figcaption></figure>
+  <form class="check-card" id="preflight">
+    <koma-proof-checklist>
+      <fieldset>
+        <legend>Preflight checklist</legend>
+        <div class="check-summary"><label><input type="checkbox" data-master> Mark all available</label><output role="status" data-count>1 / 4 complete</output></div>
+        <ul>
+          <li><label><input type="checkbox" data-task name="proof-task" value="trim" checked><span class="check-task">Trim and bleed <small>Crop marks clear the art.</small></span><span class="check-index" aria-hidden="true">01</span></label></li>
+          <li><label><input type="checkbox" data-task name="proof-task" value="letters"><span class="check-task">Lettering <small>No dialogue is clipped.</small></span><span class="check-index" aria-hidden="true">02</span></label></li>
+          <li><label><input type="checkbox" data-task name="proof-task" value="registration"><span class="check-task">Ink registration <small>Black and spot plates align.</small></span><span class="check-index" aria-hidden="true">03</span></label></li>
+          <li><label><input type="checkbox" data-task name="proof-task" value="sequence"><span class="check-task">Page order <small>Folio numbers match.</small></span><span class="check-index" aria-hidden="true">04</span></label></li>
+          <li><label><input type="checkbox" data-task name="proof-task" value="physical" disabled><span class="check-task">Physical proof <small>Not available in this demo.</small></span><span class="check-index" aria-hidden="true">05</span></label></li>
+        </ul>
+      </fieldset>
+    </koma-proof-checklist>
+    <div class="check-actions"><button type="submit">Preview checks</button><button type="reset">Reset</button><p data-result role="status">Demo only. Nothing is sent or saved.</p></div>
+  </form>
+</main>
+<script type="module">
+const form=document.querySelector('#preflight'), result=form.querySelector('[data-result]');
+const idle='Demo only. Nothing is sent or saved.';
+form.addEventListener('submit',event=>{
+  event.preventDefault();
+  const chosen=new FormData(form).getAll('proof-task');
+  result.textContent=chosen.length?'Proof includes: '+chosen.join(', ')+'. Nothing sent.':'No checks marked. Nothing sent.';
+});
+form.addEventListener('koma-proof-checks',()=>{result.textContent=idle;});
+form.addEventListener('reset',()=>{result.textContent=idle;});
+</script></body></html>
