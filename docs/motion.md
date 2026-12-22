@@ -142,3 +142,17 @@ Gallery Density: Spacing and thumbnails reflow without changing type size or ord
 Cascading Select: Parent change replaces child options and clears stale selection.
 
 Editable Chip List: Committed labels keep stable order and exact undo.
+
+Subtitle Cue Sheet: The time preview selects the actual timed cue or gap.
+
+Press Clock: Hour and minute hands follow exact native time entry and pointer angles.
+
+Press Duration: Hours and minutes combine into one canonical total.
+
+Dispatch Time Zone: Correct calendar rollover and DST ambiguity or gap status.
+
+Press Weekdays: Date chips reflect the selected days and interval.
+
+Imprint Month: Month matrix browse and reversible year changes preserve selection.
+
+Edition Week: Week navigation crosses calendar years without invalid week 53.
