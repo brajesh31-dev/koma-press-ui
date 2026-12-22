@@ -101,6 +101,12 @@ npm pack ./panel-cut
 | [press-compression](../press-compression/README.md) | `npm i @brajesh31-dev/koma-press-compression` |
 | [export-filename](../export-filename/README.md) | `npm i @brajesh31-dev/koma-export-filename` |
 | [attachment-sequence](../attachment-sequence/README.md) | `npm i @brajesh31-dev/koma-attachment-sequence` |
+| [notation-pairs](../notation-pairs/README.md) | `npm i @brajesh31-dev/koma-notation-pairs` |
+| [proof-lanes](../proof-lanes/README.md) | `npm i @brajesh31-dev/koma-proof-lanes` |
+| [proof-row-select](../proof-row-select/README.md) | `npm i @brajesh31-dev/koma-proof-row-select` |
+| [proof-cell-edit](../proof-cell-edit/README.md) | `npm i @brajesh31-dev/koma-proof-cell-edit` |
+| [ledger-widths](../ledger-widths/README.md) | `npm i @brajesh31-dev/koma-ledger-widths` |
+| [proof-row-details](../proof-row-details/README.md) | `npm i @brajesh31-dev/koma-proof-row-details` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
