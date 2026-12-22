@@ -170,6 +170,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Reading Focus Mode](reading-focus-mode/README.md): Actual focus reading layout preserves paragraph position and selected article text.
 - [Letter Spacing Proof](letter-spacing-proof/README.md): Actual CSS tracking and measured rendered single-line width versus baseline.
 - [Line Height Proof](line-height-proof/README.md): Actual CSS line-height and measured wrapped text-block height.
+- [Indentation Proof](indentation-proof/README.md): Actual CSS first-line indentation and rendered glyph offset.
+- [Hyphenation Proof](hyphenation-proof/README.md): Native CSS hyphenation controls with language and measurable wrapping effects.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
