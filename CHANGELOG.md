@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 10 adds seven independent controls: Subtitle Cue Sheet, Press Clock, Press Duration, Dispatch Time Zone, Press Weekdays, Imprint Month, and Edition Week, each with dedicated original WebP artwork.
+
 - Batch 09 adds eight independent controls: Viewport Proof, Language Selector, Jump to Page, Horizontal Tab Overflow, Text Direction, Gallery Density, Cascading Select, and Editable Chip List, each with dedicated original WebP artwork.
 - Gallery search recognizes common plain-language interaction names; the catalog rejects byte-identical artwork across components.
 
