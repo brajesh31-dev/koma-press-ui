@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-list-grouping",
+  "version": "0.1.0",
+  "description": "Actual record grouping by chosen key with group counts and expansion controls",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "list-grouping"
+  },
+  "files": [
+    "index.html",
+    "list-grouping.js",
+    "list-grouping.css",
+    "list-grouping.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./list-grouping.js",
+    "./style.css": "./list-grouping.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
