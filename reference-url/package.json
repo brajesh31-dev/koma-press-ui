@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/koma-reference-url",
+  "version": "0.1.0",
+  "description": "Native URL input with a local text preview",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "reference-url"
+  },
+  "files": [
+    "index.html",
+    "reference-url.js",
+    "reference-url.css",
+    "card-archive.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "exports": {
+    ".": "./reference-url.js",
+    "./style.css": "./reference-url.css",
+    "./demo": "./index.html"
+  }
+}
