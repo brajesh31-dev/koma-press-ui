@@ -28,6 +28,16 @@ Original manga-inspired, dependency-free interactive controls.
 - [Manga Timeline](manga-timeline/README.md): Chronological date filtering and real anchor selection on a local timeline.
 - [Contrast Proof](contrast-proof/README.md): Accurate sRGB WCAG contrast with actual color preview and reversible swap.
 - [Paper Layout](paper-layout/README.md): Native paper size and orientation with aspect-accurate sheet preview.
+- [Frame Carousel](frame-carousel/README.md): Horizontal media carousel with native navigation, swipe and keyboard.
+- [Margin Tooltip](margin-tooltip/README.md): Delayed native contextual help for manga proofing.
+- [Reference Copy](reference-copy/README.md): Exact clipboard copy and truthful permission-denied manual selection.
+- [Night Mode Switch](night-mode-switch/README.md): Scoped actual dark/light reading theme and optional device preference.
+- [Ink Text Limit](ink-text-limit/README.md): Native byte-limited label validation and exact accepted form value.
+- [Type Scale](type-scale/README.md): Adjustable type scale from 80–160% with live preview and reset.
+- [Panel Zoom](panel-zoom/README.md): Bounded real zoom and pan with native range/buttons and centered reset.
+- [Press Split](press-split/README.md): Actual sidebar sizing with accessible separator and reset.
+- [Speech Bubble Alignment](speech-bubble-alignment/README.md): Real left/center/right alignment choice applied to preview paragraphs.
+- [Margin Meter](margin-meter/README.md): Native margin slider applying exact CSS variable values.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [License](LICENSE) and [Notice](NOTICE.md)
