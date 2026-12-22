@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-frame-carousel",
+  "version": "0.1.0",
+  "description": "A horizontal three-frame manga sequence with bounded navigation, keyboard shortcuts, swipe and frame pagination.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "frame-carousel.js",
+    "frame-carousel.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./frame-carousel.js",
+    "./style.css": "./frame-carousel.css",
+    "./demo": "./index.html"
+  }
+}
