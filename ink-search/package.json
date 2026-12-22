@@ -1,0 +1,16 @@
+{
+  "name": "@brajesh31-dev/koma-ink-search",
+  "version": "0.1.0",
+  "description": "Accessible manga archive search palette for local indexes",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "ink-search"
+  },
+  "files": ["index.html", "ink-search.js", "ink-search.css", "*.webp", "README.md", "LICENSE", "NOTICE.md"],
+  "publishConfig": {"access": "public"},
+  "exports": {".": "./ink-search.js", "./style.css": "./ink-search.css", "./demo": "./index.html"}
+}
