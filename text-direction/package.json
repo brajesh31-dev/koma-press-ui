@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-text-direction",
+  "version": "0.1.0",
+  "description": "Native reading-direction choices for a bilingual proof",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "text-direction"
+  },
+  "files": [
+    "index.html",
+    "text-direction.js",
+    "text-direction.css",
+    "ribbon-letter.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "exports": {
+    ".": "./text-direction.js",
+    "./style.css": "./text-direction.css",
+    "./demo": "./index.html"
+  },
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  }
+}
