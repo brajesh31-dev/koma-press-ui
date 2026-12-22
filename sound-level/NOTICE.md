@@ -1,0 +1,1 @@
+Sound Level was made for Koma Press UI. studio-speaker.webp was generated for this component with OpenAI image generation using no supplied external imagery or existing characters. See LICENSE for the component code.
