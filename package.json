@@ -190,6 +190,8 @@
     "manifest-index-export",
     "keyboard-shortcut-finder",
     "shortcut-recorder",
+    "focusable-reading-order",
+    "image-lightbox",
     "docs",
     "README.md",
     "LICENSE",
