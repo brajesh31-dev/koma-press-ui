@@ -6,7 +6,7 @@ A manga-print UI library, with original character artwork, tactile ink choreogra
 
 ## Components
 
-8 implemented controls, expanding toward the 180-component collection.
+14 implemented controls, expanding toward the 180-component collection.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -18,6 +18,12 @@ A manga-print UI library, with original character artwork, tactile ink choreogra
 | Gutter Fold | Single-open accordion with interruptible paper folds and focus management | [Open](./gutter-fold/index.html) | [Folder](./gutter-fold) |
 | Print Count | Bounded native quantity, exact subtotal, form reset and validation | [Open](./print-count/index.html) | [Folder](./print-count) |
 | Ink Compare | Registered manga printing plates with reversible accessible comparison | [Open](./ink-compare/index.html) | [Folder](./ink-compare) |
+| Ink Toast | Typed live notices with individual/all dismissal and timer pause | [Open](./ink-toast/index.html) | [Folder](./ink-toast) |
+| Chapter Pagination | Real page slices, native links, browser history and page size | [Open](./chapter-pagination/index.html) | [Folder](./chapter-pagination) |
+| Sealed Password | Native password toggle, exact form value, length validation | [Open](./sealed-password/index.html) | [Folder](./sealed-password) |
+| Drop Proof | Local file intake with decode validation, preview, remove and re-add | [Open](./drop-proof/index.html) | [Folder](./drop-proof) |
+| Edition Select | Illustrated print edition radio choice, disabled option and reset | [Open](./edition-select/index.html) | [Folder](./edition-select) |
+| Reading Progress | Actual scroll-position progress and jump controls | [Open](./reading-progress/index.html) | [Folder](./reading-progress) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -33,6 +39,12 @@ npm pack ./paper-bookmark
 npm pack ./gutter-fold
 npm pack ./print-count
 npm pack ./ink-compare
+npm pack ./ink-toast
+npm pack ./chapter-pagination
+npm pack ./sealed-password
+npm pack ./drop-proof
+npm pack ./edition-select
+npm pack ./reading-progress
 npm pack
 ```
 
