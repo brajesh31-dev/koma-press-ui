@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-178 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+180 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -225,6 +225,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Manifest Index Export | Actual generated component package index with search and exact JSON download | [Open](./manifest-index-export/index.html) | [Folder](./manifest-index-export) |
 | Keyboard Shortcut Finder | Searchable reference of actual implemented Koma Press keyboard operations | [Open](./keyboard-shortcut-finder/index.html) | [Folder](./keyboard-shortcut-finder) |
 | Shortcut Recorder | Actual scoped keyboard chord recording, local conflict checks and test action | [Open](./shortcut-recorder/index.html) | [Folder](./shortcut-recorder) |
+| Focusable Reading Order | Actual visual versus DOM focus order comparison and repair | [Open](./focusable-reading-order/index.html) | [Folder](./focusable-reading-order) |
+| Image Lightbox | Native full-image modal gallery with actual image navigation, dimensions and focus restoration | [Open](./image-lightbox/index.html) | [Folder](./image-lightbox) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -410,6 +412,8 @@ npm pack ./code-wrap-preview
 npm pack ./manifest-index-export
 npm pack ./keyboard-shortcut-finder
 npm pack ./shortcut-recorder
+npm pack ./focusable-reading-order
+npm pack ./image-lightbox
 npm pack
 ```
 
