@@ -1,0 +1,28 @@
+{
+  "name": "@brajesh31-dev/koma-input-mask",
+  "version": "0.1.0",
+  "description": "Input Mask for Koma Press UI",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "input-mask"
+  },
+  "files": [
+    "index.html",
+    "input-mask.js",
+    "input-mask.css",
+    "*.webp",
+    "NOTICE.md",
+    "README.md",
+    "LICENSE",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./input-mask.js",
+    "./style.css": "./input-mask.css",
+    "./demo": "./index.html"
+  }
+}
