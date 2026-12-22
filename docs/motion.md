@@ -246,3 +246,7 @@ Business Day Counter: Distribution bar reflects actual business and weekend coun
 Date Range Picker: Ribbon joins actual selected dates; validity and night count follow calendar math.
 
 Schedule Overlap: Full-day timeline highlights only the genuine shared interval.
+
+Reading Session Log: Active elapsed clock runs from monotonic time and saved history displays real durations.
+
+Percentage Calculator: Proportion strip follows actual bounded percentage magnitude and signed state.
