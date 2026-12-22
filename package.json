@@ -160,6 +160,8 @@
     "missing-data-inspector",
     "csv-import-preview",
     "csv-export",
+    "json-validator",
+    "delimiter-sniffer",
     "docs",
     "README.md",
     "LICENSE",
