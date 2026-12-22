@@ -87,6 +87,13 @@ npm pack ./panel-cut
 | [gallery-density](../gallery-density/README.md) | `npm i @brajesh31-dev/koma-gallery-density` |
 | [cascading-select](../cascading-select/README.md) | `npm i @brajesh31-dev/koma-cascading-select` |
 | [editable-chip-list](../editable-chip-list/README.md) | `npm i @brajesh31-dev/koma-editable-chip-list` |
+| [subtitle-cue-sheet](../subtitle-cue-sheet/README.md) | `npm i @brajesh31-dev/koma-subtitle-cue-sheet` |
+| [press-clock](../press-clock/README.md) | `npm i @brajesh31-dev/koma-press-clock` |
+| [press-duration](../press-duration/README.md) | `npm i @brajesh31-dev/koma-press-duration` |
+| [dispatch-time-zone](../dispatch-time-zone/README.md) | `npm i @brajesh31-dev/koma-dispatch-time-zone` |
+| [press-weekdays](../press-weekdays/README.md) | `npm i @brajesh31-dev/koma-press-weekdays` |
+| [imprint-month](../imprint-month/README.md) | `npm i @brajesh31-dev/koma-imprint-month` |
+| [edition-week](../edition-week/README.md) | `npm i @brajesh31-dev/koma-edition-week` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
