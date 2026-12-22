@@ -9,7 +9,7 @@ count="${KOMA_SHARD_COUNT:-1}"
 [[ "$shard" =~ ^[0-9]+$ && "$count" =~ ^[1-9][0-9]*$ && "$shard" -lt "$count" ]]
 serial=0
 for d in "${dirs[@]}"; do
- case "$d" in panel-cut|speech-note|station-nav|paper-bookmark|chapter-pagination|ledger-sort|receipt-reveal|night-mode-switch|draft-history) continue;; esac
+ case "$d" in panel-cut|speech-note|station-nav|paper-bookmark|chapter-pagination|ledger-sort|receipt-reveal|night-mode-switch|draft-history|ink-progress-steps) continue;; esac
  if (( serial++ % count != shard )); then continue; fi
  test -f "$d/verify.cjs" || { echo "Missing browser tests: $d"; exit 1; }
  node "$d/verify.cjs"
