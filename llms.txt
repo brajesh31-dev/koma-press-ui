@@ -86,6 +86,12 @@ Original manga-inspired, dependency-free interactive controls.
 - [Press Compression](press-compression/README.md): Measure actual JPEG or WebP compression and download it.
 - [Export Filename](export-filename/README.md): Validate a portable filename and download exact content.
 - [Attachment Sequence](attachment-sequence/README.md): Reorder actual local file objects in form submission order.
+- [Notation Pairs](notation-pairs/README.md): Edit coupled term and definition pairs with real validation.
+- [Proof Lanes](proof-lanes/README.md): Move actual proof jobs across bounded status lanes.
+- [Proof Row Select](proof-row-select/README.md): Select visible filtered rows without losing hidden choices.
+- [Proof Cell Edit](proof-cell-edit/README.md): Edit quantities and calculate exact integer-cent row totals.
+- [Ledger Widths](ledger-widths/README.md): Resize real bounded table columns without losing content.
+- [Proof Row Details](proof-row-details/README.md): Expand independent inspection rows and preserve matching job IDs.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
