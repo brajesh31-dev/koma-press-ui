@@ -170,3 +170,15 @@ Press Compression: Native input, unsupported encoder warning, stale-result guard
 Export Filename: NFC, reserved/path checks, native keyboard, Undo and real Blob download.
 
 Attachment Sequence: Native named buttons, focus restoration, FormData and no upload.
+
+Notation Pairs: Native paired fields, duplicate validation, keyboard/touch and focus.
+
+Proof Lanes: Native destination/position inputs, Escape, cancellation, Undo and ordered output.
+
+Proof Row Select: Semantic table, native checkboxes, indeterminate state and exact FormData.
+
+Proof Cell Edit: Keyboard Enter/Escape/Tab, validity, touch, named ordered data.
+
+Ledger Widths: Keyboard alternatives, touch, internal scrolling and exact width history.
+
+Proof Row Details: Semantic row headings, native buttons, aria-expanded and truthful status.
