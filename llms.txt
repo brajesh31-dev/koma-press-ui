@@ -92,6 +92,12 @@ Original manga-inspired, dependency-free interactive controls.
 - [Proof Cell Edit](proof-cell-edit/README.md): Edit quantities and calculate exact integer-cent row totals.
 - [Ledger Widths](ledger-widths/README.md): Resize real bounded table columns without losing content.
 - [Proof Row Details](proof-row-details/README.md): Expand independent inspection rows and preserve matching job IDs.
+- [Proof Tree](proof-tree/README.md): Expand nested nodes and select a real path.
+- [Binding Checklist](binding-checklist/README.md): Scoped bulk selection and mixed parent states.
+- [Press File Intake](press-file-intake/README.md): Accept or reject files with explicit reasons and exact deduplication.
+- [Chapter Snap](chapter-snap/README.md): Native multi-visible chapter strip with settled active chapter.
+- [Animation Timeline](animation-timeline/README.md): Control an authored three-track panel animation at its real elapsed position.
+- [Margin Annotation](margin-annotation/README.md): Attach editable local notes to exact passage IDs.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
