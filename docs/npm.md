@@ -145,6 +145,8 @@ npm pack ./panel-cut
 | [print-shipping-weight](../print-shipping-weight/README.md) | `npm i @brajesh31-dev/koma-print-shipping-weight` |
 | [discount-tax-calculator](../discount-tax-calculator/README.md) | `npm i @brajesh31-dev/koma-discount-tax-calculator` |
 | [budget-breakdown](../budget-breakdown/README.md) | `npm i @brajesh31-dev/koma-budget-breakdown` |
+| [dual-numeric-range](../dual-numeric-range/README.md) | `npm i @brajesh31-dev/koma-dual-numeric-range` |
+| [password-confirmation](../password-confirmation/README.md) | `npm i @brajesh31-dev/koma-password-confirmation` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
