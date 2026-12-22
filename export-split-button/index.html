@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Export Split Button · Koma Press</title>
+<link rel="stylesheet" href="./export-split-button.css">
+<script src="./export-split-button.js" defer></script>
+</head>
+<body>
+<main>
+<header class="mast"><strong>KOMA PRESS</strong><span>READING ROOM</span></header>
+<div class="intro"><h1>Export Split Button</h1><p>Take a copy of the reading notes.</p></div>
+<article>
+  <img class="banner" src="./loose-leaves.webp" alt="Loose reading-note sheets lift off a desk beside a stitched notebook">
+  <section aria-labelledby="title">
+    <div class="heading">
+      <div><p class="eyebrow">READING NOTES</p><h2 id="title">The Lantern Errand</h2></div>
+      <div id="export" class="split" role="group" aria-label="Export notes">
+        <button type="button" id="download">Download text</button>
+        <button type="button" id="formats" aria-label="More export formats" aria-haspopup="menu" aria-expanded="false" aria-controls="menu"><span aria-hidden="true">▾</span></button>
+        <div id="menu" role="menu" aria-labelledby="formats" hidden>
+          <button type="button" role="menuitem" id="json" tabindex="-1">Download JSON</button>
+        </div>
+      </div>
+    </div>
+    <p id="status" role="status"></p>
+    <ol>
+      <li>Follow the lantern through the rain before the bridge scene.</li>
+      <li>Return to the quiet panel where the courier folds the map.</li>
+    </ol>
+  </section>
+</article>
+</main>
+</body>
+</html>
