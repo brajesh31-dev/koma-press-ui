@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Panel Cut · Koma Press</title><link rel="stylesheet" href="panel-cut.css"><script type="module" src="panel-cut.js"></script></head>
+<body><main class="sheet"><div class="mast"><span>KOMA PRESS / COMPONENT 01</span><span>VOLUME 01 • CHAPTER TABS</span></div><header class="intro"><div><p class="kicker">PANEL CUT / NAVIGATION</p><h1>Choose your<br><i>next frame.</i></h1></div><p class="sub">A chapter selector with the rhythm of an inked manga spread. Move between scenes in either direction.</p></header>
+<koma-panel-tabs value="turn">
+<div class="frame-row" role="tablist" aria-label="Story chapters">
+<button type="button" role="tab" id="tab-arrival" aria-controls="arrival" data-key="arrival" aria-selected="false" tabindex="-1" class="frame"><img src="arrival.webp" alt=""><span class="number">01</span><span class="title">Arrival</span></button>
+<button type="button" role="tab" id="tab-turn" aria-controls="turn" data-key="turn" aria-selected="true" tabindex="0" class="frame"><img src="turn.webp" alt=""><span class="number">02</span><span class="title">The turn</span></button>
+<button type="button" role="tab" id="tab-horizon" aria-controls="horizon" data-key="horizon" aria-selected="false" tabindex="-1" class="frame"><img src="horizon.webp" alt=""><span class="number">03</span><span class="title">Horizon</span></button>
+</div>
+<div class="caption-line"><span class="stamp" aria-hidden="true">CUT</span>
+<div class="panels"><section role="tabpanel" id="arrival" aria-labelledby="tab-arrival" hidden tabindex="0"><h2>Rain at the station.</h2><p>Chapter 01. The courier enters the city just as the last train departs.</p></section><section role="tabpanel" id="turn" aria-labelledby="tab-turn" tabindex="0"><h2>Something shifts.</h2><p>Chapter 02. A turn in the road changes the direction of the story.</p></section><section role="tabpanel" id="horizon" aria-labelledby="tab-horizon" hidden tabindex="0"><h2>Above the noise.</h2><p>Chapter 03. The rooftops open onto a quiet, unfamiliar horizon.</p></section></div>
+<div class="navigation"><button class="nav-prev" type="button" aria-label="Previous chapter">←</button><button class="nav-next" type="button" aria-label="Next chapter">→</button><div class="readout" aria-live="polite">02 / 03</div></div>
+</div>
+<div class="footerline"><span>← / → keys · Touch · Click any frame</span><button type="button" class="sound" aria-pressed="false">Sound off</button></div>
+</koma-panel-tabs>
+</main></body></html>
