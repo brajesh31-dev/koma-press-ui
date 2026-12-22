@@ -1,0 +1,39 @@
+koma-imprint-month{display:block;color:var(--month-ink,#271c16);--month-red:#a23224;--month-white:#fff6e4}
+koma-imprint-month [hidden]{display:none!important}
+koma-imprint-month label{display:block;margin:0 0 5px;font:800 19px/1.1 Georgia,serif}
+koma-imprint-month input{display:block;width:100%;min-height:44px;border:1px solid #312219;border-radius:0;background:var(--month-white);color:#271c16;font:750 15px/1.2 system-ui,sans-serif;padding:6px 8px}
+koma-imprint-month input[aria-invalid=true]{border:2px solid var(--month-red)}
+.month-hint,.month-error{margin:5px 0 8px;font:12px/1.3 system-ui,sans-serif;color:#5c4b3a}
+.month-error{color:#982c20;font-weight:800}
+.month-tab{display:flex;align-items:center;justify-content:space-between;gap:7px;border-block:1px solid #3b281d;padding:2px 0}
+.month-tab strong{font:900 18px/1.1 ui-monospace,monospace;color:#922d23}
+.month-tab button,.month-grid button,.month-actions button{min-height:44px;background:#fff7e6;color:#291e16;border:1px solid #34251b;border-radius:0;cursor:pointer;font:800 12px/1.15 system-ui,sans-serif}
+.month-tab button{display:grid;place-items:center;width:44px;min-height:44px;border:0;background:transparent}
+.month-tab button[aria-disabled=true],.month-grid button:disabled{color:#6e6053;background:#eddfcc;cursor:not-allowed}
+.month-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:5px}
+.month-grid button{min-width:0;padding:4px;position:relative;box-shadow:1px 1px #322219;overflow:hidden}
+.month-grid button::after{content:'';position:absolute;inset:auto 0 0;height:4px;background:#a33327;transform:scaleX(0);transform-origin:left center;transition:transform .21s cubic-bezier(.15,.72,.24,1)}
+.month-grid button[aria-pressed=true]{font-weight:900;color:#8d2a20;background:#f1dabe}
+.month-grid button[aria-pressed=true]::after{transform:scaleX(1)}
+.month-grid button:not(:disabled):hover,.month-tab button:not([aria-disabled=true]):hover{background:#efd4b5}
+koma-imprint-month :is(input,button):focus-visible,.month-actions button:focus-visible{outline:3px solid #9e3225;outline-offset:2px;z-index:2}
+.month-stamp{margin:8px 0;font:800 12px/1.25 ui-monospace,monospace;color:#8e2b20}
+.month-actions{display:flex;flex-wrap:wrap;gap:6px}
+.month-actions button{padding:5px 10px}
+.month-actions button:first-child{background:#271c16;color:#fff5de}
+.month-actions button:first-child:hover{background:#8d2b20}
+.month-result{margin:7px 0 0;min-height:2em;color:#5e4b3a;font:11px/1.3 ui-monospace,monospace}
+.imprint-demo,.imprint-demo *{box-sizing:border-box}
+.imprint-demo{margin:0;padding:clamp(10px,3vw,27px);color:#271c16;background:#eee1ce;--month-ink:#271c16}
+.month-sheet{max-width:860px;margin:auto}
+.month-masthead{display:flex;justify-content:space-between;gap:6px;border-bottom:2px solid;padding-bottom:7px;font:800 10px/1.2 ui-monospace,monospace;letter-spacing:.08em}
+.month-masthead span:last-child{color:#952f24}
+.month-sheet h1{margin:10px 0 12px;font:900 clamp(40px,8vw,75px)/.88 Georgia,serif;letter-spacing:-.079em}
+.month-sheet h1 em{color:#a33327;font-weight:normal}
+.month-case{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1fr);border:2px solid;box-shadow:5px 5px #271c16;background:#fff4dc}
+.month-art{margin:0;position:relative;border-right:2px solid;min-height:100%;background:#e4d1b3;overflow:hidden}
+.month-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 47%}
+.month-art figcaption{font:800 9px ui-monospace,monospace;letter-spacing:.06em;position:absolute;bottom:7px;left:7px;background:#fff4dc;padding:6px;border:1px solid}
+.month-case form{padding:clamp(9px,2vw,18px);min-width:0}
+@media(max-width:560px){.month-case{display:block}.month-art{min-height:140px;border-right:0;border-bottom:2px solid}.month-art img{object-position:50% 48%}}
+@media(prefers-reduced-motion:reduce){.month-grid button::after{transition:none}}
