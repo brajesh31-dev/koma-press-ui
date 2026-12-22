@@ -156,6 +156,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Character Category Inspector](character-category-inspector/README.md): Grapheme segmentation with Unicode category analysis and exact selected cluster code points.
 - [Tag Cloud Filter](tag-cloud-filter/README.md): Multi-tag AND/OR filters with real facet counts and result membership.
 - [Favorite Collection Manager](favorite-collection-manager/README.md): Multi-item favorites collection independent of a single bookmark toggle.
+- [Recent Item History](recent-item-history/README.md): Actual local detail navigation with bounded recent-item history and reopen actions.
+- [Pinned Quick Actions](pinned-quick-actions/README.md): Custom pinned action toolbar with real document transformations and ordering.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
