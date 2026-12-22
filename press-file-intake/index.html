@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Press File Intake · Koma Press</title>
+<link rel="stylesheet" href="./press-file-intake.css"><script type="module" src="./press-file-intake.js"></script></head>
+<body class="intake-demo"><main class="intake-sheet">
+<div class="intake-mast"><span>KOMA PRESS / 95</span><span>PROOF DROP • FILE CONSTRAINTS</span></div>
+<header><p>PRESS COUNTER / LOCAL PROOFS</p><h1>Bring the <i>proofs.</i></h1><p>Choose or drop up to three proofs for this local draft. Nothing uploads or leaves your browser.</p></header>
+<koma-press-file-intake>
+<form>
+ <div class="intake-desk">
+  <figure class="intake-art"><img src="./incoming-proofs.webp" width="1024" height="1536" alt=""><figcaption>01 / THE INCOMING TRAY</figcaption></figure>
+  <div class="intake-controls">
+   <section class="intake-drop" data-drop aria-label="Drop proofs here">
+    <label for="intake-files">Drop proofs here or choose files</label>
+    <input id="intake-files" type="file" multiple accept=".pdf,.png,.jpg,.jpeg,application/pdf,image/png,image/jpeg" aria-describedby="intake-limits">
+    <p id="intake-limits">PDF, PNG or JPEG. 2 MiB per file, three files maximum.</p>
+   </section>
+   <p data-status role="status">0 of 3 proofs kept locally.</p>
+   <section class="intake-list" aria-labelledby="intake-kept"><h2 id="intake-kept">Accepted proofs</h2><ul data-accepted></ul><p data-no-accepted>No files kept yet.</p></section>
+   <section class="intake-list intake-rejected" aria-labelledby="intake-errors" hidden><h2 id="intake-errors">Not accepted</h2><ul data-rejected></ul></section>
+   <button type="reset">Clear draft</button>
+  </div>
+ </div>
+</form>
+</koma-press-file-intake>
+</main></body></html>
