@@ -146,6 +146,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Heatmap](heatmap/README.md): Editable numeric heatmap with keyboard cell selection, fixed scale and exact values.
 - [Rank with Ties](rank-with-ties/README.md): Actual competition or dense rank computation for tied scores and direction.
 - [Missing Data Inspector](missing-data-inspector/README.md): Actual absent/null/blank versus zero/false/present classifications with filters.
+- [CSV Import Preview](csv-import-preview/README.md): Local CSV file or text parser with quoted cells, column checks and accessible preview.
+- [CSV Export](csv-export/README.md): Editable local records with RFC-style quoted CSV, optional formula protection and actual download.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
