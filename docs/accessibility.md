@@ -74,3 +74,21 @@ Press Split: Keyboard-accessible separator, native pointer behavior, min/max and
 Speech Bubble Alignment: Native named choices, exact FormData, keyboard/touch and reduced motion.
 
 Margin Meter: Native range, precise output, keyboard and touch, reset and reduced motion.
+
+Sound Level: Native range, labels, precise value and control states; audio only after user gesture.
+
+Ink Swatches: Native radios, unavailable preset, exact hex FormData, clear/reset and reduced motion.
+
+Ledger Columns: Native named checkboxes, semantic table, exact reset and keyboard/touch.
+
+Inline Edit: Native input, validation, Escape, focus restoration and true reversible state.
+
+Issue Actions: Menu keyboard typeahead, disabled no-op, dismissal, focus restoration and reduced motion.
+
+Draft History: Native editor, labeled timestamps and actions, focus, literal text and reduced motion.
+
+Pick List Transfer: Native grouped checkboxes, disabled actions, order, focus and repeated FormData.
+
+Manga Back-to-Top: Native button, focus management, actual scroll state and reduced motion.
+
+Section Index: Named native anchor links, accurate current location, keyboard and touch.
