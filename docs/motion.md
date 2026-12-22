@@ -198,3 +198,7 @@ Margin Annotation: A saved annotation marks its passage; remove and Undo restore
 Press Stopwatch: Clock hand follows genuine monotonic elapsed time; laps preserve measured split values.
 
 Signature Allocation: Stack bars update to actual integer quantities; undo restores the previous allocation.
+
+Press Audio Transport: Tape reels rotate with actual media playback and stop when paused.
+
+Paper Measure: Ruler strip follows actual converted millimetres; reverse preserves physical length.
