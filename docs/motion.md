@@ -1,2 +1,4 @@
 # Choreography
 Panel Cut: selecting changes the actual tab and associated panel synchronously. The printed gutters move as flex proportions interpolate over 555 ms; the newly selected frame settles from a tighter crop and a 520 ms diagonal slash follows the direction of navigation. A reverse change interrupts in-flight CSS transitions from current interpolated values rather than queueing motion. Optional synthesized paper audio lasts 115 ms. Reduced-motion preference disables transitions and slash without changing functionality.
+
+Speech Note: focus subtly stretches the actual text-input balloon, text changes its height and fill bar; a valid proof swaps the input for the identical literal text and stamps the page in 550 ms. Edit reverses the swap immediately; clear and undo restore exact draft state. Reduced motion shows the stamp without animated impact.
