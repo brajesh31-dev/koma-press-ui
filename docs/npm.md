@@ -1,0 +1,85 @@
+# Package distribution
+
+The GitHub repository is the current distribution source. The public npm names below are planned; registry staging and publication remain paused. Local archive install tests do not imply public npm availability.
+
+## Local source installs
+
+```sh
+git clone https://github.com/brajesh31-dev/koma-press-ui.git
+cd koma-press-ui
+npm pack ./panel-cut
+# Install the resulting .tgz from your consumer project using npm install /path/to/archive.tgz
+```
+
+## Individual planned package names
+
+| Component | Planned npm command |
+|---|---|
+| [panel-cut](../panel-cut/README.md) | `npm i @brajesh31-dev/koma-panel-cut` |
+| [speech-note](../speech-note/README.md) | `npm i @brajesh31-dev/koma-speech-note` |
+| [station-nav](../station-nav/README.md) | `npm i @brajesh31-dev/koma-station-nav` |
+| [ink-search](../ink-search/README.md) | `npm i @brajesh31-dev/koma-ink-search` |
+| [paper-bookmark](../paper-bookmark/README.md) | `npm i @brajesh31-dev/koma-paper-bookmark` |
+| [gutter-fold](../gutter-fold/README.md) | `npm i @brajesh31-dev/koma-gutter-fold` |
+| [print-count](../print-count/README.md) | `npm i @brajesh31-dev/koma-print-count` |
+| [ink-compare](../ink-compare/README.md) | `npm i @brajesh31-dev/koma-ink-compare` |
+| [ink-toast](../ink-toast/README.md) | `npm i @brajesh31-dev/koma-ink-toast` |
+| [chapter-pagination](../chapter-pagination/README.md) | `npm i @brajesh31-dev/koma-chapter-pagination` |
+| [sealed-password](../sealed-password/README.md) | `npm i @brajesh31-dev/koma-sealed-password` |
+| [drop-proof](../drop-proof/README.md) | `npm i @brajesh31-dev/koma-drop-proof` |
+| [edition-select](../edition-select/README.md) | `npm i @brajesh31-dev/koma-edition-select` |
+| [reading-progress](../reading-progress/README.md) | `npm i @brajesh31-dev/koma-reading-progress` |
+| [trail-breadcrumb](../trail-breadcrumb/README.md) | `npm i @brajesh31-dev/koma-trail-breadcrumb` |
+| [ledger-sort](../ledger-sort/README.md) | `npm i @brajesh31-dev/koma-ledger-sort` |
+| [print-filter](../print-filter/README.md) | `npm i @brajesh31-dev/koma-print-filter` |
+| [cut-confirm](../cut-confirm/README.md) | `npm i @brajesh31-dev/koma-cut-confirm` |
+| [calendar-ticket](../calendar-ticket/README.md) | `npm i @brajesh31-dev/koma-calendar-ticket` |
+| [panel-order](../panel-order/README.md) | `npm i @brajesh31-dev/koma-panel-order` |
+| [print-rating](../print-rating/README.md) | `npm i @brajesh31-dev/koma-print-rating` |
+| [proof-wizard](../proof-wizard/README.md) | `npm i @brajesh31-dev/koma-proof-wizard` |
+| [ink-tag-input](../ink-tag-input/README.md) | `npm i @brajesh31-dev/koma-ink-tag-input` |
+| [ink-address](../ink-address/README.md) | `npm i @brajesh31-dev/koma-ink-address` |
+| [receipt-reveal](../receipt-reveal/README.md) | `npm i @brajesh31-dev/koma-receipt-reveal` |
+| [manga-timeline](../manga-timeline/README.md) | `npm i @brajesh31-dev/koma-manga-timeline` |
+| [contrast-proof](../contrast-proof/README.md) | `npm i @brajesh31-dev/koma-contrast-proof` |
+| [paper-layout](../paper-layout/README.md) | `npm i @brajesh31-dev/koma-paper-layout` |
+| [frame-carousel](../frame-carousel/README.md) | `npm i @brajesh31-dev/koma-frame-carousel` |
+| [margin-tooltip](../margin-tooltip/README.md) | `npm i @brajesh31-dev/koma-margin-tooltip` |
+| [reference-copy](../reference-copy/README.md) | `npm i @brajesh31-dev/koma-reference-copy` |
+| [night-mode-switch](../night-mode-switch/README.md) | `npm i @brajesh31-dev/koma-night-mode-switch` |
+| [ink-text-limit](../ink-text-limit/README.md) | `npm i @brajesh31-dev/koma-ink-text-limit` |
+| [type-scale](../type-scale/README.md) | `npm i @brajesh31-dev/koma-type-scale` |
+| [panel-zoom](../panel-zoom/README.md) | `npm i @brajesh31-dev/koma-panel-zoom` |
+| [press-split](../press-split/README.md) | `npm i @brajesh31-dev/koma-press-split` |
+| [speech-bubble-alignment](../speech-bubble-alignment/README.md) | `npm i @brajesh31-dev/koma-speech-bubble-alignment` |
+| [margin-meter](../margin-meter/README.md) | `npm i @brajesh31-dev/koma-margin-meter` |
+| [sound-level](../sound-level/README.md) | `npm i @brajesh31-dev/koma-sound-level` |
+| [ink-swatches](../ink-swatches/README.md) | `npm i @brajesh31-dev/koma-ink-swatches` |
+| [ledger-columns](../ledger-columns/README.md) | `npm i @brajesh31-dev/koma-ledger-columns` |
+| [inline-edit](../inline-edit/README.md) | `npm i @brajesh31-dev/koma-inline-edit` |
+| [issue-actions](../issue-actions/README.md) | `npm i @brajesh31-dev/koma-issue-actions` |
+| [draft-history](../draft-history/README.md) | `npm i @brajesh31-dev/koma-draft-history` |
+| [pick-list-transfer](../pick-list-transfer/README.md) | `npm i @brajesh31-dev/koma-pick-list-transfer` |
+| [manga-back-to-top](../manga-back-to-top/README.md) | `npm i @brajesh31-dev/koma-manga-back-to-top` |
+| [section-index](../section-index/README.md) | `npm i @brajesh31-dev/koma-section-index` |
+| [manga-character-counter](../manga-character-counter/README.md) | `npm i @brajesh31-dev/koma-manga-character-counter` |
+| [print-time-estimate](../print-time-estimate/README.md) | `npm i @brajesh31-dev/koma-print-time-estimate` |
+| [inline-validation-summary](../inline-validation-summary/README.md) | `npm i @brajesh31-dev/koma-inline-validation-summary` |
+| [display-empty-state](../display-empty-state/README.md) | `npm i @brajesh31-dev/koma-display-empty-state` |
+| [receipt-currency](../receipt-currency/README.md) | `npm i @brajesh31-dev/koma-receipt-currency` |
+| [local-file-digest](../local-file-digest/README.md) | `npm i @brajesh31-dev/koma-local-file-digest` |
+| [channel-preferences](../channel-preferences/README.md) | `npm i @brajesh31-dev/koma-channel-preferences` |
+| [reference-url](../reference-url/README.md) | `npm i @brajesh31-dev/koma-reference-url` |
+| [export-split-button](../export-split-button/README.md) | `npm i @brajesh31-dev/koma-export-split-button` |
+| [manga-glossary](../manga-glossary/README.md) | `npm i @brajesh31-dev/koma-manga-glossary` |
+| [ink-progress-steps](../ink-progress-steps/README.md) | `npm i @brajesh31-dev/koma-ink-progress-steps` |
+| [proof-checklist](../proof-checklist/README.md) | `npm i @brajesh31-dev/koma-proof-checklist` |
+| [offset-grid](../offset-grid/README.md) | `npm i @brajesh31-dev/koma-offset-grid` |
+| [ink-calendar-grid](../ink-calendar-grid/README.md) | `npm i @brajesh31-dev/koma-ink-calendar-grid` |
+| [form-draft-save](../form-draft-save/README.md) | `npm i @brajesh31-dev/koma-form-draft-save` |
+| [input-mask](../input-mask/README.md) | `npm i @brajesh31-dev/koma-input-mask` |
+| [ink-color-input](../ink-color-input/README.md) | `npm i @brajesh31-dev/koma-ink-color-input` |
+
+Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
+
+Use root `npm pack` to create a local umbrella archive. Package and gallery tests compare runtime files byte-for-byte.
