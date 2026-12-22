@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-tape-loop-region",
+  "version": "0.1.0",
+  "description": "Actual bounded Web Audio buffer looping with validated start and end points",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "tape-loop-region"
+  },
+  "files": [
+    "index.html",
+    "tape-loop-region.js",
+    "tape-loop-region.css",
+    "tape-loop-region.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./tape-loop-region.js",
+    "./style.css": "./tape-loop-region.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
