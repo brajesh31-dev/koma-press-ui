@@ -1,0 +1,23 @@
+name: Component request
+description: Propose a genuinely useful new control.
+title: "[Component]: "
+body:
+  - type: textarea
+    id: job
+    attributes:
+      label: Job and user need
+      description: What real interface task should the component perform?
+    validations:
+      required: true
+  - type: textarea
+    id: interaction
+    attributes:
+      label: Interaction, states, and reversal
+      description: Include keyboard and touch behavior, interrupted motion, empty and disabled states, and reduced motion.
+    validations:
+      required: true
+  - type: textarea
+    id: direction
+    attributes:
+      label: Original art direction
+      description: Describe the manga-print scene or object that supports this specific interaction. Do not submit protected franchise artwork.
