@@ -157,6 +157,8 @@ npm pack ./panel-cut
 | [sparkline](../sparkline/README.md) | `npm i @brajesh31-dev/koma-sparkline` |
 | [bar-chart](../bar-chart/README.md) | `npm i @brajesh31-dev/koma-bar-chart` |
 | [stacked-bars](../stacked-bars/README.md) | `npm i @brajesh31-dev/koma-stacked-bars` |
+| [donut-allocation-chart](../donut-allocation-chart/README.md) | `npm i @brajesh31-dev/koma-donut-allocation-chart` |
+| [heatmap](../heatmap/README.md) | `npm i @brajesh31-dev/koma-heatmap` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
