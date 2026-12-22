@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-proof-checklist",
+  "version": "0.1.0",
+  "description": "Manga preflight checkbox list with native bulk selection and exact counts",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "proof-checklist.js",
+    "proof-checklist.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./proof-checklist.js",
+    "./style.css": "./proof-checklist.css",
+    "./demo": "./index.html"
+  }
+}
