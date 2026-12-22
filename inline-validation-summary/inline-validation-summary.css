@@ -1,0 +1,51 @@
+body:has(.validation-sheet) { margin: 0; color: #241915; background: #e8d9bd; }
+.validation-sheet {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  width: min(885px, calc(100% - 38px));
+  margin: clamp(14px, 5vw, 48px) auto;
+  border: 2px solid #241915;
+  box-shadow: 7px 8px #241915;
+  background: #fff0d3;
+}
+.validation-art { display: grid; grid-template-rows: auto 1fr; margin: 0; background: #241915; border-right: 2px solid #241915; }
+.validation-art figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 3px 10px; padding: 11px; color: #fff0d3; font: bold .69rem/1.2 monospace; letter-spacing: .07em; }
+.validation-art img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: 52% 50%; }
+.validation-desk { min-width: 0; padding: clamp(16px, 3.9vw, 34px); }
+.validation-desk h1 { margin: 0; font: 900 clamp(2.8rem, 7.5vw, 5.7rem)/.83 Georgia, serif; letter-spacing: -.075em; }
+.validation-desk h1 em { display: block; color: #a52d20; }
+.validation-desk > p { border-bottom: 2px solid; padding-bottom: 13px; font: .86rem/1.4 monospace; }
+koma-inline-validation-summary { display: block; color: #241915; }
+koma-inline-validation-summary [hidden] { display: none; }
+koma-inline-validation-summary .validation-summary { padding: 9px 11px; border: 2px solid #a52d20; border-left-width: 6px; background: #f9d7b9; }
+koma-inline-validation-summary h2 { margin: 0 0 7px; font: 800 1.25rem/1.15 Georgia, serif; }
+koma-inline-validation-summary ul { margin: 0; padding-left: 1.15rem; }
+koma-inline-validation-summary a { display: inline-block; padding: 4px 0; color: #752017; font: bold .82rem/1.3 monospace; text-underline-offset: 2px; }
+koma-inline-validation-summary label { display: flex; justify-content: space-between; gap: 8px; margin: 12px 0 5px; font: bold .88rem/1.25 monospace; }
+koma-inline-validation-summary label span { color: #71382b; font-size: .73rem; }
+koma-inline-validation-summary input {
+  box-sizing: border-box; width: 100%; min-height: 44px; padding: 7px 9px;
+  color: #241915; background: #fff8e9; border: 1px solid #241915; font: 1rem/1.3 system-ui, sans-serif;
+  transition: border-color 120ms ease;
+}
+koma-inline-validation-summary [aria-invalid="true"] { border: 2px solid #a52d20; }
+koma-inline-validation-summary .field-error { margin: 4px 0 0; color: #752017; font: bold .78rem/1.4 monospace; }
+koma-inline-validation-summary .validation-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+koma-inline-validation-summary button {
+  min-height: 44px; border: 2px solid #241915; padding: 0 9px; color: #241915;
+  background: transparent; font: bold .82rem/1.25 monospace; cursor: pointer;
+}
+koma-inline-validation-summary [type="submit"] { background: #241915; color: #fff8e9; }
+koma-inline-validation-summary button:hover { background: #a52d20; color: #fff8e9; }
+koma-inline-validation-summary .validation-status { margin: 9px 0 0; font: bold .83rem/1.4 monospace; }
+koma-inline-validation-summary :focus-visible { outline: 3px solid #a52d20; outline-offset: 2px; }
+koma-inline-validation-summary :is(a, button) { -webkit-tap-highlight-color: #a52d2033; }
+@media (max-width: 610px) {
+  .validation-sheet { grid-template-columns: minmax(0, 1fr); }
+  .validation-art { border-right: 0; }
+  .validation-art img { height: clamp(102px, 28vw, 170px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  koma-inline-validation-summary input { transition: none; }
+}
