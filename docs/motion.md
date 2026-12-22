@@ -238,3 +238,7 @@ Channel Inspector: Four physical channel choices redraw actual measured pixel pl
 Image Overlay: Registered overlay preview reflects real source-over canvas opacity and centered fit.
 
 Image Histogram: Histogram bars change with actual pixel distributions and selected bin count.
+
+Recurrence Preview: Stamped date tiles follow the calculated occurrence sequence, never fictitious timestamps.
+
+Business Day Counter: Distribution bar reflects actual business and weekend counts.
