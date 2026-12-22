@@ -1,3 +1,31 @@
+// A bounded, single-pass decimal grammar avoids regex backtracking and
+// limits exact BigInt arithmetic to practical input sizes.
+function validRate(value) {
+  if (typeof value !== 'string' || value.length === 0 || value.length > 128) return false;
+  let i = 0;
+  const digit = () => i < value.length && value.charCodeAt(i) >= 48 && value.charCodeAt(i) <= 57;
+  let mantissaDigits = 0;
+  while (digit()) { i++; mantissaDigits++; }
+  if (value[i] === '.') {
+    i++;
+    while (digit()) { i++; mantissaDigits++; }
+  }
+  if (mantissaDigits === 0) return false;
+  if (value[i] === 'e' || value[i] === 'E') {
+    i++;
+    if (value[i] === '+' || value[i] === '-') i++;
+    const start = i;
+    let exponent = 0;
+    while (digit()) {
+      exponent = exponent * 10 + value.charCodeAt(i) - 48;
+      if (exponent > 512) return false;
+      i++;
+    }
+    if (i === start) return false;
+  }
+  return i === value.length && Number.isFinite(Number(value)) && Number(value) > 0;
+}
+
 function decimalRatio(value) {
   const [significand, exponent = '0'] = value.toLowerCase().split('e');
   const [whole, decimals = ''] = significand.split('.');
@@ -13,8 +41,7 @@ function gcd(a, b) {
 
 export function estimateMinutes(pages, copies, rate) {
   if (!Number.isSafeInteger(pages) || pages < 1 || !Number.isSafeInteger(copies) || copies < 1 ||
-      typeof rate !== 'string' || !/^(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?$/i.test(rate) ||
-      !Number.isFinite(Number(rate)) || Number(rate) <= 0) return null;
+      !validRate(rate)) return null;
 
   const [rateNumerator, rateDenominator] = decimalRatio(rate);
   const total = BigInt(pages) * BigInt(copies) * rateDenominator;
@@ -56,7 +83,7 @@ export function mountPrintEstimate(form) {
     event.preventDefault();
     const minutes = estimateMinutes(pages.valueAsNumber, copies.valueAsNumber, rate.value);
     if (minutes === null) {
-      rate.setCustomValidity('Enter a press rate greater than zero.');
+      rate.setCustomValidity('Enter a positive press rate using no more than 128 characters.');
       rate.reportValidity();
       return;
     }
