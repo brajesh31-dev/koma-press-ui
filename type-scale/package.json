@@ -1,0 +1,28 @@
+{
+  "name": "@brajesh31-dev/koma-type-scale",
+  "version": "0.1.0",
+  "description": "Type Scale for Koma Press UI",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "type-scale"
+  },
+  "files": [
+    "index.html",
+    "type-scale.js",
+    "type-scale.css",
+    "*.webp",
+    "NOTICE.md",
+    "README.md",
+    "LICENSE",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./type-scale.js",
+    "./style.css": "./type-scale.css",
+    "./demo": "./index.html"
+  }
+}
