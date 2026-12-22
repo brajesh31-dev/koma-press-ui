@@ -116,6 +116,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Image Matte](image-matte/README.md): Composite transparent pixels over a selected opaque matte and export JPEG.
 - [Pixel Sampler](pixel-sampler/README.md): Read actual decoded pixel RGBA values using pointer, coordinates or keyboard.
 - [Palette Extractor](palette-extractor/README.md): Extract measured dominant sampled color groups with counts, hex and JSON export.
+- [Image Resize](image-resize/README.md): Resize local image to actual selected dimensions, preserve fit or stretch and export PNG.
+- [Channel Inspector](channel-inspector/README.md): Extract true red, green, blue or alpha byte values as opaque grayscale PNG.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
