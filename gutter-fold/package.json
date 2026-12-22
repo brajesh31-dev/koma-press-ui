@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-gutter-fold",
+  "version": "0.1.0",
+  "description": "Manga letterpress accordion with accessible reversible gatefold motion",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "gutter-fold.js",
+    "gutter-fold.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./gutter-fold.js",
+    "./style.css": "./gutter-fold.css",
+    "./demo": "./index.html"
+  }
+}
