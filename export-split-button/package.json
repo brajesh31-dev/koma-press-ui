@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/koma-export-split-button",
+  "version": "0.1.0",
+  "description": "Local text and JSON downloads from a split button",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "export-split-button"
+  },
+  "files": [
+    "index.html",
+    "export-split-button.js",
+    "export-split-button.css",
+    "loose-leaves.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "exports": {
+    ".": "./export-split-button.js",
+    "./style.css": "./export-split-button.css",
+    "./demo": "./index.html"
+  }
+}
