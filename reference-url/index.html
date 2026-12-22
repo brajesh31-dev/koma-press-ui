@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reference URL · Koma Press</title>
+<link rel="stylesheet" href="./reference-url.css">
+<script src="./reference-url.js" defer></script>
+</head>
+<body>
+<main>
+<header class="mast"><strong>KOMA PRESS</strong><span>REFERENCE DESK</span></header>
+<div class="intro"><h1>Reference URL</h1><p>Keep a source address with the current proof.</p></div>
+<div class="desk">
+  <img src="./card-archive.webp" alt="A magnifier and cream index cards beside black archive drawers">
+  <section aria-labelledby="desk-title">
+    <h2 id="desk-title">Source address</h2>
+    <form novalidate>
+      <label for="reference">Reference URL</label>
+      <input id="reference" type="url" name="reference" placeholder="https://example.org/source" required autocomplete="off" spellcheck="false" aria-describedby="help error">
+      <p id="help" class="help">Enter a complete HTTP or HTTPS address.</p>
+      <p id="error" aria-live="polite"></p>
+      <div class="actions"><button type="submit">Save reference</button><button type="button" id="clear">Clear</button></div>
+    </form>
+    <section id="preview" aria-labelledby="preview-title" hidden>
+      <h3 id="preview-title">Link preview</h3>
+      <p id="host"></p>
+      <p id="address"></p>
+    </section>
+    <p id="status" role="status"></p>
+  </section>
+</div>
+</main>
+</body>
+</html>
