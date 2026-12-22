@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-panel-order",
+  "version": "0.1.0",
+  "description": "Accessible pointer and keyboard panel reordering",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "panel-order.js",
+    "panel-order.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./panel-order.js",
+    "./style.css": "./panel-order.css",
+    "./demo": "./index.html"
+  }
+}
