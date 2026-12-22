@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel Zoom · Koma Press</title>
+<link rel="stylesheet" href="./panel-zoom.css">
+<script src="./panel-zoom.js" defer></script>
+</head>
+<body>
+<main>
+<header class="mast"><strong>KOMA PRESS</strong><span>ARTWORK PROOFS</span></header>
+<div class="intro"><h1>Panel Zoom</h1><p>Inspect the ink in <em>The Headland Light</em>.</p></div>
+<figure>
+  <div class="stage" tabindex="0" role="region" aria-label="Artwork viewport" aria-describedby="pan-help">
+    <img src="./headland.webp" alt="An inked lighthouse on a rugged sea stack under a vermilion sun" draggable="false">
+  </div>
+  <figcaption><strong>The Headland Light</strong><span>BLACK + VERMILION</span></figcaption>
+</figure>
+<div class="controls" role="group" aria-label="Artwork zoom">
+  <button type="button" id="out" aria-label="Zoom out">−</button>
+  <label for="zoom">Zoom</label><input id="zoom" type="range" min="100" max="300" step="25" value="100" aria-valuetext="100 percent">
+  <button type="button" id="in" aria-label="Zoom in">+</button>
+  <output for="zoom">100%</output>
+  <button type="button" id="reset">Reset</button>
+</div>
+<p class="help" id="pan-help">Zoom in, then drag the artwork or focus it and use the arrow keys to pan.</p>
+</main>
+</body>
+</html>
