@@ -114,6 +114,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Metadata-Clean Copy](metadata-clean-copy/README.md): Re-encode decoded image pixels into a fresh PNG and measure known PNG text/Exif chunks.
 - [Batch Digest Queue](batch-digest-queue/README.md): Hash real local files sequentially, cancel and export digests.
 - [Image Matte](image-matte/README.md): Composite transparent pixels over a selected opaque matte and export JPEG.
+- [Pixel Sampler](pixel-sampler/README.md): Read actual decoded pixel RGBA values using pointer, coordinates or keyboard.
+- [Palette Extractor](palette-extractor/README.md): Extract measured dominant sampled color groups with counts, hex and JSON export.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
