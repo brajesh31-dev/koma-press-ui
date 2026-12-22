@@ -342,3 +342,7 @@ Line Height Proof: Native labeled textarea and range slider, actual computed and
 Indentation Proof: Labeled text editor and native slider, actual computed and measured offsets.
 
 Hyphenation Proof: Native text input, labeled language/mode and width controls, real CSS support and measured layout feedback.
+
+Font Family Proof: Labeled text, select and range; measured width, height and computed family available in text.
+
+Text Emphasis Editor: Labeled native textarea and named emphasis actions; exact selection range and mark status in text.
