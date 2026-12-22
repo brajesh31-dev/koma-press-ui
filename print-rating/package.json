@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/koma-print-rating",
+  "version": "0.1.0",
+  "description": "Print Rating for the Koma Press component library",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "print-rating"
+  },
+  "files": [
+    "index.html",
+    "print-rating.js",
+    "print-rating.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./print-rating.js",
+    "./style.css": "./print-rating.css",
+    "./demo": "./index.html"
+  }
+}
