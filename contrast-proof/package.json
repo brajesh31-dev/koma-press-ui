@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-contrast-proof",
+  "version": "0.1.0",
+  "description": "Manga type specimen with accurate WCAG AA text contrast and reversible native color controls",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "contrast-proof.js",
+    "contrast-proof.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./contrast-proof.js",
+    "./style.css": "./contrast-proof.css",
+    "./demo": "./index.html"
+  }
+}
