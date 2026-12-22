@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-print-shipping-weight",
+  "version": "0.1.0",
+  "description": "Estimate real paper/parcel mass using user-entered dimensions and GSM",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "print-shipping-weight"
+  },
+  "files": [
+    "index.html",
+    "print-shipping-weight.js",
+    "print-shipping-weight.css",
+    "print-shipping-weight.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./print-shipping-weight.js",
+    "./style.css": "./print-shipping-weight.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
