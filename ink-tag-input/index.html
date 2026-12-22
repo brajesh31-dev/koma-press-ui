@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ink Tag Input · Koma Press UI</title>
+  <link rel="stylesheet" href="./ink-tag-input.css">
+</head>
+<body class="ink-tags-page">
+<main class="ink-tags-desk">
+  <header class="ink-tags-mast"><span>KOMA PRESS / INPUTS</span><span>DESK 027</span></header>
+  <header class="ink-tags-cover">
+    <div>
+      <p class="ink-tags-kicker">THE LABEL ROOM</p>
+      <h1>Ink <em>Tag Input.</em></h1>
+      <p>Type a label and file it in the case. Each tag stays individually removable and submits as its own form value.</p>
+    </div>
+    <figure><img src="./filing-labels.webp" width="1320" height="440" alt="" decoding="async"><figcaption>FIG. 27 / THE FILING CASE</figcaption></figure>
+  </header>
+  <form id="ink-tags-form">
+    <koma-ink-tag-input name="tag" max-tags="6" max-length="24" initial-tags="Printer’s Proof, Issue 04"></koma-ink-tag-input>
+    <div class="ink-tags-form-actions">
+      <button type="submit">Preview form data</button>
+      <button type="reset">Reset sample</button>
+      <span>Local preview only.</span>
+    </div>
+    <output class="ink-tags-output" aria-live="polite"><strong>FORM VALUES</strong> <span>No preview yet.</span></output>
+  </form>
+</main>
+<script type="module">
+  import "./ink-tag-input.js";
+  const form = document.querySelector("#ink-tags-form");
+  const proof = form.querySelector("output span");
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    proof.textContent = JSON.stringify(new FormData(form).getAll("tag"));
+  });
+  form.addEventListener("reset", () => {proof.textContent = "No preview yet.";});
+</script>
+</body>
+</html>
