@@ -210,3 +210,7 @@ Interval Cues: Native validated inputs, clear work/rest status, pause/skip/reset
 Ink Stereo Balance: Native range, named endpoints, readable gain and status, explicit audio activation and reduced motion.
 
 Tape Loop Region: Native numeric inputs, explicit validation, previous valid region retained and keyboard/touch play/stop/reset.
+
+Press Playback Rate: Native speed selector, explicit sound activation and reduced-motion gears.
+
+Waveform Cut: Two named native range controls, numeric sample count/duration, invalid selection disables preview and export.
