@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-formdata-review",
+  "version": "0.1.0",
+  "description": "Read actual native ordered FormData entries with repeated names and JSON export",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "formdata-review"
+  },
+  "files": [
+    "index.html",
+    "formdata-review.js",
+    "formdata-review.css",
+    "formdata-review.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./formdata-review.js",
+    "./style.css": "./formdata-review.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
