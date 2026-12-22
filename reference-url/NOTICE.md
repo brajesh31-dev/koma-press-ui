@@ -1,0 +1,1 @@
+Reference URL was made for Koma Press UI. The bundled illustration (`card-archive.webp`) was generated for this demo and depicts a fictional scene. The component source code is licensed under MIT. See LICENSE.
