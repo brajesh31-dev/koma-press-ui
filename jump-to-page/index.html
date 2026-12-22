@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jump to Page | Koma Press UI</title>
+<link rel="stylesheet" href="jump-to-page.css">
+<script src="jump-to-page.js" defer></script>
+</head>
+<body><main>
+<header><p class="kicker">Koma Press / Jump to Page</p><h1>The fern ledger.</h1></header>
+<div class="frame case" data-page-case>
+<figure><img src="fern-ledger.webp" width="1280" height="853" alt="Pressed fern and ledger pages beside a vermilion ribbon"><figcaption>Field archive · six surviving folios</figcaption></figure>
+<div class="ledger">
+<form data-jump>
+<label for="page">Jump to page</label>
+<div class="actions"><input id="page" name="page" type="number" min="1" max="6" step="1" value="1" required aria-describedby="range page-error"><button type="submit" class="go">Open</button><button type="reset">Reset</button></div>
+<small id="range">Enter a whole page number from 1 to 6.</small>
+<small id="page-error" data-error role="status" hidden></small>
+</form>
+<section class="result" data-result aria-label="Open folio"><p class="kicker" data-status role="status">Page 1 of 6</p><h2 data-title>A letter for the archive</h2><p data-summary>A loose sheet gives the date of the first survey.</p></section>
+<template data-pages>
+  <article><h3>A letter for the archive</h3><p>A loose sheet gives the date of the first survey.</p></article>
+  <article><h3>Of ink and roots</h3><p>Fern samples were pressed flat under the atlas.</p></article>
+  <article><h3>The salt road</h3><p>Two surveyors followed the tide line to the headland.</p></article>
+  <article><h3>The missing folio</h3><p>A blank stub is the only trace of a torn page.</p></article>
+  <article><h3>The lantern list</h3><p>Three signals were logged from the south watch.</p></article>
+  <article><h3>The endpapers</h3><p>A courtyard map is tucked inside the back cover.</p></article>
+</template>
+</div>
+</div>
+</main></body>
+</html>
