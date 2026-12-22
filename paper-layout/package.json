@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-paper-layout",
+  "version": "0.1.0",
+  "description": "Native page-size and orientation selector with dimension-accurate layout preview",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "paper-layout.js",
+    "paper-layout.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./paper-layout.js",
+    "./style.css": "./paper-layout.css",
+    "./demo": "./index.html"
+  }
+}
