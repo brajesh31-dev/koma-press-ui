@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chapter Pagination • Koma Press UI</title>
+<link rel="stylesheet" href="./chapter-pagination.css">
+<script type="module" src="./chapter-pagination.js"></script>
+</head><body class="cp-demo">
+<main class="cp-leaf">
+  <header class="cp-mast"><span>KOMA PRESS / CIRCULATION</span><span>NO. 10 / NAVIGATION</span></header>
+  <div class="cp-head">
+    <div><p>THE CIRCULATION DESK</p><h1>Chapter <i>Index.</i></h1></div>
+    <span>01—13<br>ARCHIVE</span>
+  </div>
+  <figure class="cp-cover"><img src="./printer-ledger.webp" alt="Inked manga sheets fan out on the circulation counter." width="1170" height="408"><figcaption>FIG. 01 / THE EVENING PROOFS</figcaption></figure>
+  <koma-chapter-pagination page-size="3" page-sizes="3,6" url-param="chapter">
+    <noscript>Enable JavaScript to browse the chapter catalogue.</noscript>
+  </koma-chapter-pagination>
+</main>
+<script type="module">
+await customElements.whenDefined('koma-chapter-pagination');
+document.querySelector('koma-chapter-pagination').items=[
+  ['Bridge over the tracks','THE COMMUTE'],['Cloud counter','SLOW DAYS'],['Sea wall','FIELD NOTES'],
+  ['Cassette for two','THE COMMUTE'],['The spare umbrella','SLOW DAYS'],['Postcard crossing','FIELD NOTES'],
+  ['Unlit signal','THE COMMUTE'],['After the bathhouse','SLOW DAYS'],['Reeds to the left','FIELD NOTES'],
+  ['A chair on Platform Four','THE COMMUTE'],['Dawn buns','SLOW DAYS'],['Ink on the tide chart','FIELD NOTES'],
+  ['The night edition','THE COMMUTE']
+].map(([title,series])=>({title,series}));
+</script>
+</body></html>
