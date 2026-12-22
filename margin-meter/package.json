@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/koma-margin-meter",
+  "version": "0.1.0",
+  "description": "Margin Meter for Koma Press UI",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "margin-meter"
+  },
+  "files": [
+    "index.html",
+    "margin-meter.js",
+    "margin-meter.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./margin-meter.js",
+    "./style.css": "./margin-meter.css",
+    "./demo": "./index.html"
+  }
+}
