@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-102 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+104 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -149,6 +149,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Signature Allocation | Transfer whole paper signatures across three piles while conserving the total | [Open](./signature-allocation/index.html) | [Folder](./signature-allocation) |
 | Press Audio Transport | Play, pause, seek and skip a locally generated audio recording | [Open](./press-audio-transport/index.html) | [Folder](./press-audio-transport) |
 | Paper Measure | Convert real print length across mm, cm, inches and points | [Open](./paper-measure/index.html) | [Folder](./paper-measure) |
+| Press Countdown | Count down from a configured duration using a monotonic deadline | [Open](./press-countdown/index.html) | [Folder](./press-countdown) |
+| Interval Cues | Run a genuine timed sequence of work and rest phases with skip and rounds | [Open](./interval-cues/index.html) | [Folder](./interval-cues) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -258,6 +260,8 @@ npm pack ./press-stopwatch
 npm pack ./signature-allocation
 npm pack ./press-audio-transport
 npm pack ./paper-measure
+npm pack ./press-countdown
+npm pack ./interval-cues
 npm pack
 ```
 
