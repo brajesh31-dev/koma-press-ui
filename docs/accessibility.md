@@ -334,3 +334,7 @@ Nested Mega Menu: Native disclosure buttons with aria-expanded/controls, nested 
 Collapsible Aside: Native disclosure button with expanded state, aside content hidden from focus, Escape and focus recovery.
 
 Reading Focus Mode: Native pressed mode toggle, original text remains accessible, exact reading position preserved.
+
+Letter Spacing Proof: Labeled editable text and native slider, real pixel measurements in readable text.
+
+Line Height Proof: Native labeled textarea and range slider, actual computed and measured height in text.
