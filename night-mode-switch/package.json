@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-night-mode-switch",
+  "version": "0.1.0",
+  "description": "A native manga reading-theme switch with OS preference and optional local override",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "night-mode-switch.js",
+    "night-mode-switch.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./night-mode-switch.js",
+    "./style.css": "./night-mode-switch.css",
+    "./demo": "./index.html"
+  }
+}
