@@ -124,6 +124,8 @@
     "press-metronome",
     "contact-sheet-builder",
     "metadata-clean-copy",
+    "batch-digest-queue",
+    "image-matte",
     "docs",
     "README.md",
     "LICENSE",
