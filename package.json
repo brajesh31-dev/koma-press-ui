@@ -146,6 +146,8 @@
     "password-confirmation",
     "consent-summary",
     "formdata-review",
+    "dirty-state-guard",
+    "proof-selection-limit",
     "docs",
     "README.md",
     "LICENSE",
