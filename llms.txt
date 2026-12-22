@@ -102,6 +102,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Signature Allocation](signature-allocation/README.md): Transfer whole paper signatures across three piles while conserving the total.
 - [Press Audio Transport](press-audio-transport/README.md): Play, pause, seek and skip a locally generated audio recording.
 - [Paper Measure](paper-measure/README.md): Convert real print length across mm, cm, inches and points.
+- [Press Countdown](press-countdown/README.md): Count down from a configured duration using a monotonic deadline.
+- [Interval Cues](interval-cues/README.md): Run a genuine timed sequence of work and rest phases with skip and rounds.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
