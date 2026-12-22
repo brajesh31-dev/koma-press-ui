@@ -26,3 +26,15 @@ Drop Proof: accessible native file chooser, local MIME/signature/decode/size/cap
 Edition Select: native radio group with named form value, disabled option, keyboard navigation and native reset.
 
 Reading Progress: a focusable labeled scroll region, native progress value and clear percentage text, keyboard scrolling, actual first/end jump controls, no false claims of comprehension.
+
+Trail Breadcrumb: Native links, current-location semantics, keyboard disclosure, Escape, outside and resize focus restoration.
+
+Ledger Sort: Native table header buttons, aria-sort, stable ties, live status and keyboard/touch focus.
+
+Print Filter: Pressed states, accessible group names, exact count and empty result, keyboard/touch, clear and focus.
+
+Cut Confirm: Native modal, default Cancel focus, Escape/focus restoration and meaningful focus after removal; no actual network deletion.
+
+Calendar Ticket: Native named date inputs, ordering, min/max, blank validation, inclusive day count, form data and reset.
+
+Panel Order: Native ordered list and grip buttons; arrows or Home/End reorder, touch/pointer drag, status and real named hidden field.
