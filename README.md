@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-158 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+160 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -205,6 +205,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Favorite Collection Manager | Multi-item favorites collection independent of a single bookmark toggle | [Open](./favorite-collection-manager/index.html) | [Folder](./favorite-collection-manager) |
 | Recent Item History | Actual local detail navigation with bounded recent-item history and reopen actions | [Open](./recent-item-history/index.html) | [Folder](./recent-item-history) |
 | Pinned Quick Actions | Custom pinned action toolbar with real document transformations and ordering | [Open](./pinned-quick-actions/index.html) | [Folder](./pinned-quick-actions) |
+| List Grouping | Actual record grouping by chosen key with group counts and expansion controls | [Open](./list-grouping/index.html) | [Folder](./list-grouping) |
+| Overflow Action Toolbar | Responsive measured toolbar moves real action buttons into an accessible disclosure | [Open](./overflow-action-toolbar/index.html) | [Folder](./overflow-action-toolbar) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -370,6 +372,8 @@ npm pack ./tag-cloud-filter
 npm pack ./favorite-collection-manager
 npm pack ./recent-item-history
 npm pack ./pinned-quick-actions
+npm pack ./list-grouping
+npm pack ./overflow-action-toolbar
 npm pack
 ```
 
