@@ -330,3 +330,7 @@ Keyboard Focus Order Inspector: Recorded focus list updates in place; no nonesse
 Sticky Action Header: Station scrolling is smooth only when reduced motion is not requested.
 
 Nested Mega Menu: Disclosure panel reveals briefly; reduced motion removes animation.
+
+Collapsible Aside: Aside content enters briefly when reopened; reduced motion disables animation.
+
+Reading Focus Mode: Layout changes directly without scroll animation.
