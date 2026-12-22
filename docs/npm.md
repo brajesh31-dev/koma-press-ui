@@ -121,6 +121,8 @@ npm pack ./panel-cut
 | [interval-cues](../interval-cues/README.md) | `npm i @brajesh31-dev/koma-interval-cues` |
 | [ink-stereo-balance](../ink-stereo-balance/README.md) | `npm i @brajesh31-dev/koma-ink-stereo-balance` |
 | [tape-loop-region](../tape-loop-region/README.md) | `npm i @brajesh31-dev/koma-tape-loop-region` |
+| [press-playback-rate](../press-playback-rate/README.md) | `npm i @brajesh31-dev/koma-press-playback-rate` |
+| [waveform-cut](../waveform-cut/README.md) | `npm i @brajesh31-dev/koma-waveform-cut` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
