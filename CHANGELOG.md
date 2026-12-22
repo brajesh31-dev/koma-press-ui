@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 19 adds Fade Envelope, Press Metronome, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 18 adds Press Playback Rate, Waveform Cut, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 17 adds Ink Stereo Balance, Tape Loop Region, with dedicated original artwork, real behavior and local package verification.
