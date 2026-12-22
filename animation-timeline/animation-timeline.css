@@ -1,0 +1,38 @@
+.koma-timeline-page{margin:0;background:#e9dcc1;color:#251811;font:15px/1.45 system-ui,sans-serif}
+.koma-timeline-bench{--track-ink:#251811;--track-red:#a42c20;--track-paper:#fff2d7;max-width:1040px;margin:auto;padding:clamp(12px,3.2vw,32px);background:var(--track-paper);border-inline:1px solid #a78b6b}
+.koma-timeline-bench *,koma-animation-timeline *{box-sizing:border-box}
+.koma-timeline-mast,.koma-timeline-kicker,.koma-timeline-deck-head span,.koma-timeline-clock,.koma-timeline-cues small{font:800 10px/1.2 ui-monospace,monospace;letter-spacing:.105em}
+.koma-timeline-mast{display:flex;justify-content:space-between;gap:9px;border-block:2px solid;padding:8px 0}
+.koma-timeline-mast span:last-child,.koma-timeline-kicker{color:var(--track-red)}
+.koma-timeline-intro{display:grid;grid-template-columns:1fr minmax(130px,29ch);align-items:end;gap:10px 18px;margin:15px 0}
+.koma-timeline-intro p{margin:0}
+.koma-timeline-intro>p{font-size:13px}
+.koma-timeline-intro h1{font:900 clamp(34px,8vw,81px)/.88 Georgia,serif;letter-spacing:-.076em;margin:7px 0 0}
+.koma-timeline-intro em{color:var(--track-red)}
+koma-animation-timeline{--track-ink:#251811;--track-red:#a42c20;--track-paper:#fff2d7;display:block;min-width:0;color:var(--track-ink);font:14px/1.42 system-ui,sans-serif}
+.koma-timeline-deck{padding:clamp(8px,2.2vw,17px);border:2px solid var(--track-ink);box-shadow:4px 4px var(--track-red);background:#f6e6c7}
+.koma-timeline-deck-head{display:flex;justify-content:space-between;align-items:baseline;gap:6px 9px;margin-bottom:6px}
+.koma-timeline-deck-head h2{font:900 24px/1 Georgia,serif;letter-spacing:-.045em;margin:0}
+.koma-timeline-deck-head span{color:var(--track-red)}
+.koma-timeline-stage{height:clamp(140px,34vw,300px);position:relative;isolation:isolate;overflow:hidden;border:2px solid var(--track-ink);background:#2b1d16}
+.koma-timeline-registration{position:absolute;inset:8px;border:1px solid #a28163;z-index:-1}
+.koma-timeline-registration::before,.koma-timeline-registration::after{content:"";position:absolute;top:6px;left:6px;width:15px;height:15px;border:2px solid #a28163;border-right:0;border-bottom:0}
+.koma-timeline-registration::after{inset:auto 6px 6px auto;transform:rotate(180deg)}
+.koma-timeline-panel{position:absolute;inset:0;margin:0;background:#efe2c4}
+.koma-timeline-panel img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.koma-timeline-blade{position:absolute;inset:0 auto 0 0;width:7px;background:var(--track-red);box-shadow:4px 0 var(--track-ink);pointer-events:none}
+.koma-timeline-caption{position:absolute;inset:auto auto clamp(9px,2vw,19px) clamp(9px,2vw,19px);margin:0;padding:5px 9px 8px;color:#211811;background:#fff5db;border:2px solid #211811;box-shadow:4px 4px #a42c20;font:900 clamp(22px,5.1vw,53px)/.86 Georgia,serif;letter-spacing:-.055em}
+.koma-timeline-caption em{color:var(--track-red)}
+.koma-timeline-controls{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:7px 0}
+.koma-timeline-controls button,.koma-timeline-cues button{min-height:44px;padding:4px 7px;border:1px solid var(--track-ink);background:#fff8e7;color:var(--track-ink);font:800 12px/1.16 system-ui,sans-serif;cursor:pointer}
+.koma-timeline-controls [data-play]{min-width:73px;background:var(--track-ink);color:white}
+.koma-timeline-controls button:hover,.koma-timeline-cues button:hover{box-shadow:2px 2px var(--track-red)}
+.koma-timeline-clock{margin-left:auto;padding:5px 6px;background:var(--track-red);color:white;white-space:nowrap}
+.koma-timeline-deck label{display:block;font-weight:800;font-size:12px}
+.koma-timeline-deck input{display:block;width:100%;min-width:0;min-height:44px;accent-color:var(--track-red);margin:0}
+.koma-timeline-cues{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:0;padding:0;list-style:none}
+.koma-timeline-cues button{width:100%;height:100%;text-align:left;overflow-wrap:anywhere}
+.koma-timeline-cues small{display:block;margin-top:3px;color:var(--track-red)}
+.koma-timeline-status{min-height:17px;margin:4px 0 0;color:var(--track-red);font-size:12px;font-weight:800}
+koma-animation-timeline :is(button,input):focus-visible{outline:2px solid var(--track-red);outline-offset:2px}
+@media(max-width:560px){.koma-timeline-intro{grid-template-columns:1fr;gap:4px;margin-block:11px}.koma-timeline-intro h1{font-size:clamp(32px,9.1vw,53px)}.koma-timeline-cues{grid-template-columns:repeat(2,minmax(0,1fr))}.koma-timeline-deck-head h2{font-size:21px}}
