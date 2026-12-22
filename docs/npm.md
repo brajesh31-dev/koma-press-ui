@@ -191,6 +191,8 @@ npm pack ./panel-cut
 | [text-emphasis-editor](../text-emphasis-editor/README.md) | `npm i @brajesh31-dev/koma-text-emphasis-editor` |
 | [code-wrap-preview](../code-wrap-preview/README.md) | `npm i @brajesh31-dev/koma-code-wrap-preview` |
 | [manifest-index-export](../manifest-index-export/README.md) | `npm i @brajesh31-dev/koma-manifest-index-export` |
+| [keyboard-shortcut-finder](../keyboard-shortcut-finder/README.md) | `npm i @brajesh31-dev/koma-keyboard-shortcut-finder` |
+| [shortcut-recorder](../shortcut-recorder/README.md) | `npm i @brajesh31-dev/koma-shortcut-recorder` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
