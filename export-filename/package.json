@@ -1,0 +1,13 @@
+{
+  "name": "@brajesh31-dev/koma-export-filename",
+  "version": "0.1.0",
+  "description": "Portable filename editor with separate extension and local proof download",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {"type":"git","url":"git+https://github.com/brajesh31-dev/koma-press-ui.git","directory":"export-filename"},
+  "files": ["index.html", "export-filename.js", "export-filename.css", "binder-label-press.webp", "README.md", "LICENSE", "NOTICE.md", "verify.cjs"],
+  "publishConfig": {"access":"public"},
+  "exports": {".":"./export-filename.js", "./style.css":"./export-filename.css", "./demo":"./index.html"},
+  "scripts": {"test":"node verify.cjs"}
+}
