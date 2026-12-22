@@ -1,0 +1,37 @@
+koma-press-compression{display:block;--press-paper:#fff4df;--press-ink:#2a1e16;--press-red:#a33327;background:var(--press-paper);color:var(--press-ink)}
+koma-press-compression [hidden]{display:none!important}
+.compress-setup{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:12px;padding:11px 12px;border-bottom:1px solid var(--press-ink)}
+.compress-setup label{display:block;font:800 15px/1.2 Georgia,serif;margin-bottom:4px}
+.compress-setup input[type=file],.compress-setup select{display:block;width:100%;min-width:0;min-height:40px;color:var(--press-ink);font:700 12px system-ui,sans-serif}
+.compress-setup input[type=file]{padding:4px 0}
+.compress-setup input[type=file]::file-selector-button,.compress-setup select{border:1px solid var(--press-ink);border-radius:0;background:#fff9ea;padding:6px;color:var(--press-ink);font:800 12px system-ui,sans-serif}
+.compress-setup input[type=file]::file-selector-button{min-height:44px;cursor:pointer;margin-right:5px}
+.compress-picker p,.compress-note{color:#5f4e3e;font:11px/1.3 system-ui,sans-serif;margin:4px 0}
+.compress-settings select{margin-bottom:8px;min-height:44px}
+.compress-settings output{color:#912f24;font:900 12px ui-monospace,monospace;margin-left:4px}
+.compress-settings input[type=range]{width:100%;height:44px;margin:0;accent-color:#a33327;cursor:pointer}
+koma-press-compression :is(a,input,select):focus-visible{outline:3px solid var(--press-red);outline-offset:2px}
+.compress-proofs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:10px 12px}
+.compress-proofs figure{border:1px solid var(--press-ink);margin:0;min-width:0;background:#efe2cc}
+.compress-proofs :is(img,.compress-pending){display:block;width:100%;height:clamp(82px,18vw,165px);object-fit:contain;background:#eee1cf}
+.compress-proofs .compress-pending{display:grid;place-content:center;font:700 11px ui-monospace,monospace;text-align:center}
+.compress-proofs figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:3px;border-top:1px solid var(--press-ink);padding:5px 6px;color:#564739;font:800 10px/1.3 ui-monospace,monospace}
+.compress-proofs output{color:#972f23}
+.compress-proofs [data-encoded]:not([hidden]){animation:proof-ink-in .21s ease-out both}
+.compress-foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:7px;padding:8px 12px}
+.compress-foot [data-status]{font:800 12px/1.3 system-ui,sans-serif;color:#862b20;margin:0}
+.compress-foot a{min-height:44px;display:inline-flex;align-items:center;padding:6px 9px;text-decoration:none;color:#fff6df;background:var(--press-ink);font:800 12px system-ui,sans-serif}
+.compress-foot a:hover{background:#892d23}
+.compress-demo,.compress-demo *{box-sizing:border-box}
+.compress-demo{margin:0;padding:clamp(9px,3vw,27px);color:#271c14;background:#eee1cd}
+.compress-sheet{max-width:870px;margin:auto;border:2px solid;padding:9px 10px 10px;background:#fff0d6;box-shadow:5px 5px #271c14}
+.compress-sheet header p{display:flex;justify-content:space-between;gap:6px;border-bottom:2px solid;margin:0;padding-bottom:6px;font:800 9px/1.3 ui-monospace,monospace;letter-spacing:.08em}
+.compress-sheet header span:last-child{color:#982d22}
+.compress-sheet h1{margin:10px 0 12px;font:900 clamp(37px,7.7vw,74px)/.86 Georgia,serif;letter-spacing:-.075em}
+.compress-sheet h1 em{color:#a33327;font-weight:normal}
+.compress-art{position:relative;margin:0;border:1px solid #271c14;background:#e0c9a5}
+.compress-art img{display:block;width:100%;height:clamp(91px,22vw,200px);object-fit:cover;object-position:50% 50%}
+.compress-art figcaption{position:absolute;bottom:6px;left:6px;padding:5px 6px;color:#271c14;background:#fff2d9;border:1px solid;font:800 9px ui-monospace,monospace;letter-spacing:.07em}
+@keyframes proof-ink-in{from{opacity:.55}to{opacity:1}}
+@media(max-width:480px){.compress-setup{grid-template-columns:1fr;gap:7px;padding-inline:7px}.compress-foot,.compress-proofs{padding-inline:7px}}
+@media(prefers-reduced-motion:reduce){.compress-proofs [data-encoded]:not([hidden]){animation:none}}
