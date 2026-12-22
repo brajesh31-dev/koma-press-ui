@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-118 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+120 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -165,6 +165,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Palette Extractor | Extract measured dominant sampled color groups with counts, hex and JSON export | [Open](./palette-extractor/index.html) | [Folder](./palette-extractor) |
 | Image Resize | Resize local image to actual selected dimensions, preserve fit or stretch and export PNG | [Open](./image-resize/index.html) | [Folder](./image-resize) |
 | Channel Inspector | Extract true red, green, blue or alpha byte values as opaque grayscale PNG | [Open](./channel-inspector/index.html) | [Folder](./channel-inspector) |
+| Image Overlay | Blend a second local image over actual base pixels with selected opacity and PNG export | [Open](./image-overlay/index.html) | [Folder](./image-overlay) |
+| Image Histogram | Count actual image brightness bins, inspect exact pixel counts and export JSON | [Open](./image-histogram/index.html) | [Folder](./image-histogram) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -290,6 +292,8 @@ npm pack ./pixel-sampler
 npm pack ./palette-extractor
 npm pack ./image-resize
 npm pack ./channel-inspector
+npm pack ./image-overlay
+npm pack ./image-histogram
 npm pack
 ```
 
