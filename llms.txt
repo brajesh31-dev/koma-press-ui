@@ -79,6 +79,13 @@ Original manga-inspired, dependency-free interactive controls.
 - [Press Weekdays](press-weekdays/README.md): Preview actual selected weekday dates in a bounded interval.
 - [Imprint Month](imprint-month/README.md): Select a bounded archive month and year.
 - [Edition Week](edition-week/README.md): Select an ISO week and display its true seven dates.
+- [Press Slot Grid](press-slot-grid/README.md): Select an open slot in an actual availability matrix.
+- [Image Inspector](image-inspector/README.md): Read actual decoded local image dimensions, bytes and orientation.
+- [Crop Window](crop-window/README.md): Crop a real local image and download exact pixels.
+- [Turn Negative](turn-negative/README.md): Rotate or flip local pixels and download transformed PNG.
+- [Press Compression](press-compression/README.md): Measure actual JPEG or WebP compression and download it.
+- [Export Filename](export-filename/README.md): Validate a portable filename and download exact content.
+- [Attachment Sequence](attachment-sequence/README.md): Reorder actual local file objects in form submission order.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
