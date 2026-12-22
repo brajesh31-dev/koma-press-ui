@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-ink-address",
+  "version": "0.1.0",
+  "description": "Manga-style segmented fictional pickup reference entry",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "ink-address.js",
+    "ink-address.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./ink-address.js",
+    "./style.css": "./ink-address.css",
+    "./demo": "./index.html"
+  }
+}
