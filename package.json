@@ -140,6 +140,8 @@
     "percentage-calculator",
     "aspect-ratio-calculator",
     "print-shipping-weight",
+    "discount-tax-calculator",
+    "budget-breakdown",
     "docs",
     "README.md",
     "LICENSE",
