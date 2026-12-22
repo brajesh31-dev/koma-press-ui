@@ -286,3 +286,7 @@ Stacked Bars: Labeled number fields, native checkboxes, numeric totals and direc
 Donut Allocation Chart: Native labeled number fields and category buttons; exact counts, percentages and zero-total status in text.
 
 Heatmap: Real table, row and column labels, exact numeric values, fixed-scale legend and roving keyboard focus.
+
+Rank with Ties: Labeled score fields and method controls, real table, explicit tied rank and live summary.
+
+Missing Data Inspector: Labeled editor, explicit state labels, header cells and summary counts; invalid data clears stale results.
