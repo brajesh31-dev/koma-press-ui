@@ -22,20 +22,21 @@ export class KomaCutConfirm extends HTMLElement {
     this.#stack.addEventListener('click',event=>{
       const button=event.target.closest('[data-cut]');
       const row=button?.closest('[data-draft]');
-      if(!row||row.parentElement!==this.#stack||this.#dialog.open||this.#target)return;
+      if(!row||row.parentElement!==this.#stack||this.#dialog.open)return;
+      // A previous native close event may still be queued. The new dialog owns fresh state.
       this.#title.textContent=this.#name(row);
       this.#nextFocus=button;
       this.#target=row;
       this.#dialog.showModal();
       this.#cancel.focus();
     },opts);
-    this.#cancel.addEventListener('click',()=>this.#dialog.close(),opts);
+    this.#cancel.addEventListener('click',()=>this.#finish(),opts);
+    this.#dialog.addEventListener('cancel',event=>{event.preventDefault();this.#finish();},opts);
     this.#accept.addEventListener('click',()=>this.#remove(),opts);
     this.#dialog.addEventListener('close',()=>{
-      const focus=this.#nextFocus;
-      this.#nextFocus=null;
-      this.#target=null;
-      if(this.isConnected)(focus?.isConnected?focus:this.#fallback).focus();
+      // A queued close from the previous modal must not dismiss a newer modal.
+      if(this.#dialog.open||!this.#target)return;
+      this.#finish(false);
     },opts);
     this.#undo.addEventListener('click',()=>this.#restore(),opts);
     this.#sync();
@@ -45,6 +46,14 @@ export class KomaCutConfirm extends HTMLElement {
     this.#listeners?.abort();
     if(this.#dialog?.open)this.#dialog.close();
     this.#target=null;this.#nextFocus=null;
+  }
+
+  #finish(close=true){
+    const focus=this.#nextFocus;
+    this.#nextFocus=null;
+    this.#target=null;
+    if(close&&this.#dialog.open)this.#dialog.close();
+    if(this.isConnected)(focus?.isConnected?focus:this.#fallback).focus();
   }
 
   #rows(){return this.#stack?Array.from(this.#stack.children).filter(row=>row.hasAttribute('data-draft')):[];}
@@ -58,14 +67,14 @@ export class KomaCutConfirm extends HTMLElement {
   #remove(){
     if(!this.#dialog.open||!this.#target)return;
     const row=this.#target, index=this.#rows().indexOf(row);
-    if(index<0){this.#dialog.close();return;}
+    if(index<0){this.#finish();return;}
     this.#history.push({row,index});
     row.remove();
     this.#sync();
     const remaining=this.#rows();
     this.#nextFocus=(remaining[index]||remaining[index-1])?.querySelector('[data-cut]')||this.#undo;
     this.#status.textContent=`${this.#name(row)} removed. Undo cut to restore it.`;
-    this.#dialog.close();
+    this.#finish();
     this.#emit('remove',row,index);
   }
   #restore(){
