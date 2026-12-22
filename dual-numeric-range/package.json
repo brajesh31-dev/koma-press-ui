@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-dual-numeric-range",
+  "version": "0.1.0",
+  "description": "Two actual integer endpoints with a constrained minimum gap",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "dual-numeric-range"
+  },
+  "files": [
+    "index.html",
+    "dual-numeric-range.js",
+    "dual-numeric-range.css",
+    "dual-numeric-range.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./dual-numeric-range.js",
+    "./style.css": "./dual-numeric-range.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
