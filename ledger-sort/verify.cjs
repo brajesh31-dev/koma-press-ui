@@ -1,0 +1,42 @@
+const assert=require('node:assert/strict');
+module.exports=async function verifyLedger(page,base,width){
+  await page.emulateMedia({reducedMotion:'no-preference'});
+  await page.goto(base+'/ledger-sort/index.html');
+  await page.evaluate(()=>customElements.whenDefined('koma-ledger-sort'));
+  const ledger=page.locator('koma-ledger-sort');
+  const stock=()=>page.locator('tbody .ls-qty').allTextContents();
+  const titles=()=>page.locator('tbody th').allTextContents();
+  const heading=label=>page.getByRole('button',{name:new RegExp('^'+label+':')});
+  const sort=()=>page.locator('th[aria-sort]').getAttribute('aria-sort');
+  await ledger.evaluate(e=>{e.events=[];e.addEventListener('koma-ledger-sort',v=>e.events.push(v.detail))});
+  assert.deepEqual(await stock(),['14','4','14','0','28','4']);
+  const button=heading('On hand');
+  if(width<500)await button.tap();else await button.click();
+  assert.deepEqual(await stock(),['0','4','4','14','14','28']);
+  assert.deepEqual(await titles(),['Cloud Counter','Night Edition','Spare Umbrella','Sea Wall','Bridge Proof','Cassette Notes']);
+  assert.equal(await sort(),'ascending');
+  await button.press('Enter');
+  assert.deepEqual(await stock(),['28','14','14','4','4','0']);
+  assert.deepEqual(await titles(),['Cassette Notes','Sea Wall','Bridge Proof','Night Edition','Spare Umbrella','Cloud Counter']);
+  assert.equal(await sort(),'descending');
+  assert.equal(await button.evaluate(e=>e===document.activeElement),true);
+  await heading('Print title').press('Space');
+  assert.deepEqual(await titles(),['Bridge Proof','Cassette Notes','Cloud Counter','Night Edition','Sea Wall','Spare Umbrella']);
+  assert.equal(await page.locator('th[aria-sort]').count(),1);
+  assert.match(await page.getByRole('status').textContent(),/Print title, ascending/);
+  assert.deepEqual(await ledger.evaluate(e=>e.events),[{key:'stock',direction:'ascending'},{key:'stock',direction:'descending'},{key:'title',direction:'ascending'}]);
+  await page.emulateMedia({reducedMotion:'reduce'});
+  assert.equal(await page.locator('[data-ink]').first().evaluate(e=>getComputedStyle(e).animationName),'none');
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+  assert.equal(await page.locator('.ls-legend img').evaluate(async e=>{await e.decode();return e.naturalWidth}),1050);
+  await ledger.evaluate(e=>{e.data={columns:[{key:'name',label:'Name'},{key:'stock',label:'On hand',type:'number'}],rows:[
+    {name:'<A&B>',stock:null},{name:'Zero',stock:0},{name:'High',stock:10},{name:'Missing',stock:Infinity}
+  ]};});
+  assert.equal(await ledger.evaluate(e=>e.sortBy('stock','descending')),true);
+  assert.deepEqual(await stock(),['10','0','—','—']);
+  assert.equal(await ledger.evaluate(e=>e.sortBy('stock','ascending')),true);
+  assert.deepEqual(await stock(),['0','10','—','—']);
+  assert.deepEqual(await titles(),['Zero','High','<A&B>','Missing']);
+  assert.equal(await ledger.evaluate(e=>e.sortBy('nonexistent')),false);
+  assert.equal(await ledger.evaluate(e=>e.events.length),3);
+};
