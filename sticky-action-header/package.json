@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-sticky-action-header",
+  "version": "0.1.0",
+  "description": "Real sticky actions and scroll-driven active station with per-station review state",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "sticky-action-header"
+  },
+  "files": [
+    "index.html",
+    "sticky-action-header.js",
+    "sticky-action-header.css",
+    "sticky-action-header.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./sticky-action-header.js",
+    "./style.css": "./sticky-action-header.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
