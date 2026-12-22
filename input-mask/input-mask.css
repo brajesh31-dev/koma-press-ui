@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; --ink: #211c18; --paper: #f8efdb; --red: #a6281d; }
+body { margin: 0; color: var(--ink); background: #e9dcc0; font: 1rem/1.55 Georgia, serif; }
+.sheet { max-inline-size: 72rem; min-block-size: 100vh; background: var(--paper); margin-inline: auto; padding: clamp(1rem, 4vw, 3rem); }
+.masthead { border-block: 3px solid; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem; padding-block: .65rem; }
+.masthead, label, button, .counter, output, .bounds, figcaption { font-family: system-ui, sans-serif; }
+.masthead, figcaption { font-size: .75rem; font-weight: 750; letter-spacing: .11em; text-transform: uppercase; }
+.layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(1.4rem, 4vw, 3rem); padding-block-start: 1.5rem; }
+.work { min-inline-size: 0; }
+h1 { margin: .1em 0 .2em; font-size: clamp(3.1rem, 9vw, 7rem); line-height: .84; letter-spacing: -.085em; }
+p { margin-block: .8rem; }
+form { margin-block-start: 1.5rem; border-block-start: 4px solid var(--red); padding-block-start: 1rem; }
+label { display: block; font-weight: 750; }
+input { inline-size: 100%; margin-block-start: .5rem; accent-color: var(--red); }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 4px; }
+.actions { display: flex; gap: .55rem; flex-wrap: wrap; margin-block: 1rem; }
+button { padding: .55rem .8rem; min-block-size: 44px; font-weight: 700; font-size: .875rem; cursor: pointer; border: 2px solid var(--ink); background: var(--ink); color: var(--paper); }
+button:hover { background: var(--red); color: #fff; }
+figure { margin: 0; border: 2px solid; padding: .4rem; align-self: start; }
+img { display: block; inline-size: 100%; block-size: auto; }
+figcaption { border-block-start: 2px solid; margin-block-start: .4rem; padding: .35rem; }
+input[type=tel] { min-block-size:44px; border:2px solid; background:#fff9ea; color:inherit; padding:.4rem .6rem; font:1.15rem ui-monospace,monospace; }
+input[aria-invalid=true] { border-color:var(--red); }
+[role=status] { overflow-wrap:anywhere; }
+@media (max-width: 42rem) { .layout { grid-template-columns: 1fr; } img { max-block-size: 18rem; object-fit: cover; object-position: center 44%; } }
+
