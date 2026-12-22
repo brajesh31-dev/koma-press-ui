@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-native-popover-action",
+  "version": "0.1.0",
+  "description": "Native auto popover with real proof status selection and light dismissal",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "native-popover-action"
+  },
+  "files": [
+    "index.html",
+    "native-popover-action.js",
+    "native-popover-action.css",
+    "native-popover-action.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./native-popover-action.js",
+    "./style.css": "./native-popover-action.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
