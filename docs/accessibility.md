@@ -182,3 +182,15 @@ Proof Cell Edit: Keyboard Enter/Escape/Tab, validity, touch, named ordered data.
 Ledger Widths: Keyboard alternatives, touch, internal scrolling and exact width history.
 
 Proof Row Details: Semantic row headings, native buttons, aria-expanded and truthful status.
+
+Proof Tree: Roving focus, keyboard navigation, tree state and exact selection path.
+
+Binding Checklist: Native checkboxes, indeterminate states, locked requirements and FormData.
+
+Press File Intake: Native file picker, drag/drop, focus, keyboard and exact FormData.
+
+Chapter Snap: Keyboard, scroll snap, retained focus, reduced motion.
+
+Animation Timeline: Native slider, announced value, explicit play, reduced-motion default paused.
+
+Margin Annotation: Native radios, textarea, validation, exact FormData and focus restoration.
