@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/koma-panel-zoom",
+  "version": "0.1.0",
+  "description": "Artwork viewer with zoom and constrained pan",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "panel-zoom"
+  },
+  "files": [
+    "index.html",
+    "panel-zoom.js",
+    "panel-zoom.css",
+    "headland.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "exports": {
+    ".": "./panel-zoom.js",
+    "./style.css": "./panel-zoom.css",
+    "./demo": "./index.html"
+  }
+}
