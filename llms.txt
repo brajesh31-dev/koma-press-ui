@@ -72,6 +72,13 @@ Original manga-inspired, dependency-free interactive controls.
 - [Gallery Density](gallery-density/README.md): Choose actual comfortable or compact card geometry.
 - [Cascading Select](cascading-select/README.md): Enable a series only for its selected imprint.
 - [Editable Chip List](editable-chip-list/README.md): Rename, remove or undo ordered local labels.
+- [Subtitle Cue Sheet](subtitle-cue-sheet/README.md): Edit non-overlapping timed text and export WebVTT.
+- [Press Clock](press-clock/README.md): Choose a local time with an actual reversible dial.
+- [Press Duration](press-duration/README.md): Edit bounded whole-minute durations.
+- [Dispatch Time Zone](dispatch-time-zone/README.md): Convert local clock values across IANA time zones.
+- [Press Weekdays](press-weekdays/README.md): Preview actual selected weekday dates in a bounded interval.
+- [Imprint Month](imprint-month/README.md): Select a bounded archive month and year.
+- [Edition Week](edition-week/README.md): Select an ISO week and display its true seven dates.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
