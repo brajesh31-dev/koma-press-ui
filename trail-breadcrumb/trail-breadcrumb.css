@@ -1,0 +1,42 @@
+.koma-trail-page{margin:0;background:#ebe1ce;color:#251b14;font:15px/1.5 system-ui,sans-serif}
+.koma-trail-board{--trail-paper:#fcf3df;--trail-ink:#251b14;--trail-red:#a53324;max-width:1060px;margin:auto;padding:clamp(12px,3vw,33px);border-inline:1px solid #ae987b;background:var(--trail-paper)}
+.koma-trail-board *,koma-trail-breadcrumb *{box-sizing:border-box}
+.koma-trail-board [hidden],koma-trail-breadcrumb [hidden]{display:none!important}
+.koma-trail-mast,.koma-trail-art figcaption,.koma-trail-kicker{font:800 11px/1.2 ui-monospace,monospace;letter-spacing:.1em}
+.koma-trail-mast{display:flex;justify-content:space-between;gap:8px;border-block:2px solid;padding:8px 0}
+.koma-trail-mast span:last-child,.koma-trail-kicker{color:var(--trail-red)}
+.koma-trail-art{margin:15px 0 0;border:2px solid var(--trail-ink);box-shadow:4px 4px var(--trail-ink)}
+.koma-trail-art img{display:block;width:100%;height:auto;aspect-ratio:3.6;object-fit:cover;object-position:50% 53%}
+.koma-trail-art figcaption{display:flex;justify-content:space-between;gap:8px;padding:5px 8px;border-top:2px solid;font-size:9px}
+.koma-trail-intro{display:grid;grid-template-columns:1fr minmax(165px,31ch);align-items:end;gap:5px 20px;margin:20px 0 14px}
+.koma-trail-kicker{margin:0}
+.koma-trail-intro .koma-trail-kicker{grid-column:1/-1}
+.koma-trail-intro h1{font:900 clamp(38px,7.3vw,75px)/.9 Georgia,serif;letter-spacing:-.07em;margin:0}
+.koma-trail-intro h1 em{color:var(--trail-red)}
+.koma-trail-intro p:not(.koma-trail-kicker){margin:0;font-size:13px;line-height:1.4}
+
+koma-trail-breadcrumb{--trail-paper:#fcf3df;--trail-ink:#251b14;--trail-red:#a53324;display:block;color:var(--trail-ink);min-width:0;font:700 13px/1.2 system-ui,sans-serif}
+koma-trail-breadcrumb nav{position:relative;border-block:1px solid var(--trail-ink);background:#f3e3c9}
+koma-trail-breadcrumb ol{margin:0;padding:0;list-style:none}
+koma-trail-breadcrumb nav>ol{display:flex;flex-wrap:wrap;align-items:center;gap:0 4px;padding:4px 6px}
+koma-trail-breadcrumb nav>ol>li{display:flex;align-items:center;gap:4px;min-width:0;max-width:100%}
+koma-trail-breadcrumb nav>ol>li:not(:first-child)::before{content:"";display:block;flex:none;width:1px;height:12px;background:var(--trail-red);transform:skew(-16deg)}
+koma-trail-breadcrumb a,koma-trail-breadcrumb button{display:inline-flex;align-items:center;min-height:44px;padding:4px 7px;min-width:0;overflow-wrap:anywhere;color:inherit;text-underline-offset:3px}
+koma-trail-breadcrumb a:hover{background:#ead6b6}
+koma-trail-breadcrumb [aria-current]{color:#fff;background:var(--trail-red);text-decoration:none;border:1px dashed #e5b69f}
+koma-trail-breadcrumb [aria-current]:hover{background:#862a1e}
+koma-trail-breadcrumb button{font:900 20px/1 ui-monospace,monospace;min-width:44px;justify-content:center;border:1px solid var(--trail-rule,#946e56);background:#fff4df;cursor:pointer}
+koma-trail-breadcrumb button[aria-expanded=true]{background:var(--trail-ink);color:#fff}
+koma-trail-breadcrumb :is(a,button):focus-visible,.koma-trail-pagecard :is(a,h2):focus-visible{outline:2px solid var(--trail-red);outline-offset:2px}
+.koma-trail-fold-list{display:grid;position:absolute;z-index:1;top:100%;left:0;width:min(250px,100%);background:var(--trail-paper);border:2px solid var(--trail-ink);box-shadow:4px 4px var(--trail-red);padding:4px!important;animation:koma-folio-open .2s cubic-bezier(.18,.7,.29,1) both;transform-origin:top left}
+.koma-trail-fold-list li+li{border-top:1px dashed #ad8765}
+.koma-trail-fold-list a{width:100%}
+@keyframes koma-folio-open{from{opacity:0;transform:scaleY(.85) translateY(-4px)}to{opacity:1;transform:none}}
+.koma-trail-pagecard{background:#fff9ef;border:1px solid var(--trail-ink);padding:clamp(10px,2.2vw,21px);margin-block-start:12px;position:relative}
+.koma-trail-pagecard::before{content:"";position:absolute;background:var(--trail-red);width:7px;top:0;right:0;bottom:0}
+.koma-trail-pagecard h2{font:900 30px/1.08 Georgia,serif;letter-spacing:-.035em;margin:5px 0}
+.koma-trail-pagecard p:not(.koma-trail-kicker){margin:0;font-size:14px}
+.koma-trail-pagecard>a{color:var(--trail-red);font-weight:800;display:inline-flex;align-items:center;min-height:44px;gap:5px}
+@media(max-width:550px){.koma-trail-art img{aspect-ratio:2.35}.koma-trail-art figcaption{font-size:8px}.koma-trail-intro{grid-template-columns:1fr}.koma-trail-intro h1{font-size:clamp(28px,9vw,51px)}.koma-trail-intro p:not(.koma-trail-kicker){margin-top:3px}.koma-trail-mast{font-size:9px}koma-trail-breadcrumb nav>ol{gap:0 3px;padding:4px}koma-trail-breadcrumb nav>ol>li{gap:3px}koma-trail-breadcrumb a{padding-inline:4px}}
+@media(prefers-reduced-motion:reduce){.koma-trail-fold-list{animation:none}}
+koma-trail-breadcrumb :is(a,button){-webkit-tap-highlight-color:rgb(165 51 36/.16)}
