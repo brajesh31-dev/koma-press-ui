@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 24 adds Image Overlay, Image Histogram, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 23 adds Image Resize, Channel Inspector, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 22 adds Pixel Sampler, Palette Extractor, with dedicated original artwork, real behavior and local package verification.
