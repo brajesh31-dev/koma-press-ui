@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-paper-measure",
+  "version": "0.1.0",
+  "description": "Real linear conversion between mm, cm, inches and points",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "paper-measure"
+  },
+  "files": [
+    "index.html",
+    "paper-measure.js",
+    "paper-measure.css",
+    "paper-measure.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./paper-measure.js",
+    "./style.css": "./paper-measure.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
