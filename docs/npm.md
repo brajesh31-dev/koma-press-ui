@@ -79,6 +79,14 @@ npm pack ./panel-cut
 | [form-draft-save](../form-draft-save/README.md) | `npm i @brajesh31-dev/koma-form-draft-save` |
 | [input-mask](../input-mask/README.md) | `npm i @brajesh31-dev/koma-input-mask` |
 | [ink-color-input](../ink-color-input/README.md) | `npm i @brajesh31-dev/koma-ink-color-input` |
+| [viewport-proof](../viewport-proof/README.md) | `npm i @brajesh31-dev/koma-viewport-proof` |
+| [language-selector](../language-selector/README.md) | `npm i @brajesh31-dev/koma-language-selector` |
+| [jump-to-page](../jump-to-page/README.md) | `npm i @brajesh31-dev/koma-jump-to-page` |
+| [horizontal-tab-overflow](../horizontal-tab-overflow/README.md) | `npm i @brajesh31-dev/koma-horizontal-tab-overflow` |
+| [text-direction](../text-direction/README.md) | `npm i @brajesh31-dev/koma-text-direction` |
+| [gallery-density](../gallery-density/README.md) | `npm i @brajesh31-dev/koma-gallery-density` |
+| [cascading-select](../cascading-select/README.md) | `npm i @brajesh31-dev/koma-cascading-select` |
+| [editable-chip-list](../editable-chip-list/README.md) | `npm i @brajesh31-dev/koma-editable-chip-list` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
