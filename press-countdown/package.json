@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-press-countdown",
+  "version": "0.1.0",
+  "description": "Actual monotonic deadline countdown with pause and resume",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "press-countdown"
+  },
+  "files": [
+    "index.html",
+    "press-countdown.js",
+    "press-countdown.css",
+    "press-countdown.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./press-countdown.js",
+    "./style.css": "./press-countdown.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
