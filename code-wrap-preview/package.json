@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-code-wrap-preview",
+  "version": "0.1.0",
+  "description": "Actual preformatted code wrapping and measured horizontal overflow",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "code-wrap-preview"
+  },
+  "files": [
+    "index.html",
+    "code-wrap-preview.js",
+    "code-wrap-preview.css",
+    "code-wrap-preview.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./code-wrap-preview.js",
+    "./style.css": "./code-wrap-preview.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
