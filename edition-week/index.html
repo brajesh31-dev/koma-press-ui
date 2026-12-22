@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Edition Week · Koma Press UI</title>
+  <link rel="stylesheet" href="./edition-week.css">
+</head>
+<body class="edition-week-page">
+<main class="edition-week-board">
+  <header class="edition-week-mast"><span>KOMA PRESS / DATE INPUTS</span><span>ISSUE 079</span></header>
+  <div class="edition-week-intro">
+    <header><p class="edition-week-kicker">THE WEEKLY EDITION</p><h1>Edition <em>Week.</em></h1><p>Choose an ISO week and inspect the seven dates it covers, even when a single edition spans two years.</p></header>
+    <figure class="edition-week-plate"><img src="./weekly-imposition.webp" alt="" decoding="async"><figcaption>FIG. 79 / WEEKLY IMPOSITION</figcaption></figure>
+  </div>
+  <form id="edition-week-form">
+    <koma-edition-week name="editionWeek" value="2020-W53"></koma-edition-week>
+    <div class="edition-week-form-actions">
+      <button type="submit">Preview week value</button>
+      <button type="reset">Reset edition</button>
+      <span>Local preview.</span>
+    </div>
+    <output class="edition-week-form-output" aria-live="polite"><strong>FORM VALUE</strong> <span>No preview yet.</span></output>
+  </form>
+</main>
+<script type="module">
+  import "./edition-week.js";
+  const form=document.querySelector("#edition-week-form");
+  const result=form.querySelector("output span");
+  form.addEventListener("submit",event=>{
+    event.preventDefault();
+    result.textContent=new FormData(form).get("editionWeek");
+  });
+  form.addEventListener("reset",()=>{result.textContent="No preview yet.";});
+</script>
+</body>
+</html>
