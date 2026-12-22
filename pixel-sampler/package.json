@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-pixel-sampler",
+  "version": "0.1.0",
+  "description": "Read real image coordinates and decoded RGBA pixel values",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "pixel-sampler"
+  },
+  "files": [
+    "index.html",
+    "pixel-sampler.js",
+    "pixel-sampler.css",
+    "pixel-sampler.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./pixel-sampler.js",
+    "./style.css": "./pixel-sampler.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
