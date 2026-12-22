@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manga Character Counter · Koma Press</title>
+  <link rel="stylesheet" href="./manga-character-counter.css">
+  <script type="module" src="./manga-character-counter.js"></script>
+</head>
+<body>
+  <main class="counter">
+    <header>KOMA PRESS / EDITORIAL DESK</header>
+    <h1>Manga Character<br>Counter<span>.</span></h1>
+    <p class="intro">Check the length of a dialogue or manuscript draft. Nothing is sent or stored.</p>
+    <form data-character-counter>
+      <div class="manuscript">
+        <label for="draft">Manuscript draft</label>
+        <textarea id="draft" name="draft" rows="8" aria-describedby="draft-method"></textarea>
+        <output for="draft" aria-label="Draft counts">0 characters · 0 words · 0 sentences</output>
+        <p id="draft-method">Counts include whitespace. Character counts use graphemes when supported, otherwise Unicode code points.</p>
+        <button type="reset">Clear draft</button>
+      </div>
+      <figure>
+        <img src="./proof-desk.webp" width="1024" height="1536" alt="Ink-stained hand marking a manuscript on a crowded desk">
+        <figcaption>PROOF DESK / MARKUP STUDY</figcaption>
+      </figure>
+    </form>
+  </main>
+</body>
+</html>
