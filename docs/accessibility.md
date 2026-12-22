@@ -246,3 +246,7 @@ Business Day Counter: Named native date inputs and checkbox, ordered bounded ran
 Date Range Picker: Native date fields, bounded presets, clear invalid state and exact named FormData.
 
 Schedule Overlap: Four native time controls, readable overlap boundaries and minutes, invalid FormData cleared, reduced motion.
+
+Reading Session Log: Named title input, start/stop, individually labeled remove controls, storage availability status and total.
+
+Percentage Calculator: Native mode selector and numeric fields, nonzero denominator validation, exact FormData and reduced motion.
