@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inline Validation Summary · Koma Press</title>
+<link rel="stylesheet" href="inline-validation-summary.css">
+<script type="module" src="inline-validation-summary.js"></script>
+</head>
+<body>
+<main class="validation-sheet">
+  <figure class="validation-art">
+    <figcaption>KOMA PRESS <span>INTAKE DESK / 50</span></figcaption>
+    <img src="proofreader-marks.webp" alt="">
+  </figure>
+  <section class="validation-desk">
+    <h1>Proof <em>intake.</em></h1>
+    <p>Check the handoff before it reaches the print desk.</p>
+    <koma-inline-validation-summary>
+      <form novalidate>
+        <section class="validation-summary" data-summary hidden aria-labelledby="intake-summary-heading" tabindex="-1">
+          <h2 id="intake-summary-heading">Check these fields</h2>
+          <ul></ul>
+        </section>
+        <div class="validation-fields">
+          <label for="intake-title">Edition title <span>Required</span></label>
+          <input id="intake-title" name="title" required maxlength="80" data-error="intake-title-error">
+          <p id="intake-title-error" class="field-error" hidden></p>
+          <label for="intake-email">Contact email <span>Required</span></label>
+          <input id="intake-email" name="email" type="email" required autocomplete="email" data-error="intake-email-error">
+          <p id="intake-email-error" class="field-error" hidden></p>
+        </div>
+        <div class="validation-actions">
+          <button type="submit" disabled>Check intake</button><button type="reset">Reset</button>
+        </div>
+        <p data-status role="status" class="validation-status"></p>
+      </form>
+    </koma-inline-validation-summary>
+  </section>
+</main>
+</body>
+</html>
