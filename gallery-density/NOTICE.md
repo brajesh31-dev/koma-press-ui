@@ -1,0 +1,1 @@
+Gallery Density was made for Koma Press UI. The original fictional elevated station artwork was generated specifically for this component. No external illustration, franchise asset, or CDN dependency is included. The source code is licensed under MIT.
