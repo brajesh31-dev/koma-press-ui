@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-chapter-pagination",
+  "version": "0.1.0",
+  "description": "Accessible chapter catalogue pagination with a reversible manga print counter",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "chapter-pagination.js",
+    "chapter-pagination.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./chapter-pagination.js",
+    "./style.css": "./chapter-pagination.css",
+    "./demo": "./index.html"
+  }
+}
