@@ -120,6 +120,8 @@
     "tape-loop-region",
     "press-playback-rate",
     "waveform-cut",
+    "fade-envelope",
+    "press-metronome",
     "docs",
     "README.md",
     "LICENSE",
