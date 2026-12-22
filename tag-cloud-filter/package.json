@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-tag-cloud-filter",
+  "version": "0.1.0",
+  "description": "Multi-tag AND/OR filters with real facet counts and result membership",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "tag-cloud-filter"
+  },
+  "files": [
+    "index.html",
+    "tag-cloud-filter.js",
+    "tag-cloud-filter.css",
+    "tag-cloud-filter.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./tag-cloud-filter.js",
+    "./style.css": "./tag-cloud-filter.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
