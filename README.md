@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-128 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+130 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -175,6 +175,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Percentage Calculator | Compute percentage of, part as percent and signed relative change with exact local result | [Open](./percentage-calculator/index.html) | [Folder](./percentage-calculator) |
 | Aspect Ratio Calculator | Compute exact rounded proportional dimensions with one dimension locked | [Open](./aspect-ratio-calculator/index.html) | [Folder](./aspect-ratio-calculator) |
 | Print Shipping Weight | Estimate paper and packing mass from entered dimensions, GSM, count and tare | [Open](./print-shipping-weight/index.html) | [Folder](./print-shipping-weight) |
+| Discount and Tax | Calculate unit subtotal, discount, after-discount tax and total with exact cent rounding | [Open](./discount-tax-calculator/index.html) | [Folder](./discount-tax-calculator) |
+| Budget Breakdown | Edit bounded named expenses and calculate actual spent/remaining integer cents | [Open](./budget-breakdown/index.html) | [Folder](./budget-breakdown) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -310,6 +312,8 @@ npm pack ./reading-session-log
 npm pack ./percentage-calculator
 npm pack ./aspect-ratio-calculator
 npm pack ./print-shipping-weight
+npm pack ./discount-tax-calculator
+npm pack ./budget-breakdown
 npm pack
 ```
 
