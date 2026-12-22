@@ -1,0 +1,38 @@
+koma-proof-checklist{display:block;color:var(--check-ink,#271f19)}
+koma-proof-checklist fieldset{margin:0;padding:0;border:0;min-inline-size:0}
+koma-proof-checklist legend{font:800 clamp(23px,4vw,29px)/1.12 Georgia,serif;margin:0 0 9px;padding:0}
+.check-summary{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;column-gap:8px;border-block:1px solid #312820;padding:0 7px}
+.check-summary label{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;font:800 12px/1.1 system-ui,sans-serif}
+.check-summary output{font:900 11px/1.2 ui-monospace,monospace;color:#972c21;padding-bottom:2px;white-space:nowrap}
+koma-proof-checklist ul{list-style:none;padding:0;margin:0}
+koma-proof-checklist li label{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:9px;padding:5px 7px;min-height:48px;cursor:pointer;border-bottom:1px solid #b9aa95}
+koma-proof-checklist li label:has(:disabled){color:#65584b;background:#efe6d5;cursor:not-allowed}
+koma-proof-checklist li label:has(:checked):not(:has(:disabled)){background:#f7e9d3}
+.check-task{font:800 15px/1.15 Georgia,serif;overflow-wrap:anywhere}
+.check-task small{display:block;margin-top:2px;color:#594c3f;font:11px/1.25 system-ui,sans-serif}
+.check-index{color:#8e2d22;font:800 10px ui-monospace,monospace}
+koma-proof-checklist input[type=checkbox]{appearance:none;display:grid;place-content:center;width:22px;height:22px;flex:none;margin:0;border:1px solid #382a21;border-radius:0;background:#fff8e9;cursor:inherit;color:#a33326}
+koma-proof-checklist input[type=checkbox]::after{content:'';display:block;width:11px;height:6px;border-left:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-47deg) scale(.2);opacity:0;transition:transform .22s cubic-bezier(.12,.7,.33,1.3),opacity .12s linear}
+koma-proof-checklist input[type=checkbox]:checked::after{transform:rotate(-47deg) scale(1);opacity:1}
+koma-proof-checklist input[type=checkbox]:indeterminate::after{transform:scale(1);opacity:1;border-left:0;height:0}
+koma-proof-checklist input[type=checkbox]:disabled{background:#e8dbca;border-color:#a1917f}
+koma-proof-checklist input[type=checkbox]:focus-visible,.check-actions button:focus-visible{outline:3px solid #a33326;outline-offset:2px}
+.check-demo,.check-demo *{box-sizing:border-box}
+.check-demo{background:#f0e6d8;color:#271f19;--check-ink:#271f19;--check-paper:#fff5e3;margin:0;padding:clamp(10px,3vw,28px)}
+.check-sheet{max-width:880px;margin:auto}
+.check-masthead{display:flex;justify-content:space-between;gap:6px;font:800 10px/1.2 ui-monospace,monospace;letter-spacing:.08em;padding-bottom:8px;border-bottom:2px solid}
+.check-masthead span:last-child{color:#a33326}
+.check-sheet h1{margin:11px 0 12px;font:900 clamp(43px,8vw,81px)/.86 Georgia,serif;letter-spacing:-.082em}
+.check-sheet h1 em{font-weight:normal;color:#a33326}
+.check-art{margin:0;position:relative;border:2px solid;overflow:hidden}
+.check-art img{width:100%;height:clamp(110px,24vw,233px);object-fit:cover;object-position:60% 50%;display:block}
+.check-art figcaption{font:800 9px ui-monospace,monospace;letter-spacing:.09em;position:absolute;left:6px;top:6px;background:var(--check-paper);border:1px solid;padding:6px}
+.check-card{position:relative;width:calc(100% - 18px);max-width:545px;margin:-18px auto 0;border:2px solid;padding:9px 12px;background:var(--check-paper);box-shadow:4px 4px #271f19}
+.check-actions{margin-top:8px;display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.check-actions button{min-height:44px;padding:6px 9px;background:var(--check-paper);color:#271f19;border:1px solid #271f19;font:800 12px system-ui,sans-serif;cursor:pointer}
+.check-actions button:first-child{background:#271f19;color:#fff5e3}
+.check-actions button:first-child:hover{background:#a33326}
+.check-actions p{margin:1px 0 2px;font:11px/1.3 ui-monospace,monospace;color:#594c3f;flex-basis:100%;overflow-wrap:anywhere}
+@media(max-width:380px){.check-card{width:100%;padding-inline:7px}}
+@media(prefers-reduced-motion:reduce){koma-proof-checklist input[type=checkbox]::after{transition:none}}
+@media(forced-colors:active){koma-proof-checklist input[type=checkbox]{appearance:auto;display:block}koma-proof-checklist input[type=checkbox]::after{content:none}}
