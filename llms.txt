@@ -112,6 +112,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Press Metronome](press-metronome/README.md): Schedule audible local accented clicks at selectable BPM and beats per measure.
 - [Contact Sheet Builder](contact-sheet-builder/README.md): Arrange real local image pixels in a selected grid and export composited PNG.
 - [Metadata-Clean Copy](metadata-clean-copy/README.md): Re-encode decoded image pixels into a fresh PNG and measure known PNG text/Exif chunks.
+- [Batch Digest Queue](batch-digest-queue/README.md): Hash real local files sequentially, cancel and export digests.
+- [Image Matte](image-matte/README.md): Composite transparent pixels over a selected opaque matte and export JPEG.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
