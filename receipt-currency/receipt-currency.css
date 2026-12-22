@@ -1,0 +1,29 @@
+.currency-demo{margin:0;background:#f4eddf;color:#201b17;font:15px/1.4 Arial,sans-serif}
+.currency-sheet{box-sizing:border-box;width:min(100%,870px);margin:auto;padding:22px 24px 32px}
+.currency-mast{display:flex;justify-content:space-between;gap:8px;border-bottom:2px solid;padding-bottom:10px}
+.currency-mast,.currency-sheet header p:first-child,.currency-art figcaption,.currency-receipt>span,.currency-actions button{font:700 10px/1.2 ui-monospace,monospace;letter-spacing:.1em}
+.currency-sheet header{margin:19px 0}
+.currency-sheet header p{margin:6px 0}.currency-sheet header p:first-child{color:#9b3021}
+.currency-sheet h1{font:normal clamp(37px,7.4vw,72px)/.94 Georgia,serif;letter-spacing:-.07em;margin:5px 0 9px}
+.currency-sheet h1 i{color:#a33323}
+koma-receipt-currency{display:block;--ink:#201b17;--pap:#fff8e9;--red:#a33323;--counter:#e9dac0}
+.currency-desk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr);align-items:stretch;border:2px solid var(--ink);box-shadow:4px 4px var(--ink);background:var(--counter)}
+.currency-art{margin:0;min-width:0;display:grid;grid-template-rows:minmax(0,1fr) auto;background:var(--ink);color:var(--pap)}
+.currency-art img{width:100%;height:100%;max-height:510px;display:block;object-fit:cover;object-position:50% 51%}
+.currency-art figcaption{padding:7px 9px}
+.currency-controls{box-sizing:border-box;min-width:0;padding:14px;display:flex;flex-direction:column}
+.currency-controls label{font-size:13px;font-weight:700}
+.currency-controls select{box-sizing:border-box;width:100%;min-width:0;min-height:44px;padding:5px 8px;margin:3px 0 8px;background:var(--pap);color:var(--ink);border:1px solid var(--ink);border-radius:0;font:400 16px Arial,sans-serif}
+.currency-hint{font-size:12px;color:#51453a;margin:3px 0 10px}
+.currency-receipt{padding:8px 10px 12px;background:var(--pap);border:1px solid var(--ink);border-bottom:2px dashed var(--ink);box-shadow:2px 2px #9b7553}
+.currency-receipt>span{display:block;color:#902c1f}
+.currency-receipt output{display:block;margin-top:5px;font:700 clamp(24px,6vw,47px)/1.14 Georgia,serif;letter-spacing:-.055em;overflow-wrap:anywhere}
+.currency-fresh{animation:currency-imprint .24s cubic-bezier(.2,.8,.2,1) both}
+@keyframes currency-imprint{from{opacity:.45;transform:translateY(-3px)}to{opacity:1;transform:translateY(0)}}
+.currency-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;margin-top:12px}
+.currency-actions button{min-height:44px;padding:5px 8px;border:1px solid var(--ink);background:var(--pap);color:var(--ink);cursor:pointer}
+.currency-actions [data-copy]{background:var(--ink);color:var(--pap)}
+.currency-controls select:focus-visible,.currency-actions button:focus-visible{outline:3px dashed var(--red);outline-offset:2px}
+.currency-status{min-height:1.25em;margin:6px 0 0;font-size:12px;color:#51453a}
+@media(max-width:560px){.currency-sheet{padding:13px 12px 24px}.currency-mast{font-size:8.5px}.currency-sheet header{margin:15px 0}.currency-desk{grid-template-columns:1fr}.currency-art img{height:auto;aspect-ratio:2 / 1;object-position:50% 58%}.currency-controls{padding:10px}}
+@media(prefers-reduced-motion:reduce){.currency-fresh{animation:none}}
