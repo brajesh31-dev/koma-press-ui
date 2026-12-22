@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Text Direction · Koma Press</title>
+<link rel="stylesheet" href="./text-direction.css">
+<script type="module" src="./text-direction.js"></script>
+</head>
+<body class="text-direction-demo">
+<main class="direction-page">
+<header class="mast"><strong>KOMA PRESS</strong><span>LANGUAGE PROOFS</span></header>
+<div class="intro"><h1>Text Direction</h1><p>Set the reading direction for a bilingual proof.</p></div>
+<koma-text-direction class="proof">
+  <img class="banner" src="./ribbon-letter.webp" alt="A folded letter and a vermilion ribbon on a typesetter’s desk">
+  <form data-direction-form>
+    <fieldset>
+      <legend>Preview direction</legend>
+      <label><input type="radio" name="direction" value="ltr"> Left to right</label>
+      <label><input type="radio" name="direction" value="rtl"> Right to left</label>
+      <label><input type="radio" name="direction" value="auto" checked> Auto</label>
+    </fieldset>
+    <button type="reset">Reset direction</button>
+  </form>
+  <div class="preview" aria-labelledby="preview-title" role="region">
+    <h2 id="preview-title">The Letter at Dawn</h2>
+    <p data-direction-sample class="sample" lang="en" dir="auto">At dawn, Mira found a letter tied with a red ribbon.</p>
+    <p data-direction-sample class="sample" lang="ar" dir="auto">عند الفجر، وجدت ميرا رسالة مربوطة بشريط أحمر.</p>
+  </div>
+  <p class="direction-status" data-direction-status role="status">Auto follows each paragraph’s first strong character.</p>
+</koma-text-direction>
+</main>
+</body>
+</html>
