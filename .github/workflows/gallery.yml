@@ -28,7 +28,7 @@ jobs:
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         run: |
           mkdir -p _site
-          cp index.html _site/
+          cp index.html gallery.js _site/
           cp -R docs _site/
           node --input-type=module -e 'import fs from "node:fs";const p=JSON.parse(fs.readFileSync("package.json"));for(const d of p.files)if(fs.existsSync(d+"/package.json"))fs.cpSync(d,"_site/"+d,{recursive:true})'
       - name: Upload the tested gallery
