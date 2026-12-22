@@ -122,6 +122,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Image Histogram](image-histogram/README.md): Count actual image brightness bins, inspect exact pixel counts and export JSON.
 - [Recurrence Preview](recurrence-preview/README.md): Preview true weekly/monthly recurrence with month-end clamping and CSV export.
 - [Business Day Counter](business-day-counter/README.md): Count real Gregorian weekdays and weekends with explicit end-date inclusion.
+- [Date Range Picker](date-range-picker/README.md): Choose a valid arrival/departure range with dynamic bounds and real night presets.
+- [Schedule Overlap](schedule-overlap/README.md): Measure actual overlap of two same-day time sessions in minutes.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
