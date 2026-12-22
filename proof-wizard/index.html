@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proof Wizard · Koma Press</title>
+<link rel="stylesheet" href="proof-wizard.css">
+<script type="module" src="proof-wizard.js"></script>
+</head>
+<body>
+<main class="wizard-sheet">
+  <aside class="wizard-plate">
+    <p>KOMA PRESS <span>26 / PROOF DESK</span></p>
+    <img src="proof-station.webp" alt="An ink-stained hand feeds a manga page into a manual press.">
+  </aside>
+  <section class="wizard-desk">
+    <header><h1>Proof<br><em>wizard.</em></h1><p>Build a proof ticket for the print desk.</p></header>
+    <form novalidate>
+      <koma-proof-wizard>
+        <ol class="wizard-steps" aria-label="Proof steps">
+          <li aria-current="step">Edition</li><li>Stock</li><li>Review</li>
+        </ol>
+        <section data-step aria-labelledby="edition-heading">
+          <h2 id="edition-heading" tabindex="-1">Name the edition</h2>
+          <label for="proof-title">Edition title</label>
+          <input id="proof-title" name="title" required maxlength="80" autocomplete="off">
+        </section>
+        <section data-step aria-labelledby="stock-heading" hidden>
+          <h2 id="stock-heading" tabindex="-1">Set the print specs</h2>
+          <label for="proof-stock">Paper stock</label>
+          <select id="proof-stock" name="stock" required>
+            <option value="">Choose a stock</option><option value="ivory">Ivory uncoated</option><option value="newsprint">Warm newsprint</option><option value="vellum">Translucent vellum</option>
+          </select>
+          <label for="proof-copies">Proof copies (1–20)</label>
+          <input id="proof-copies" name="copies" type="number" min="1" max="20" step="1" required inputmode="numeric">
+        </section>
+        <section data-step aria-labelledby="review-heading" hidden>
+          <h2 id="review-heading" tabindex="-1">Review the proof ticket</h2>
+          <dl class="wizard-review">
+            <dt>Edition</dt><dd data-review="title"></dd>
+            <dt>Stock</dt><dd data-review="stock"></dd>
+            <dt>Copies</dt><dd data-review="copies"></dd>
+          </dl>
+          <p class="wizard-note">This ticket is a preview. Nothing is sent.</p>
+        </section>
+        <div class="wizard-nav">
+          <button type="button" data-back hidden>← Back</button>
+          <button type="button" data-next>Next →</button>
+        </div>
+      </koma-proof-wizard>
+    </form>
+  </section>
+</main>
+</body>
+</html>
