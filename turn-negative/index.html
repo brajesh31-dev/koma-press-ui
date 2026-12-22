@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Turn Negative · Koma Press</title>
+<link rel="stylesheet" href="./turn-negative.css"><script type="module" src="./turn-negative.js"></script></head>
+<body class="turn-demo"><main class="turn-sheet">
+<div class="turn-mast"><span>KOMA PRESS / 83</span><span>NEGATIVE DESK • IMAGE ORIENTATION</span></div>
+<header><p>DARKROOM PROOF / LOCAL IMAGE TOOL</p><h1>Turn the <i>negative.</i></h1><p>Rotate or flip an image, inspect the actual result, then download a PNG. Your image stays in this browser.</p></header>
+<koma-turn-negative>
+ <div class="turn-desk">
+  <figure class="turn-art"><img src="./negative-desk.webp" width="1024" height="1536" alt=""><figcaption>01 / THE FILM BENCH</figcaption></figure>
+  <section class="turn-board" aria-label="Image orientation workspace">
+   <label for="negative-file">Choose a PNG, JPEG or WebP image</label>
+   <input id="negative-file" type="file" accept="image/png,image/jpeg,image/webp" aria-describedby="negative-help">
+   <p class="turn-note" id="negative-help">Up to 20 MiB, 16 million pixels and 8192 pixels on either side.</p>
+   <div class="turn-stage"><p data-empty>Choose an image to show its proof.</p><canvas hidden role="img" aria-label="Rotated or flipped preview"></canvas></div>
+   <div class="turn-buttons" aria-label="Image transforms">
+    <button type="button" data-transform="left" disabled>Rotate left</button>
+    <button type="button" data-transform="right" disabled>Rotate right</button>
+    <button type="button" data-transform="horizontal" disabled>Flip horizontally</button>
+    <button type="button" data-transform="vertical" disabled>Flip vertically</button>
+    <button type="button" data-undo disabled>Undo</button>
+    <button type="button" data-cancel disabled>Cancel changes</button>
+    <button type="button" data-download disabled>Download PNG</button>
+   </div>
+   <p data-status role="status">No image selected.</p>
+  </section>
+ </div>
+</koma-turn-negative>
+</main></body></html>
