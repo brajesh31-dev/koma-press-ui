@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>Ink Calendar Grid | Koma Press</title><link rel="stylesheet" href="ink-calendar-grid.css"><script type="module" src="ink-calendar-grid.js"></script></head>
+<body class="calendar-demo"><main class="calendar-page">
+<header class="calendar-mast"><span>KOMA PRESS / WINTER REGISTER</span><span>61 • DATE PICKER</span></header>
+<div class="calendar-layout">
+<figure class="calendar-art"><img src="winter-register.webp" alt="A hand checks hanging print sheets beside a snowy window and winter camellia" width="1248" height="832"><figcaption><span>ATELIER NO. 61</span><h1>Ink<br><em>days.</em></h1><p>Mark a date in the print register.</p></figcaption></figure>
+<form class="calendar-example">
+<koma-ink-calendar value="2026-12-29" min="2026-12-20" max="2028-03-15" unavailable="2026-12-30 2027-01-01">
+<div class="calendar-controls"><button data-calendar-prev type="button" aria-label="Previous month" disabled>‹</button><h2 id="calendar-month" data-calendar-month aria-live="polite">December 2026</h2><button data-calendar-next type="button" aria-label="Next month" disabled>›</button></div>
+<table role="grid" aria-labelledby="calendar-month" class="calendar-grid"><thead><tr><th scope="col" abbr="Monday">Mo</th><th scope="col" abbr="Tuesday">Tu</th><th scope="col" abbr="Wednesday">We</th><th scope="col" abbr="Thursday">Th</th><th scope="col" abbr="Friday">Fr</th><th scope="col" abbr="Saturday">Sa</th><th scope="col" abbr="Sunday">Su</th></tr></thead><tbody data-calendar-days></tbody></table>
+<div class="calendar-receipt"><p data-calendar-status role="status">Selected 29 December 2026.</p><button data-calendar-reset type="button" disabled>Reset</button></div>
+<input type="hidden" name="pressDate" data-calendar-value value="2026-12-29">
+</koma-ink-calendar>
+<noscript><p>Enable JavaScript to choose a date on the calendar.</p></noscript>
+<p class="calendar-note">Use arrow keys to move by day, Home/End for the week, and Page Up/Down for months. Struck-through dates aren’t bookable in this demo.</p>
+</form></div></main></body></html>
