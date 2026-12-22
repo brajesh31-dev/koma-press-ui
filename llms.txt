@@ -64,6 +64,14 @@ Original manga-inspired, dependency-free interactive controls.
 - [Form Draft Save](form-draft-save/README.md): Consent-based real browser draft save, restore and clear.
 - [Input Mask](input-mask/README.md): Actual leading-zero fictional reference formatting and unmasked form value.
 - [Ink Color Input](ink-color-input/README.md): Native color input synchronized with validated editable hex and proof preview.
+- [Viewport Proof](viewport-proof/README.md): Resize a real preview container without changing the browser viewport.
+- [Language Selector](language-selector/README.md): Switch a locally translated dispatch between English, Japanese and Arabic.
+- [Jump to Page](jump-to-page/README.md): Open an exact valid numbered folio.
+- [Horizontal Tab Overflow](horizontal-tab-overflow/README.md): Scroll a long tab strip without changing selection.
+- [Text Direction](text-direction/README.md): Preview genuine LTR, RTL and auto direction.
+- [Gallery Density](gallery-density/README.md): Choose actual comfortable or compact card geometry.
+- [Cascading Select](cascading-select/README.md): Enable a series only for its selected imprint.
+- [Editable Chip List](editable-chip-list/README.md): Rename, remove or undo ordered local labels.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
