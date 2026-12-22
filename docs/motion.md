@@ -230,3 +230,7 @@ Image Matte: Paper-stock color changes redraw the actual alpha-composited canvas
 Pixel Sampler: Loupe crosshair tracks selected real coordinate without changing image data.
 
 Palette Extractor: Palette swatches are calculated from actual sampled pixel bins and update when maximum group count changes.
+
+Image Resize: Proof preview redrawn to exact selected output geometry only after apply.
+
+Channel Inspector: Four physical channel choices redraw actual measured pixel plane and min/max/mean.
