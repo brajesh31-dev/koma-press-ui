@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Viewport Proof · Koma Press</title>
+  <link rel="stylesheet" href="./viewport-proof.css">
+  <script type="module" src="./viewport-proof.js"></script>
+</head>
+<body>
+  <main class="viewport">
+    <header><p>KOMA PRESS / PROOF BENCH</p><h1>Viewport Proof<span>.</span></h1></header>
+    <form data-viewport-proof>
+      <fieldset>
+        <legend>Preview width</legend>
+        <div class="presets">
+          <button type="button" data-width="320" aria-pressed="false">320 px</button>
+          <button type="button" data-width="390" aria-pressed="true">390 px</button>
+          <button type="button" data-width="768" aria-pressed="false">768 px</button>
+          <button type="reset">Reset</button>
+        </div>
+        <div class="ruler">
+          <label for="proof-width">Custom width</label>
+          <input type="range" id="proof-width" name="width" min="280" max="960" step="1" value="390">
+          <output for="proof-width">390 px</output>
+        </div>
+      </fieldset>
+      <p id="proof-help">Scroll the proof to see widths larger than this window.</p>
+      <div class="proof-stage" tabindex="0" role="region" aria-label="Viewport proof" aria-describedby="proof-help">
+        <article class="proof-page">
+          <div class="proof-layout">
+            <img src="./crop-table.webp" alt="Printmaker's ruler and crop marks around an ink drawing of an elevated train">
+            <div class="proof-copy">
+              <p>PLATE / ELEVATED LINE</p>
+              <h2>Under the tracks</h2>
+              <p>Above the alley, the first train rattles over the ironwork. The print shop opens with the dawn shift.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
