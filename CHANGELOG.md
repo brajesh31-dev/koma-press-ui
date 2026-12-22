@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 17 adds Ink Stereo Balance, Tape Loop Region, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 16 adds Press Countdown, Interval Cues, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 15 adds Press Audio Transport, Paper Measure, with dedicated original artwork, real behavior and local package verification.
