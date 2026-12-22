@@ -163,6 +163,8 @@ npm pack ./panel-cut
 | [missing-data-inspector](../missing-data-inspector/README.md) | `npm i @brajesh31-dev/koma-missing-data-inspector` |
 | [csv-import-preview](../csv-import-preview/README.md) | `npm i @brajesh31-dev/koma-csv-import-preview` |
 | [csv-export](../csv-export/README.md) | `npm i @brajesh31-dev/koma-csv-export` |
+| [json-validator](../json-validator/README.md) | `npm i @brajesh31-dev/koma-json-validator` |
+| [delimiter-sniffer](../delimiter-sniffer/README.md) | `npm i @brajesh31-dev/koma-delimiter-sniffer` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
