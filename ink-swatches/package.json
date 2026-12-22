@@ -1,0 +1,28 @@
+{
+  "name": "@brajesh31-dev/koma-ink-swatches",
+  "version": "0.1.0",
+  "description": "Ink Swatches for Koma Press UI",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "ink-swatches"
+  },
+  "files": [
+    "index.html",
+    "ink-swatches.js",
+    "ink-swatches.css",
+    "*.webp",
+    "NOTICE.md",
+    "README.md",
+    "LICENSE",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./ink-swatches.js",
+    "./style.css": "./ink-swatches.css",
+    "./demo": "./index.html"
+  }
+}
