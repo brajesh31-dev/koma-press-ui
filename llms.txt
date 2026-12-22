@@ -172,6 +172,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Line Height Proof](line-height-proof/README.md): Actual CSS line-height and measured wrapped text-block height.
 - [Indentation Proof](indentation-proof/README.md): Actual CSS first-line indentation and rendered glyph offset.
 - [Hyphenation Proof](hyphenation-proof/README.md): Native CSS hyphenation controls with language and measurable wrapping effects.
+- [Font Family Proof](font-family-proof/README.md): Native generic font family selector and measured text metrics.
+- [Text Emphasis Editor](text-emphasis-editor/README.md): Real selected-text emphasis ranges with overlapping marks and safe literal preview.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
