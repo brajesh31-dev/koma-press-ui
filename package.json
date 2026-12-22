@@ -166,6 +166,8 @@
     "multi-step-undo-redo",
     "duplicate-list-checker",
     "character-category-inspector",
+    "tag-cloud-filter",
+    "favorite-collection-manager",
     "docs",
     "README.md",
     "LICENSE",
