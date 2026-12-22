@@ -123,6 +123,8 @@ npm pack ./panel-cut
 | [tape-loop-region](../tape-loop-region/README.md) | `npm i @brajesh31-dev/koma-tape-loop-region` |
 | [press-playback-rate](../press-playback-rate/README.md) | `npm i @brajesh31-dev/koma-press-playback-rate` |
 | [waveform-cut](../waveform-cut/README.md) | `npm i @brajesh31-dev/koma-waveform-cut` |
+| [fade-envelope](../fade-envelope/README.md) | `npm i @brajesh31-dev/koma-fade-envelope` |
+| [press-metronome](../press-metronome/README.md) | `npm i @brajesh31-dev/koma-press-metronome` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
