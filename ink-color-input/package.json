@@ -1,0 +1,12 @@
+{
+  "name": "@brajesh31-dev/koma-ink-color-input",
+  "version": "0.1.0",
+  "description": "Native and typed hexadecimal color input with a live ink proof",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {"type":"git","url":"git+https://github.com/brajesh31-dev/koma-press-ui.git","directory":"ink-color-input"},
+  "files": ["index.html", "ink-color-input.js", "ink-color-input.css", "*.webp", "README.md", "LICENSE", "NOTICE.md"],
+  "publishConfig": {"access":"public"},
+  "exports": {".":"./ink-color-input.js", "./style.css":"./ink-color-input.css", "./demo":"./index.html"}
+}
