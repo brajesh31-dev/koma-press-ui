@@ -1,0 +1,1 @@
+The original Rooftop Cover illustration was generated for Koma Press UI. No existing manga image, franchise character, third-party audio, or CDN resource is included. The MIT license covers the component code.
