@@ -125,6 +125,8 @@ npm pack ./panel-cut
 | [waveform-cut](../waveform-cut/README.md) | `npm i @brajesh31-dev/koma-waveform-cut` |
 | [fade-envelope](../fade-envelope/README.md) | `npm i @brajesh31-dev/koma-fade-envelope` |
 | [press-metronome](../press-metronome/README.md) | `npm i @brajesh31-dev/koma-press-metronome` |
+| [contact-sheet-builder](../contact-sheet-builder/README.md) | `npm i @brajesh31-dev/koma-contact-sheet-builder` |
+| [metadata-clean-copy](../metadata-clean-copy/README.md) | `npm i @brajesh31-dev/koma-metadata-clean-copy` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
