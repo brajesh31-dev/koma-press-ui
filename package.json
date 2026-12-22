@@ -138,6 +138,8 @@
     "schedule-overlap",
     "reading-session-log",
     "percentage-calculator",
+    "aspect-ratio-calculator",
+    "print-shipping-weight",
     "docs",
     "README.md",
     "LICENSE",
