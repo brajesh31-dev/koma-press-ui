@@ -24,6 +24,8 @@ async function check(page,url,width,motion,screens){
  await page.keyboard.press('Tab');await page.keyboard.press('Tab');
  assert.equal(await links.nth(1).evaluate(e=>e===document.activeElement),true);
  await page.keyboard.press('Enter');
+ // Native fragment history can commit after the keyboard action resolves. Await the actual URL.
+ await page.waitForURL(u=>u.hash==='#charts');
  assert.equal(new URL(page.url()).hash,'#charts');
  assert.equal(await page.locator('#charts').evaluate(e=>e===document.activeElement),true);
  await mark(1);
@@ -32,6 +34,7 @@ async function check(page,url,width,motion,screens){
   return document.getElementById('charts').getBoundingClientRect().top>=nav.bottom;
  }),true);
  if(width<500)await links.nth(2).tap();else await links.nth(2).click();
+ await page.waitForURL(u=>u.hash==='#harbor');
  assert.equal(new URL(page.url()).hash,'#harbor');
  assert.equal(await page.locator('#harbor').evaluate(e=>e===document.activeElement),true);
  await mark(2);
@@ -43,6 +46,7 @@ async function check(page,url,width,motion,screens){
  await page.goto(url+'#charts');
  await mark(1);
  await page.goBack();
+ await page.waitForURL(u=>u.hash==='#harbor');
  assert.equal(new URL(page.url()).hash,'#harbor');
  await mark(2);
  await page.goto(url+'#harbor');
