@@ -132,6 +132,8 @@
     "channel-inspector",
     "image-overlay",
     "image-histogram",
+    "recurrence-preview",
+    "business-day-counter",
     "docs",
     "README.md",
     "LICENSE",
