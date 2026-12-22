@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/koma-gallery-density",
+  "version": "0.1.0",
+  "description": "Native spacing preference for a proof card list",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "gallery-density"
+  },
+  "files": [
+    "index.html",
+    "gallery-density.js",
+    "gallery-density.css",
+    "last-train.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "exports": {
+    ".": "./gallery-density.js",
+    "./style.css": "./gallery-density.css",
+    "./demo": "./index.html"
+  }
+}
