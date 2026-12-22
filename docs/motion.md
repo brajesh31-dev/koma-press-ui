@@ -194,3 +194,7 @@ Chapter Snap: Real touch/wheel scroll settles to chapter; navigation reverses an
 Animation Timeline: Pause freezes exact frame; scrub, restart, resume and end.
 
 Margin Annotation: A saved annotation marks its passage; remove and Undo restore specific note.
+
+Press Stopwatch: Clock hand follows genuine monotonic elapsed time; laps preserve measured split values.
+
+Signature Allocation: Stack bars update to actual integer quantities; undo restores the previous allocation.
