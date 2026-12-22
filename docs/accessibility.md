@@ -198,3 +198,7 @@ Margin Annotation: Native radios, textarea, validation, exact FormData and focus
 Press Stopwatch: Native buttons, timer readout, clear status and reduced-motion clock hand.
 
 Signature Allocation: Native select and number controls, explicit integer validation, exact FormData and focus.
+
+Press Audio Transport: Named native seek range, explicit sound activation, controls and reduced motion.
+
+Paper Measure: Native unit selectors and number control, bounds, invalid FormData cleared, reduced motion.
