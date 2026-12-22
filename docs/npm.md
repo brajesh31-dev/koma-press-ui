@@ -173,6 +173,8 @@ npm pack ./panel-cut
 | [favorite-collection-manager](../favorite-collection-manager/README.md) | `npm i @brajesh31-dev/koma-favorite-collection-manager` |
 | [recent-item-history](../recent-item-history/README.md) | `npm i @brajesh31-dev/koma-recent-item-history` |
 | [pinned-quick-actions](../pinned-quick-actions/README.md) | `npm i @brajesh31-dev/koma-pinned-quick-actions` |
+| [list-grouping](../list-grouping/README.md) | `npm i @brajesh31-dev/koma-list-grouping` |
+| [overflow-action-toolbar](../overflow-action-toolbar/README.md) | `npm i @brajesh31-dev/koma-overflow-action-toolbar` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
