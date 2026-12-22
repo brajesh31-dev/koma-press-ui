@@ -1,0 +1,1 @@
+Original crop-editor code and demonstration copy are licensed under MIT. `crop-desk.webp` is an original fictional illustration generated specifically for this component. No outside or franchise artwork is used. The browser test constructs a transient synthetic pixel fixture that is not shipped as art.
