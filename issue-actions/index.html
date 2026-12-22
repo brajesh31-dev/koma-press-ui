@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>Issue Actions | Koma Press</title><link rel="stylesheet" href="issue-actions.css"><script type="module" src="issue-actions.js"></script></head>
+<body class="issue-demo"><main class="issue-page">
+<header class="issue-mast"><span>KOMA PRESS / KIOSK DESK</span><span>43 • ACTION MENU</span></header>
+<div class="issue-header"><div><p>PLATFORM DESK / EVENING EDITION</p><h1>Reroute the <em>run.</em></h1></div><p class="issue-intro">Open an issue’s action ticket to flag it for proofing, duplicate it, or move it to the top of the stack.</p></div>
+<div class="issue-layout">
+<figure class="issue-art"><img src="kiosk-ticket.webp" alt="At a night kiosk, a ticket punch hangs above a stack of illustrated zines" width="1200" height="800"><figcaption>FIG. 43 <span>EVENING ROUTE</span></figcaption></figure>
+<div class="issue-drawer">
+<div class="issue-list-label"><span>RUN ORDER</span><span data-issue-count>3 issues</span></div>
+<ul class="issue-list" aria-label="Print issues"></ul>
+<noscript><p>Three local sample issues: North Platform, Rain Cut and Last Lantern. Enable JavaScript to edit the demo queue.</p></noscript>
+<p class="issue-status" role="status">Local preview. No issue is sent or saved.</p>
+</div></div>
+<template id="issue-row">
+<li class="issue-row"><span class="issue-serial" aria-hidden="true"></span><div class="issue-title"><h2></h2><span class="issue-flag" hidden>Proof flagged</span></div>
+<koma-issue-menu>
+<button class="issue-trigger" data-issue-trigger type="button" aria-haspopup="menu" aria-expanded="false" disabled><span>Actions</span><span class="issue-holes" aria-hidden="true"></span></button>
+<div class="issue-menu" role="menu" data-issue-menu hidden>
+<button type="button" role="menuitemcheckbox" aria-checked="false" tabindex="-1" data-action="flag"><span aria-hidden="true">◆</span> Flag for proof</button>
+<button type="button" role="menuitem" tabindex="-1" data-action="duplicate"><span aria-hidden="true">▤</span> Duplicate issue</button>
+<button type="button" role="menuitem" tabindex="-1" data-action="first"><span aria-hidden="true">↑</span> Move to top</button>
+</div>
+</koma-issue-menu></li>
+</template>
+</main></body></html>
