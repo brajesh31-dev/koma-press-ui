@@ -6,7 +6,7 @@ A manga-print UI library, with original character artwork, tactile ink choreogra
 
 ## Components
 
-28 implemented controls, expanding toward the 180-component collection.
+38 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -30,6 +30,10 @@ A manga-print UI library, with original character artwork, tactile ink choreogra
 | Cut Confirm | Native confirmation dialog with actual draft removal and exact Undo | [Open](./cut-confirm/index.html) | [Folder](./cut-confirm) |
 | Calendar Ticket | Validated native date range and calculated inclusive day count | [Open](./calendar-ticket/index.html) | [Folder](./calendar-ticket) |
 | Panel Order | Pointer or keyboard reorder with Undo and actual form value | [Open](./panel-order/index.html) | [Folder](./panel-order) |
+| Frame Carousel | Horizontal media carousel with native navigation, swipe and keyboard | [Open](./frame-carousel/index.html) | [Folder](./frame-carousel) |
+| Margin Tooltip | Delayed native contextual help for manga proofing | [Open](./margin-tooltip/index.html) | [Folder](./margin-tooltip) |
+| Reference Copy | Exact clipboard copy and truthful permission-denied manual selection | [Open](./reference-copy/index.html) | [Folder](./reference-copy) |
+| Night Mode Switch | Scoped actual dark/light reading theme and optional device preference | [Open](./night-mode-switch/index.html) | [Folder](./night-mode-switch) |
 | Print Rating | Native rating radio input with actual form value and reset | [Open](./print-rating/index.html) | [Folder](./print-rating) |
 | Proof Wizard | Validating multi-step local form with exact preserved values and review | [Open](./proof-wizard/index.html) | [Folder](./proof-wizard) |
 | Ink Tag Input | Normalized independent editable tags with limits and repeated FormData | [Open](./ink-tag-input/index.html) | [Folder](./ink-tag-input) |
@@ -38,6 +42,12 @@ A manga-print UI library, with original character artwork, tactile ink choreogra
 | Manga Timeline | Chronological date filtering and real anchor selection on a local timeline | [Open](./manga-timeline/index.html) | [Folder](./manga-timeline) |
 | Contrast Proof | Accurate sRGB WCAG contrast with actual color preview and reversible swap | [Open](./contrast-proof/index.html) | [Folder](./contrast-proof) |
 | Paper Layout | Native paper size and orientation with aspect-accurate sheet preview | [Open](./paper-layout/index.html) | [Folder](./paper-layout) |
+| Ink Text Limit | Native byte-limited label validation and exact accepted form value | [Open](./ink-text-limit/index.html) | [Folder](./ink-text-limit) |
+| Type Scale | Adjustable type scale from 80–160% with live preview and reset | [Open](./type-scale/index.html) | [Folder](./type-scale) |
+| Panel Zoom | Bounded real zoom and pan with native range/buttons and centered reset | [Open](./panel-zoom/index.html) | [Folder](./panel-zoom) |
+| Press Split | Actual sidebar sizing with accessible separator and reset | [Open](./press-split/index.html) | [Folder](./press-split) |
+| Speech Bubble Alignment | Real left/center/right alignment choice applied to preview paragraphs | [Open](./speech-bubble-alignment/index.html) | [Folder](./speech-bubble-alignment) |
+| Margin Meter | Native margin slider applying exact CSS variable values | [Open](./margin-meter/index.html) | [Folder](./margin-meter) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -73,6 +83,16 @@ npm pack ./receipt-reveal
 npm pack ./manga-timeline
 npm pack ./contrast-proof
 npm pack ./paper-layout
+npm pack ./frame-carousel
+npm pack ./margin-tooltip
+npm pack ./reference-copy
+npm pack ./night-mode-switch
+npm pack ./ink-text-limit
+npm pack ./type-scale
+npm pack ./panel-zoom
+npm pack ./press-split
+npm pack ./speech-bubble-alignment
+npm pack ./margin-meter
 npm pack
 ```
 
