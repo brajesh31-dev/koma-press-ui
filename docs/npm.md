@@ -137,6 +137,8 @@ npm pack ./panel-cut
 | [image-histogram](../image-histogram/README.md) | `npm i @brajesh31-dev/koma-image-histogram` |
 | [recurrence-preview](../recurrence-preview/README.md) | `npm i @brajesh31-dev/koma-recurrence-preview` |
 | [business-day-counter](../business-day-counter/README.md) | `npm i @brajesh31-dev/koma-business-day-counter` |
+| [date-range-picker](../date-range-picker/README.md) | `npm i @brajesh31-dev/koma-date-range-picker` |
+| [schedule-overlap](../schedule-overlap/README.md) | `npm i @brajesh31-dev/koma-schedule-overlap` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
