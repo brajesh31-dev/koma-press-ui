@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ink Text Limit | Koma Press UI</title><link rel="stylesheet" href="./ink-text-limit.css"><script type="module" src="./ink-text-limit.js"></script></head>
+<body><main class="sheet">
+<header class="masthead"><span>KOMA PRESS UI</span><span>FINISHING DESK</span></header>
+<div class="layout"><section class="work" aria-labelledby="title">
+<h1 id="title">Ink Text<br>Limit</h1>
+<p>Fit a short label into the export’s UTF-8 byte budget.</p>
+<form data-ink>
+  <label for="export-label">Export label</label>
+  <input id="export-label" name="label" type="text" required aria-describedby="byte-count byte-help" autocomplete="off">
+  <p class="counter" id="byte-count" role="status">0 / 24 bytes</p>
+  <p id="byte-help">UTF-8 uses one byte for each ASCII character, three for a character like 紙, and four for many emoji. A visible symbol can combine several characters.</p>
+  <div class="actions"><button type="submit">Set export label</button><button type="button" data-clear>Clear</button></div>
+  <p data-result role="status" class="result"></p>
+</form>
+</section><figure><img src="./label-press.webp" alt="" width="400" height="600"><figcaption>The label press</figcaption></figure></div>
+</main></body></html>
