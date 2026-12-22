@@ -19,7 +19,9 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/koma-press-browser" --ignore-scripts --no-audit --no-fund playwright@1.56.0
           "$RUNNER_TEMP/koma-press-browser/node_modules/.bin/playwright" install --with-deps chromium
-          PLAYWRIGHT_MODULE="$RUNNER_TEMP/koma-press-browser/node_modules/playwright" node tools/verify.cjs
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/koma-press-browser/node_modules/playwright"
+          node tools/verify.cjs
+          for demo in ink-search gutter-fold print-count ink-compare; do node "$demo/verify.cjs"; done
       - name: Verify clean npm installs
         run: bash tools/verify-pack.sh
       - name: Stage public gallery
@@ -28,7 +30,7 @@ jobs:
           mkdir -p _site
           cp index.html _site/
           cp -R docs _site/
-          cp -R panel-cut speech-note _site/
+          node --input-type=module -e 'import fs from "node:fs";const p=JSON.parse(fs.readFileSync("package.json"));for(const d of p.files)if(fs.existsSync(d+"/package.json"))fs.cpSync(d,"_site/"+d,{recursive:true})'
       - name: Upload the tested gallery
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
