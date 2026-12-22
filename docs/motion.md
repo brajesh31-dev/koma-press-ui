@@ -218,3 +218,7 @@ Waveform Cut: Waveform drawn from actual sample extrema; strip follows selected 
 Fade Envelope: Computed RMS bars reflect actual calculated sample gain.
 
 Press Metronome: Beat lights and pendulum track actual audio-clock due times, stop cancels clicks.
+
+Contact Sheet Builder: Light table preview recomposes actual cells and measured geometry.
+
+Metadata-Clean Copy: Proof and byte counts update only after actual successful encoding.
