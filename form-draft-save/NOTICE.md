@@ -1,0 +1,1 @@
+Form Draft Save was made for Koma Press UI. proof-drawer.webp was generated for this component with OpenAI image generation. It uses no supplied external imagery or existing characters. See LICENSE for the component code.
