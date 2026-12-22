@@ -350,3 +350,7 @@ Text Emphasis Editor: Labeled native textarea and named emphasis actions; exact 
 Code Wrap Preview: Labeled native text, wrap checkbox and width slider, measured horizontal overflow and preserved literal text.
 
 Manifest Index Export: Labeled search and export scope, explicit counts, exact readable JSON preview and download.
+
+Keyboard Shortcut Finder: Native search, select and result buttons, focus moves to actual shortcut detail heading.
+
+Shortcut Recorder: Native controls, focusable capture and test regions, Escape/Tab cancel without trapping or global binding.
