@@ -1,0 +1,12 @@
+{
+ "name":"@brajesh31-dev/koma-calendar-ticket",
+ "version":"0.1.0",
+ "description":"Native date range inputs with an illustrated manga exhibition draft ticket",
+ "type":"module",
+ "license":"MIT",
+ "author":"Brajesh Kumar",
+ "repository":{"type":"git","url":"git+https://github.com/brajesh31-dev/koma-press-ui.git","directory":"calendar-ticket"},
+ "files":["index.html","calendar-ticket.js","calendar-ticket.css","*.webp","README.md","LICENSE","NOTICE.md"],
+ "exports":{".":"./calendar-ticket.js","./style.css":"./calendar-ticket.css","./demo":"./index.html"},
+ "publishConfig":{"access":"public"}
+}
