@@ -282,3 +282,7 @@ Sparkline: Labeled input and native sample slider, text summary and complete acc
 Bar Chart: Labeled native number fields, keyboard-activated bar buttons, exact values and live selection summary.
 
 Stacked Bars: Labeled number fields, native checkboxes, numeric totals and direct text segment values; color never conveys category alone.
+
+Donut Allocation Chart: Native labeled number fields and category buttons; exact counts, percentages and zero-total status in text.
+
+Heatmap: Real table, row and column labels, exact numeric values, fixed-scale legend and roving keyboard focus.
