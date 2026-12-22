@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ink Color Input · Koma Press UI</title>
+  <link rel="stylesheet" href="./ink-color-input.css">
+</head>
+<body class="ink-color-page">
+<main class="ink-color-station">
+  <header class="ink-color-mast"><span>KOMA PRESS / INPUTS</span><span>MIX 070</span></header>
+  <div class="ink-color-spread">
+    <header class="ink-color-lead">
+      <p class="ink-color-kicker">THE PIGMENT COUNTER</p>
+      <h1>Ink Color<br><em>Input.</em></h1>
+      <p>Choose with the browser’s color picker, or type the six-digit hex value for a precise mix.</p>
+      <figure class="ink-color-plate"><img src="./mixing-dish.webp" width="1250" height="523" alt="" decoding="async"><figcaption>FIG. 70 / HAND-MIXED INK</figcaption></figure>
+    </header>
+    <form id="ink-color-form">
+      <koma-ink-color-input name="ink" value="#a12d20"></koma-ink-color-input>
+      <div class="ink-color-form-actions">
+        <button type="submit">Preview form value</button>
+        <button type="reset">Reset mix</button>
+      </div>
+      <output class="ink-color-form-output" aria-live="polite"><strong>FORM VALUE</strong> <span>No preview yet.</span></output>
+    </form>
+  </div>
+</main>
+<script type="module">
+  import "./ink-color-input.js";
+  const form=document.querySelector("#ink-color-form");
+  const value=form.querySelector("output span");
+  form.addEventListener("submit", event=>{
+    event.preventDefault();
+    value.textContent=new FormData(form).get("ink");
+  });
+  form.addEventListener("reset",()=>{value.textContent="No preview yet.";});
+</script>
+</body>
+</html>
