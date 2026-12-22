@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-110 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+112 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -157,6 +157,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Waveform Cut | Select, audition and download exact sample bounds as a WAV | [Open](./waveform-cut/index.html) | [Folder](./waveform-cut) |
 | Fade Envelope | Apply genuine fade-in and fade-out, compare amplitude, audition and export processed audio | [Open](./fade-envelope/index.html) | [Folder](./fade-envelope) |
 | Press Metronome | Schedule audible local accented clicks at selectable BPM and beats per measure | [Open](./press-metronome/index.html) | [Folder](./press-metronome) |
+| Contact Sheet Builder | Arrange real local image pixels in a selected grid and export composited PNG | [Open](./contact-sheet-builder/index.html) | [Folder](./contact-sheet-builder) |
+| Metadata-Clean Copy | Re-encode decoded image pixels into a fresh PNG and measure known PNG text/Exif chunks | [Open](./metadata-clean-copy/index.html) | [Folder](./metadata-clean-copy) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -274,6 +276,8 @@ npm pack ./press-playback-rate
 npm pack ./waveform-cut
 npm pack ./fade-envelope
 npm pack ./press-metronome
+npm pack ./contact-sheet-builder
+npm pack ./metadata-clean-copy
 npm pack
 ```
 
