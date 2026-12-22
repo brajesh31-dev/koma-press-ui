@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Display Empty State · Koma Press</title>
+<link rel="stylesheet" href="display-empty-state.css">
+<script type="module" src="display-empty-state.js"></script>
+</head>
+<body>
+<main class="archive-sheet">
+  <header class="archive-header">
+    <p>KOMA PRESS <span>STUDIO ARCHIVE / 51</span></p>
+    <h1>Proof <em>archive.</em></h1>
+  </header>
+  <koma-display-empty-state>
+    <div class="archive-controls">
+      <div><label for="archive-shelf">Shelf</label>
+        <select id="archive-shelf" data-shelf>
+          <option value="active">Current editions</option>
+          <option value="spare">Next season</option>
+        </select>
+      </div>
+      <div><label for="archive-view">Show</label>
+        <select id="archive-view" data-view>
+          <option value="all">All proofs</option>
+          <option value="draft" selected>Drafts</option>
+          <option value="ready">Ready proofs</option>
+        </select>
+      </div>
+      <div><label for="archive-search">Search titles</label>
+        <input type="search" id="archive-search" data-search>
+      </div>
+    </div>
+    <p class="archive-status" data-status role="status"></p>
+    <ul class="archive-results" data-results aria-label="Proofs"></ul>
+    <section class="archive-empty" data-empty aria-labelledby="archive-state">
+      <div>
+        <h2 id="archive-state" data-heading></h2>
+        <p data-description></p>
+        <button type="button" data-clear hidden>Clear search</button>
+        <button type="button" data-all hidden>Show all proofs</button>
+        <button type="button" data-create>Create local draft</button>
+      </div>
+      <img src="empty-shelf-crane.webp" alt="">
+    </section>
+  </koma-display-empty-state>
+</main>
+</body>
+</html>
