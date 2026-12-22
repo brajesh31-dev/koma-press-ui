@@ -110,3 +110,19 @@ Channel Preferences: The selected count follows real choices; reset restores ori
 Reference URL: The reference card updates only for accepted input without automatically opening or fetching.
 
 Export Split Button: The primary action exports text; the alternative menu genuinely downloads JSON.
+
+Manga Glossary: The index filters actual definitions; linked headings scroll to their true positions.
+
+Ink Progress Steps: The storyboard advances or reverses without marking skipped steps complete.
+
+Proof Checklist: Ticks and count track actual selected enabled checks; reset restores defaults.
+
+Offset Grid: The same manga thumbnails reflow to actual grid columns; preferred layout restores when space returns.
+
+Ink Calendar Grid: The selected day and month respond to true calendar boundaries; reset returns initial date.
+
+Form Draft Save: The saved proof indicator changes only when actual local storage succeeds; denied storage is explained.
+
+Input Mask: The visible registration slots follow real input and paste; invalid reference does not become valid automatically.
+
+Ink Color Input: The exact accepted RGB drives the ink proof. Invalid draft preserves last committed color and reset restores original.
