@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 15 adds Press Audio Transport, Paper Measure, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 14 adds Press Stopwatch, Signature Allocation, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 13 adds Proof Tree, Binding Checklist, Press File Intake, Chapter Snap, Animation Timeline, Margin Annotation, with dedicated original artwork, real behavior and local package verification.
