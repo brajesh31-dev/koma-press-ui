@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 44 adds List Grouping, Overflow Action Toolbar, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 43 adds Recent Item History, Pinned Quick Actions, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 42 adds Tag Cloud Filter, Favorite Collection Manager, with dedicated original artwork, real behavior and local package verification.
