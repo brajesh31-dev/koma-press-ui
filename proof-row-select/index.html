@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Proof Row Select · Koma Press</title>
+<link rel="stylesheet" href="./proof-row-select.css"><script type="module" src="./proof-row-select.js"></script></head>
+<body class="proof-row-demo"><main class="proof-row-sheet">
+<div class="proof-row-mast"><span>KOMA PRESS / 89</span><span>IMPOSITION DESK • ROW SELECTION</span></div>
+<header><p>PRESS PROOFS / BATCH REVIEW</p><h1>Choose the <i>proofs.</i></h1><p>Filter the table and choose a working set. Selections outside the filter are kept. Nothing is submitted.</p></header>
+<koma-proof-row-select>
+<form>
+ <figure class="proof-row-banner"><img src="./proof-stack.webp" width="1536" height="1024" alt=""><figcaption>PULL SHEETS / IMPOSITION BENCH</figcaption></figure>
+ <div class="proof-row-toolbar">
+  <label for="proof-query">Filter proofs<input id="proof-query" type="search" name="query" data-query placeholder="Title, plate, or status"></label>
+  <button type="reset">Reset selection</button>
+ </div>
+ <p data-count role="status">0 selected.</p>
+ <table>
+  <caption class="proof-row-sr">Press proof batches</caption>
+  <thead><tr>
+   <th scope="col"><label class="proof-row-check"><input type="checkbox" data-select-visible aria-label="Select all visible available proofs"></label></th>
+   <th scope="col">Proof</th><th scope="col">Plate</th><th scope="col">Status</th>
+  </tr></thead>
+  <tbody>
+   <tr><td><label class="proof-row-check"><input type="checkbox" name="proof" value="bridge" aria-label="Footbridge artwork"></label></td><th scope="row">Footbridge artwork</th><td>Black</td><td>Ready</td></tr>
+   <tr><td><label class="proof-row-check"><input type="checkbox" name="proof" value="leaf" aria-label="Ginkgo cover"></label></td><th scope="row">Ginkgo cover</th><td>Red</td><td>Ready</td></tr>
+   <tr><td><label class="proof-row-check"><input type="checkbox" name="proof" value="station" aria-label="Station lettering"></label></td><th scope="row">Station lettering</th><td>Black</td><td>Ready</td></tr>
+   <tr><td><label class="proof-row-check"><input type="checkbox" name="proof" value="shop" aria-label="Bookshop shadow"></label></td><th scope="row">Bookshop shadow</th><td>Red</td><td>Ready</td></tr>
+   <tr><td><label class="proof-row-check"><input type="checkbox" name="proof" value="bind" aria-label="Binding sheet" disabled></label></td><th scope="row">Binding sheet</th><td>Black</td><td>Hold</td></tr>
+   <tr><td><label class="proof-row-check"><input type="checkbox" name="proof" value="proof-cover" aria-label="Cover alignment" disabled></label></td><th scope="row">Cover alignment</th><td>Red</td><td>Hold</td></tr>
+  </tbody>
+ </table>
+ <p data-empty hidden>No proofs match this filter.</p>
+</form>
+</koma-proof-row-select>
+</main></body></html>
