@@ -1,0 +1,3 @@
+# Original illustration brief — Proof Cell Edit
+
+Wide 3:1 manga editorial composition, 1440×480 WebP. Overhead old print-shop desk: three distinct proof bundles (cover illustration, narrow ink swatches, folded binding mockup) sit in a row over a ruled invoice. A pencil crosses a single quantity box with a precise red notation. Gesture and order of physical bundles make the table edit metaphor legible. Warm cream, dense sumi-ink black and a single muted vermilion spot. Tactile hatching and hand-set margins, no readable characters, brands, borrowed IP, UI or watermarks. Original scene only. Final name `proof-invoice.webp`; update NOTICE after generation.
