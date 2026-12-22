@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ink Search · Koma Press UI</title>
+  <link rel="stylesheet" href="./ink-search.css">
+</head>
+<body class="koma-search-page">
+  <koma-ink-search></koma-ink-search>
+  <script type="module">
+    import "./ink-search.js";
+    const archive = document.querySelector("koma-ink-search");
+    archive.entries = [
+      {id:"a-01",title:"Last Train to Kisaragi",type:"Chapter",description:"An evening train leaves before the archive closes.",keywords:"railway evening journey"},
+      {id:"a-02",title:"Paper Moon Café",type:"Setting",description:"A café that serves tea beside the bookshop at dusk.",keywords:"coffee tea moon café"},
+      {id:"a-03",title:"The Archivist’s Red Pencil",type:"Object",description:"A wax pencil used to mark the slips that need a second look.",keywords:"archive crimson catalog pencil"},
+      {id:"a-04",title:"Platform in the Rain",type:"Chapter",description:"Steam and rain gather under a cast-iron canopy.",keywords:"railway wet evening train"},
+      {id:"a-05",title:"Mina at the Counter",type:"Character",description:"The archive’s night clerk knows every drawer by touch.",keywords:"archivist person clerk staff"},
+      {id:"a-06",title:"A Postcard from the Coast",type:"Object",description:"An unmailed postcard, folded into a borrowed manga.",keywords:"ocean postal letter paper"},
+      {id:"a-07",title:"Bookshop Under the Tracks",type:"Setting",description:"A narrow secondhand bookshop beside the railway arches.",keywords:"bookstore station platform manga"},
+      {id:"a-08",title:"Lettering Proof No. 12",type:"Object",description:"An unfinished speech balloon, marked up for the printer.",keywords:"manga press type print"}
+    ];
+  </script>
+</body>
+</html>
