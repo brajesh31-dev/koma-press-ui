@@ -1,0 +1,51 @@
+const assert=require('node:assert/strict');
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+const http=require('node:http'); const fs=require('node:fs');
+const {resolve}=require('node:path');
+(async()=>{
+const root=resolve(__dirname,'..');
+const server=http.createServer((req,res)=>{
+ const path=resolve(root,'.'+new URL(req.url,'http://localhost').pathname);
+ if(!path.startsWith(root+'/')){res.writeHead(403);res.end();return;}
+ const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.webp':'image/webp'}[require('node:path').extname(path)]||'application/octet-stream';
+ fs.readFile(path,(err,bytes)=>{if(err){res.writeHead(404);res.end();}else{res.writeHead(200,{'Content-Type':mime});res.end(bytes);}});
+});
+await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+const base='http://127.0.0.1:'+server.address().port;
+const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_DIR||undefined,args:process.env.CHROMIUM_DIR?['--no-sandbox','--disable-dev-shm-usage']:[]});
+try {
+ for(const width of [930,390,320]){
+ const context=await browser.newContext({viewport:{width,height:850},hasTouch:width<500,isMobile:width<500});
+ const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(base+'/panel-cut/index.html');
+ await page.evaluate(()=>customElements.whenDefined('koma-panel-tabs'));const component=page.locator('koma-panel-tabs'); await component.evaluate(e=>{e.events=[];e.addEventListener('koma-change',ev=>e.events.push(ev.detail.value))});
+ assert.equal(await component.evaluate(e=>e.value),'turn');
+ const chapter=key=>page.locator('#tab-'+key);
+ const selected=async key=>{assert.equal(await component.getAttribute('value'),key);assert.equal(await chapter(key).getAttribute('aria-selected'),'true');assert(await page.locator('#'+key).isVisible());assert.equal(await page.locator('[role=tab][aria-selected=true]').count(),1);};
+ if(width<500)await chapter('horizon').tap();else await chapter('horizon').click();
+ await selected('horizon');assert(await page.getByRole('button',{name:'Next chapter'}).isDisabled());
+ await chapter('arrival').click();await selected('arrival');
+ assert.equal(await chapter('arrival').getAttribute('data-direction'),'back');
+ assert(await page.getByRole('button',{name:'Previous chapter'}).isDisabled());
+ await chapter('arrival').press('ArrowRight');await selected('turn');
+ await chapter('turn').press('End');await selected('horizon');
+ await chapter('horizon').press('ArrowRight');await selected('arrival');
+ assert.deepEqual(await component.evaluate(e=>e.events),['horizon','arrival','turn','horizon','arrival']);
+ assert.equal(await component.evaluate(e=>e.select('turn')),true);await selected('turn');
+ assert.equal(await component.evaluate(e=>e.select('bogus')),false);
+ assert.equal(await component.evaluate(e=>e.events.length),5);
+ await page.emulateMedia({reducedMotion:'reduce'});await chapter('arrival').click();
+ assert.equal(await chapter('arrival').evaluate(e=>getComputedStyle(e).transitionDuration),'0s');
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+ assert(await page.locator('img').evaluateAll(async es=>{await Promise.all(es.map(e=>e.decode()));return es.every(e=>e.naturalWidth===724)}));
+ assert.deepEqual(errors,[]);
+ await context.close();
+ }
+ const page=await browser.newPage({viewport:{width:1100,height:930}});
+ await page.goto(base+'/index.html');
+ assert.equal(await page.locator('iframe').count(),1);
+ assert.equal(await page.frameLocator('iframe').locator('koma-panel-tabs').getAttribute('value'),'turn');
+ await page.screenshot({path:process.env.SCREENSHOT||'/tmp/koma-press-preview.png',fullPage:true});
+ console.log('Panel Cut: pointer/touch, wrap, keyboard, reverse, invalid selection, reduced motion, image and gallery checks passed at 930/390/320.');
+}finally{await browser.close();server.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});
