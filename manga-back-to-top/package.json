@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-manga-back-to-top",
+  "version": "0.1.0",
+  "description": "Manga Back-to-Top for Koma Press UI",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "files": [
+    "index.html",
+    "manga-back-to-top.js",
+    "manga-back-to-top.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "exports": {
+    ".": "./manga-back-to-top.js",
+    "./style.css": "./manga-back-to-top.css",
+    "./demo": "./index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
