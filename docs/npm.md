@@ -147,6 +147,8 @@ npm pack ./panel-cut
 | [budget-breakdown](../budget-breakdown/README.md) | `npm i @brajesh31-dev/koma-budget-breakdown` |
 | [dual-numeric-range](../dual-numeric-range/README.md) | `npm i @brajesh31-dev/koma-dual-numeric-range` |
 | [password-confirmation](../password-confirmation/README.md) | `npm i @brajesh31-dev/koma-password-confirmation` |
+| [consent-summary](../consent-summary/README.md) | `npm i @brajesh31-dev/koma-consent-summary` |
+| [formdata-review](../formdata-review/README.md) | `npm i @brajesh31-dev/koma-formdata-review` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
