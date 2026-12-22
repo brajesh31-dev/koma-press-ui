@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-148 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+150 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -195,6 +195,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Missing Data Inspector | Actual absent/null/blank versus zero/false/present classifications with filters | [Open](./missing-data-inspector/index.html) | [Folder](./missing-data-inspector) |
 | CSV Import Preview | Local CSV file or text parser with quoted cells, column checks and accessible preview | [Open](./csv-import-preview/index.html) | [Folder](./csv-import-preview) |
 | CSV Export | Editable local records with RFC-style quoted CSV, optional formula protection and actual download | [Open](./csv-export/index.html) | [Folder](./csv-export) |
+| JSON Validator | Native JSON syntax validation with actual structure statistics and parser diagnostics | [Open](./json-validator/index.html) | [Folder](./json-validator) |
+| Delimiter Sniffer | Quote-aware delimiter evidence and conservative ambiguous or inconsistent detection | [Open](./delimiter-sniffer/index.html) | [Folder](./delimiter-sniffer) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -350,6 +352,8 @@ npm pack ./rank-with-ties
 npm pack ./missing-data-inspector
 npm pack ./csv-import-preview
 npm pack ./csv-export
+npm pack ./json-validator
+npm pack ./delimiter-sniffer
 npm pack
 ```
 
