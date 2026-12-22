@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Trail Breadcrumb · Koma Press UI</title>
+  <link rel="stylesheet" href="./trail-breadcrumb.css">
+</head>
+<body class="koma-trail-page">
+<main class="koma-trail-board">
+  <header class="koma-trail-mast"><span>KOMA PRESS / WAYFINDING</span><span>PLAN NO. 015</span></header>
+  <figure class="koma-trail-art"><img src="./floor-trail.webp" width="1450" height="483" alt="" decoding="async"><figcaption><span>FIG. 15 / FLOOR CROSS-SECTION</span><span>INDIA INK + VERMILION</span></figcaption></figure>
+  <header class="koma-trail-intro">
+    <p class="koma-trail-kicker">THE PUBLISHING HOUSE · FLOOR INDEX</p>
+    <h1>Trail <em>Breadcrumb.</em></h1>
+    <p>Walk back through the print house. When space is tight, the middle of the trail folds into a single index.</p>
+  </header>
+  <koma-trail-breadcrumb>
+    <nav aria-label="Print house breadcrumb">
+      <ol>
+        <li><a href="#entrance">Entrance</a></li>
+        <li><a href="#print-hall">Print Hall</a></li>
+        <li><a href="#archive">Archive</a></li>
+        <li><a href="#issue-four">Issue 04</a></li>
+        <li><a href="#margin-notes" aria-current="location">Margin Notes</a></li>
+      </ol>
+    </nav>
+  </koma-trail-breadcrumb>
+  <div class="koma-trail-pages">
+    <section id="entrance" class="koma-trail-pagecard" aria-labelledby="entrance-title"><p class="koma-trail-kicker">01 / THE PUBLISHING HOUSE</p><h2 id="entrance-title" tabindex="-1">Entrance</h2><p>The brass house plate sits beside a staircase with worn treads.</p><a href="#print-hall">Continue to Print Hall</a></section>
+    <section id="print-hall" class="koma-trail-pagecard" aria-labelledby="print-hall-title"><p class="koma-trail-kicker">02 / THE PUBLISHING HOUSE</p><h2 id="print-hall-title" tabindex="-1">Print Hall</h2><p>Folded sheets come off the rollers here before going up to the archive.</p><a href="#archive">Continue to Archive</a></section>
+    <section id="archive" class="koma-trail-pagecard" aria-labelledby="archive-title"><p class="koma-trail-kicker">03 / THE PUBLISHING HOUSE</p><h2 id="archive-title" tabindex="-1">Archive</h2><p>Each folder keeps a print issue together with its original proofs.</p><a href="#issue-four">Continue to Issue 04</a></section>
+    <section id="issue-four" class="koma-trail-pagecard" aria-labelledby="issue-four-title"><p class="koma-trail-kicker">04 / THE PUBLISHING HOUSE</p><h2 id="issue-four-title" tabindex="-1">Issue 04</h2><p>This issue collects drawings from the evening shift.</p><a href="#margin-notes">Continue to Margin Notes</a></section>
+    <section id="margin-notes" class="koma-trail-pagecard" aria-labelledby="margin-notes-title"><p class="koma-trail-kicker">05 / THE PUBLISHING HOUSE</p><h2 id="margin-notes-title" tabindex="-1">Margin Notes</h2><p>The printer marked every gutter that ran too close to the binding.</p><a href="#entrance">Back to the Entrance</a></section>
+  </div>
+</main>
+<script type="module">
+  import "./trail-breadcrumb.js";
+  const trail = document.querySelector("koma-trail-breadcrumb");
+  const sections = [...document.querySelectorAll(".koma-trail-pagecard")];
+  function syncLocation(focus) {
+    const current = sections.find(section => "#" + section.id === location.hash) || sections.at(-1);
+    if (!trail.setCurrent("#" + current.id, "location")) return;
+    for (const section of sections) section.hidden = section !== current;
+    if (focus) current.querySelector("h2").focus({preventScroll:true});
+  }
+  syncLocation(false);
+  window.addEventListener("hashchange", () => syncLocation(true));
+</script>
+</body>
+</html>
