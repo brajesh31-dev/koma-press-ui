@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-draft-history",
+  "version": "0.1.0",
+  "description": "Editable manga proof history with exact local snapshots and restore undo",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "draft-history.js",
+    "draft-history.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./draft-history.js",
+    "./style.css": "./draft-history.css",
+    "./demo": "./index.html"
+  }
+}
