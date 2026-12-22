@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-budget-breakdown",
+  "version": "0.1.0",
+  "description": "Editable actual integer-cent budget breakdown with remaining/over-budget totals",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "budget-breakdown"
+  },
+  "files": [
+    "index.html",
+    "budget-breakdown.js",
+    "budget-breakdown.css",
+    "budget-breakdown.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./budget-breakdown.js",
+    "./style.css": "./budget-breakdown.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
