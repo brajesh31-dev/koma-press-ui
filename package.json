@@ -126,6 +126,8 @@
     "metadata-clean-copy",
     "batch-digest-queue",
     "image-matte",
+    "pixel-sampler",
+    "palette-extractor",
     "docs",
     "README.md",
     "LICENSE",
