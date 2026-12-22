@@ -1,0 +1,16 @@
+{
+  "name": "@brajesh31-dev/koma-trail-breadcrumb",
+  "version": "0.1.0",
+  "description": "Responsive semantic breadcrumb with a folding middle index",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "trail-breadcrumb"
+  },
+  "files": ["index.html", "trail-breadcrumb.js", "trail-breadcrumb.css", "*.webp", "README.md", "LICENSE", "NOTICE.md"],
+  "publishConfig": {"access": "public"},
+  "exports": {".": "./trail-breadcrumb.js", "./style.css": "./trail-breadcrumb.css", "./demo": "./index.html"}
+}
