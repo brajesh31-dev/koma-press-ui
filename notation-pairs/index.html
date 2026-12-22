@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>Notation Pairs | Koma Press</title><link rel="stylesheet" href="notation-pairs.css"><script type="module" src="notation-pairs.js"></script></head>
+<body class="notation-demo"><main class="notation-page">
+<header class="notation-mast"><span>KOMA PRESS / CHAPTER NOTES</span><span>87 • TERM–DEFINITION EDITOR</span></header>
+<div class="notation-title"><div><p>EDITORIAL WORKBOOK / ENTRY 87</p><h1>Notation <em>pairs.</em></h1></div><p>Keep editorial terms and their definitions together on the proof sheet.</p></div>
+<figure class="notation-art"><img src="margin-drawers.webp" alt="A manga editor compares paired handwritten note slips beneath a press lamp" width="1248" height="832"><figcaption>ARCHIVE / NOTATION SLIPS</figcaption></figure>
+<form class="notation-form">
+<koma-notation-pairs max-pairs="8">
+<template data-pairs-initial><span data-sample-term="Gutter">The space between neighboring panels.</span><span data-sample-term="Bleed">Artwork beyond the intended trim edge.</span></template>
+<template data-pairs-row>
+<li class="notation-row"><span class="notation-index" data-pair-index aria-hidden="true"></span>
+<div class="notation-term"><label>Term<input type="text" required data-pair-term></label><p data-pair-term-error class="notation-error"></p></div>
+<div class="notation-definition"><label>Definition<textarea rows="2" required data-pair-definition></textarea></label><p data-pair-definition-error class="notation-error"></p></div>
+<button data-pair-delete type="button" class="notation-delete">Remove</button></li>
+</template>
+<ol data-pairs-list class="notation-list" aria-label="Editable term and definition pairs"></ol>
+<div class="notation-tools"><button type="button" data-pair-add disabled>+ Add pair</button><button type="button" data-pair-undo disabled>Undo removal</button></div>
+<p class="notation-status" role="status" data-pairs-status></p>
+</koma-notation-pairs>
+<div class="notation-form-actions"><button type="submit" disabled>Check form data</button><button type="reset">Reset</button></div>
+<p class="notation-demo-status" role="status"></p>
+</form><p class="notation-note">LOCAL PROOF / Terms: up to 32 characters. Definitions: up to 140. Nothing is submitted.</p>
+</main></body></html>
