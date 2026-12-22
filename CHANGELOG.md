@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 29 adds Discount and Tax, Budget Breakdown, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 28 adds Aspect Ratio Calculator, Print Shipping Weight, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 27 adds Reading Session Log, Percentage Calculator, with dedicated original artwork, real behavior and local package verification.
