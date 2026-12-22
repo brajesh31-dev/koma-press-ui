@@ -100,6 +100,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Margin Annotation](margin-annotation/README.md): Attach editable local notes to exact passage IDs.
 - [Press Stopwatch](press-stopwatch/README.md): Time actual elapsed runs, capture laps and split times with pause, resume and reset.
 - [Signature Allocation](signature-allocation/README.md): Transfer whole paper signatures across three piles while conserving the total.
+- [Press Audio Transport](press-audio-transport/README.md): Play, pause, seek and skip a locally generated audio recording.
+- [Paper Measure](paper-measure/README.md): Convert real print length across mm, cm, inches and points.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
