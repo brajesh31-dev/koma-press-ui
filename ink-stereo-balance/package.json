@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-ink-stereo-balance",
+  "version": "0.1.0",
+  "description": "Actual equal-power stereo panning of a locally synthesized tone",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "ink-stereo-balance"
+  },
+  "files": [
+    "index.html",
+    "ink-stereo-balance.js",
+    "ink-stereo-balance.css",
+    "ink-stereo-balance.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./ink-stereo-balance.js",
+    "./style.css": "./ink-stereo-balance.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
