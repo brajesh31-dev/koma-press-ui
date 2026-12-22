@@ -1,0 +1,3 @@
+# Original illustration brief — Chapter Snap
+
+Produce genuine 1440×480 original WebP. A wide independent manga narrative opening panel: a newspaper courier pushes a bicycle through a small seaside street market as shutters open, stalls and tiled roofs arranged in a long horizontal continuous sweep. Five natural vignettes recede along the street, no panel gutters. Black hatched ink on warm ivory, only a muted red scarf and handful of vermilion shop cloths. Keep tactile rough paper and expressive shadows without digital gradients; image focal action remains in the center band on narrow screens. No lettering, logos, existing IP, screen UI, stock art or reuse. Save as `market-serial.webp` and document provenance.
