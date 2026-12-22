@@ -176,6 +176,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Text Emphasis Editor](text-emphasis-editor/README.md): Real selected-text emphasis ranges with overlapping marks and safe literal preview.
 - [Code Wrap Preview](code-wrap-preview/README.md): Actual preformatted code wrapping and measured horizontal overflow.
 - [Manifest Index Export](manifest-index-export/README.md): Actual generated component package index with search and exact JSON download.
+- [Keyboard Shortcut Finder](keyboard-shortcut-finder/README.md): Searchable reference of actual implemented Koma Press keyboard operations.
+- [Shortcut Recorder](shortcut-recorder/README.md): Actual scoped keyboard chord recording, local conflict checks and test action.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
