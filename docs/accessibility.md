@@ -294,3 +294,7 @@ Missing Data Inspector: Labeled editor, explicit state labels, header cells and 
 CSV Import Preview: Labeled paste and file controls, explicit parse errors and accessible preview table.
 
 CSV Export: Native input labels, explicit spreadsheet formula protection, exact textual preview and keyboard-accessible download.
+
+JSON Validator: Labeled multiline input, invalid state and literal parser errors; numeric structure counts available as text.
+
+Delimiter Sniffer: Labeled multiline input; real candidate results, row counts and ambiguity in text; keyboard-accessible inspection.
