@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Proof Tree | Koma Press</title><link rel="stylesheet" href="proof-tree.css"><script type="module" src="proof-tree.js"></script></head>
+<body class="proof-tree-demo"><main class="pt-page"><header class="pt-mast"><span>KOMA PRESS / FILING FLOOR</span><span>93 • TREE VIEW</span></header>
+<div class="pt-title"><div><p>PRODUCTION ARCHIVE / FOLDER 93</p><h1>Proof <em>tree.</em></h1></div><p>Open a branch, then select one proof or folder to see its archive path.</p></div>
+<div class="pt-layout"><figure class="pt-art"><img src="stacked-proofs.webp" alt="A manga archive clerk sorts onion-skin proofs in stacked folders" width="1248" height="832"><figcaption>FILING FLOOR / PROOF DRAWER</figcaption></figure>
+<koma-proof-tree initial="draft">
+<h2 id="entry-list">Issue archive</h2>
+<ul role="tree" aria-labelledby="entry-list" data-proof-tree>
+<li role="treeitem" data-key="cover" aria-expanded="true" aria-labelledby="label-cover"><div class="pt-line" data-tree-line><span class="pt-expander" data-tree-toggle aria-hidden="true">▸</span><span data-tree-label id="label-cover">Cover proofs</span></div>
+<ul role="group"><li role="treeitem" data-key="draft" aria-labelledby="label-draft"><div class="pt-line" data-tree-line><span class="pt-dot" aria-hidden="true">·</span><span data-tree-label id="label-draft">Draft 01</span></div></li>
+<li role="treeitem" data-key="approved" aria-labelledby="label-approved"><div class="pt-line" data-tree-line><span class="pt-dot" aria-hidden="true">·</span><span data-tree-label id="label-approved">Approved cover</span></div></li></ul></li>
+<li role="treeitem" data-key="story" aria-expanded="false" aria-labelledby="label-story"><div class="pt-line" data-tree-line><span class="pt-expander" data-tree-toggle aria-hidden="true">▸</span><span data-tree-label id="label-story">Story folios</span></div>
+<ul role="group" hidden><li role="treeitem" data-key="opening" aria-labelledby="label-opening"><div class="pt-line" data-tree-line><span class="pt-dot" aria-hidden="true">·</span><span data-tree-label id="label-opening">Opening sheet</span></div></li>
+<li role="treeitem" data-key="finale" aria-expanded="false" aria-labelledby="label-finale"><div class="pt-line" data-tree-line><span class="pt-expander" data-tree-toggle aria-hidden="true">▸</span><span data-tree-label id="label-finale">Finale</span></div>
+<ul role="group" hidden><li role="treeitem" data-key="foldout" aria-labelledby="label-foldout"><div class="pt-line" data-tree-line><span class="pt-dot" aria-hidden="true">·</span><span data-tree-label id="label-foldout">Night foldout</span></div></li></ul></li></ul></li>
+<li role="treeitem" data-key="colophon" aria-labelledby="label-colophon"><div class="pt-line" data-tree-line><span class="pt-dot" aria-hidden="true">·</span><span data-tree-label id="label-colophon">Colophon</span></div></li>
+</ul>
+<p class="pt-path"><b>SELECTED PATH</b><output data-tree-path>Cover proofs / Draft 01</output></p>
+</koma-proof-tree></div></main></body></html>
