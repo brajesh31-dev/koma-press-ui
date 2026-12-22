@@ -346,3 +346,7 @@ Hyphenation Proof: Native text input, labeled language/mode and width controls, 
 Font Family Proof: Labeled text, select and range; measured width, height and computed family available in text.
 
 Text Emphasis Editor: Labeled native textarea and named emphasis actions; exact selection range and mark status in text.
+
+Code Wrap Preview: Labeled native text, wrap checkbox and width slider, measured horizontal overflow and preserved literal text.
+
+Manifest Index Export: Labeled search and export scope, explicit counts, exact readable JSON preview and download.
