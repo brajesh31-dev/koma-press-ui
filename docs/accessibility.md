@@ -126,3 +126,19 @@ Form Draft Save: Native fields and consent, exact draft restore, explicit clear 
 Input Mask: Native field, exact unmasked FormData, selection/paste, validation and reset.
 
 Ink Color Input: Native color and hex inputs, actual validity and exact FormData, keyboard/touch and reduced motion.
+
+Viewport Proof: Native slider and width presets, internal scroll, FormData and reduced motion.
+
+Language Selector: Native selector; explicit lang and dir; named value and reset.
+
+Jump to Page: Native number field, keyboard, announced selection, bounded validity.
+
+Horizontal Tab Overflow: Tab semantics, arrow/Home/End, touch and scroll buttons.
+
+Text Direction: Named native radios, independent auto resolution and reset.
+
+Gallery Density: Native radios, exact layout, no focus or order loss.
+
+Cascading Select: Required labeled selects, disabled/empty distinction and reset.
+
+Editable Chip List: Named fields, validation, keyboard and focus restoration.
