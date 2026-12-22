@@ -338,3 +338,7 @@ Reading Focus Mode: Layout changes directly without scroll animation.
 Letter Spacing Proof: Text spacing changes directly, avoiding nonessential motion.
 
 Line Height Proof: Text line height updates directly without animation.
+
+Indentation Proof: Indentation updates directly without animation.
+
+Hyphenation Proof: Text reflows directly, without animation.
