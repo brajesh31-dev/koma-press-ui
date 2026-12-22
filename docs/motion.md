@@ -278,3 +278,7 @@ Deadline Difference: The signed direction indicator gently moves between early, 
 Dataset Diff Table: Changing result rows fade briefly; reduced motion removes animation.
 
 Sparkline: Selected sample moves on the actual plot; reduced motion removes the point transition.
+
+Bar Chart: Bars resize with edited data; reduced motion removes width and position transitions.
+
+Stacked Bars: The grouped colored segments resize when values or legend filters change; reduced motion removes transition.
