@@ -128,6 +128,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Percentage Calculator](percentage-calculator/README.md): Compute percentage of, part as percent and signed relative change with exact local result.
 - [Aspect Ratio Calculator](aspect-ratio-calculator/README.md): Compute exact rounded proportional dimensions with one dimension locked.
 - [Print Shipping Weight](print-shipping-weight/README.md): Estimate paper and packing mass from entered dimensions, GSM, count and tare.
+- [Discount and Tax](discount-tax-calculator/README.md): Calculate unit subtotal, discount, after-discount tax and total with exact cent rounding.
+- [Budget Breakdown](budget-breakdown/README.md): Edit bounded named expenses and calculate actual spent/remaining integer cents.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
