@@ -226,3 +226,7 @@ Metadata-Clean Copy: Native file input, explicit measured PNG limitations, sampl
 Batch Digest Queue: Native file picker and progress, result/status text and cancellation.
 
 Image Matte: Native color/file controls, named presets with aria-pressed, readable selected color and dimensions.
+
+Pixel Sampler: Named X/Y native number fields, keyboard arrow movement, readable color and alpha bytes, pointer/touch alternatives.
+
+Palette Extractor: Native file and maximum-color controls, visible hex/count/percentage text, explicit sampling limitations and download.
