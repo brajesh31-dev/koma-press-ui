@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Manga Timeline · Koma Press</title>
+<link rel="stylesheet" href="./manga-timeline.css"><script type="module" src="./manga-timeline.js"></script></head>
+<body class="timeline-demo"><main class="timeline-sheet">
+<div class="timeline-mast"><span>KOMA PRESS / 30</span><span>PRODUCTION JOURNAL • TIMELINE</span></div>
+<header><p>THE MAKING OF / RIVER LETTERS</p><h1>From script <i>to shelf.</i></h1><p>A fictional manga production journal. Filter the chapters of the work, then read a milestone.</p></header>
+<koma-manga-timeline>
+  <div class="timeline-bar"><label for="timeline-period">Production period</label>
+    <select id="timeline-period"><option value="all">All periods</option><option value="2027-01">January 2027</option><option value="2027-02">February 2027</option><option value="2027-03">March 2027</option><option value="2027-04">April 2027</option></select>
+    <span role="status" data-count>6 milestones</span>
+  </div>
+  <div class="timeline-grid">
+    <nav aria-label="Production milestones">
+      <ol class="timeline-track">
+        <li><time datetime="2027-01-08">08 JAN</time><a href="#tl-script" aria-current="location">Script lock</a></li>
+        <li><time datetime="2027-01-24">24 JAN</time><a href="#tl-thumbs">Thumbnails complete</a></li>
+        <li><time datetime="2027-02-06">06 FEB</time><a href="#tl-ink">Inks delivered</a></li>
+        <li><time datetime="2027-02-25">25 FEB</time><a href="#tl-proof">Proof approved</a></li>
+        <li><time datetime="2027-03-07">07 MAR</time><a href="#tl-bind">First binding</a></li>
+        <li><time datetime="2027-03-19">19 MAR</time><a href="#tl-shelf">Books on shelf</a></li>
+      </ol>
+      <p data-empty hidden>No milestones in this period.</p>
+    </nav>
+    <div class="timeline-details">
+      <article id="tl-script" tabindex="-1"><img src="./draft.webp" alt="" width="512" height="1024"><div><p>01 / WRITING</p><h2>Script lock</h2><p>The last dialogue pass is complete. Page count is now fixed so the artist can map the quiet beats between chapters.</p></div></article>
+      <article id="tl-thumbs" tabindex="-1"><img src="./draft.webp" alt="" width="512" height="1024"><div><p>02 / LAYOUT</p><h2>Thumbnails complete</h2><p>Every spread has a small sketch. The final page turn now lands on the train arriving, rather than on a caption.</p></div></article>
+      <article id="tl-ink" tabindex="-1"><img src="./proof.webp" alt="" width="512" height="1024"><div><p>03 / DRAWING</p><h2>Inks delivered</h2><p>Line art for the full volume is ready. The production pass checks gutters, balloon margins, and black coverage.</p></div></article>
+      <article id="tl-proof" tabindex="-1"><img src="./proof.webp" alt="" width="512" height="1024"><div><p>04 / PRESS</p><h2>Proof approved</h2><p>The revised paper stock holds the gray tones without filling them. The print run uses this checked proof.</p></div></article>
+      <article id="tl-bind" tabindex="-1"><img src="./shelf.webp" alt="" width="512" height="1024"><div><p>05 / BINDERY</p><h2>First binding</h2><p>The stitched sample opens cleanly at the center spread, with the artwork clear of the fold.</p></div></article>
+      <article id="tl-shelf" tabindex="-1"><img src="./shelf.webp" alt="" width="512" height="1024"><div><p>06 / RELEASE</p><h2>Books on shelf</h2><p>Finished copies move from the print shop into the fictional shop’s display window.</p></div></article>
+    </div>
+  </div>
+</koma-manga-timeline>
+</main></body></html>
