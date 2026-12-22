@@ -238,3 +238,7 @@ Channel Inspector: Native channel radios, labeled source and output canvases, re
 Image Overlay: Independent labeled native image inputs, opacity range, output dimensions and valid download.
 
 Image Histogram: Named native bins select, accessible bar buttons and exact counts/percentages with internal scroll.
+
+Recurrence Preview: Native date, frequency and interval fields, validation, explicit monthly clamping and CSV.
+
+Business Day Counter: Named native date inputs and checkbox, ordered bounded range validation, exact FormData and reduced motion.
