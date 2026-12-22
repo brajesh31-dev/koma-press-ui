@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-palette-extractor",
+  "version": "0.1.0",
+  "description": "Rank actual sampled image color buckets and download measured palette",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "palette-extractor"
+  },
+  "files": [
+    "index.html",
+    "palette-extractor.js",
+    "palette-extractor.css",
+    "palette-extractor.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./palette-extractor.js",
+    "./style.css": "./palette-extractor.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
