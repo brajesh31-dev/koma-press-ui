@@ -1,0 +1,79 @@
+body:has(.wizard-sheet) { margin: 0; background: #ebdfc7; color: #201b17; }
+.wizard-sheet {
+  --ink: #201b17;
+  --red: #a92c20;
+  --paper: #fff2d8;
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  width: min(895px, calc(100% - 38px));
+  margin: clamp(15px, 6vw, 62px) auto;
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  box-shadow: 7px 8px var(--ink);
+}
+.wizard-plate { margin: 0; display: grid; grid-template-rows: auto 1fr; background: var(--ink); }
+.wizard-plate p { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 10px; margin: 0; padding: 12px; color: var(--paper); font: bold .72rem/1.25 monospace; letter-spacing: .08em; }
+.wizard-plate img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; }
+.wizard-desk { min-width: 0; padding: clamp(15px, 4vw, 38px); }
+.wizard-desk h1 { margin: 0; font: 900 clamp(3.1rem, 8.5vw, 7rem)/.77 Georgia, serif; letter-spacing: -.085em; }
+.wizard-desk h1 em { color: var(--red); }
+.wizard-desk header p { margin: 15px 0; font: .91rem/1.4 monospace; }
+koma-proof-wizard { --ink: #201b17; --red: #a92c20; --paper: #fff2d8; display: block; }
+koma-proof-wizard [hidden] { display: none; }
+koma-proof-wizard .wizard-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  list-style-position: inside;
+  margin: 0;
+  padding: 0;
+  border: 2px solid var(--ink);
+  font: bold clamp(.68rem, 2.5vw, .87rem)/1.2 monospace;
+}
+koma-proof-wizard .wizard-steps li { padding: 9px 5px; }
+koma-proof-wizard .wizard-steps li + li { border-left: 1px solid var(--ink); }
+koma-proof-wizard [aria-current] { background: var(--red); color: #fff9ea; }
+koma-proof-wizard h2 { margin: 20px 0 14px; font: 700 clamp(1.25rem, 4vw, 1.95rem)/1.15 Georgia, serif; }
+koma-proof-wizard label { display: block; margin: 10px 0 5px; font: bold .84rem/1.25 monospace; }
+koma-proof-wizard :is(input, select) {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid var(--ink);
+  padding: 8px 10px;
+  color: var(--ink);
+  background: #fff9ea;
+  font: 1rem/1.25 system-ui, sans-serif;
+}
+koma-proof-wizard .wizard-nav { display: flex; gap: 10px; margin-top: 18px; border-top: 1px dashed; padding-top: 13px; }
+koma-proof-wizard button {
+  min-height: 44px;
+  padding: 0 12px;
+  border: 2px solid var(--ink);
+  color: var(--ink);
+  background: transparent;
+  font: bold .85rem/1 monospace;
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+koma-proof-wizard button[data-next] { margin-left: auto; background: var(--ink); color: var(--paper); }
+koma-proof-wizard button:hover { color: #fff9ea; background: var(--red); }
+koma-proof-wizard :focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+koma-proof-wizard .wizard-review {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 8px 12px;
+  padding: 11px;
+  margin: 0;
+  border: 2px solid var(--ink);
+  font: .88rem/1.4 monospace;
+}
+koma-proof-wizard dt { font-weight: bold; }
+koma-proof-wizard dd { margin: 0; overflow-wrap: anywhere; white-space: pre-wrap; }
+koma-proof-wizard .wizard-note { font: .82rem/1.4 monospace; }
+@media (max-width: 620px) {
+  .wizard-sheet { grid-template-columns: minmax(0, 1fr); }
+  .wizard-plate img { height: clamp(100px, 30vw, 185px); object-position: 50% 44%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  koma-proof-wizard button { transition: none; }
+}
