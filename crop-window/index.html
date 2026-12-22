@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crop Window • Koma Press UI</title>
+<link rel="stylesheet" href="./crop-window.css">
+<script type="module" src="./crop-window.js"></script>
+</head><body class="cw-demo">
+<main class="cw-page">
+ <header class="cw-mast"><span>KOMA PRESS / IMAGE DESK</span><span>82 / CROP PROOF</span></header>
+ <div class="cw-intro">
+  <div><p>THE CONTACT SHEET</p><h1>Crop <i>Window.</i></h1><span>Frame an image and export exactly the pixels inside the crop.</span></div>
+  <figure><img src="./crop-desk.webp" width="1080" height="450" alt="An inked contact sheet and crop guides on a manga editor’s bench."></figure>
+ </div>
+ <section class="cw-panel" data-crop-window aria-label="Image crop editor">
+  <div class="cw-pick">
+   <label>Choose a local image <input data-file type="file" accept="image/png,image/jpeg,image/webp"></label>
+   <button type="button" data-clear disabled>Clear</button>
+  </div>
+  <div class="cw-work" data-work hidden>
+   <div class="cw-view"><div class="cw-stage" data-stage>
+    <img data-source alt="Uncropped image">
+    <div class="cw-crop" data-crop aria-hidden="true"><span data-resize></span></div>
+   </div></div>
+   <fieldset class="cw-coordinates">
+    <legend>Crop coordinates in image pixels</legend>
+    <label>Left <input data-box="x" type="number" min="0" step="1" inputmode="numeric"></label>
+    <label>Top <input data-box="y" type="number" min="0" step="1" inputmode="numeric"></label>
+    <label>Width <input data-box="width" type="number" min="1" step="1" inputmode="numeric"></label>
+    <label>Height <input data-box="height" type="number" min="1" step="1" inputmode="numeric"></label>
+   </fieldset>
+   <div class="cw-actions"><button type="button" data-undo disabled>Undo crop change</button><button type="button" data-export>Prepare PNG</button><a data-download download="crop.png" hidden>Download PNG</a></div>
+  </div>
+  <p role="status" data-status>Choose a PNG, JPEG, or WebP image. It stays in this browser.</p>
+ </section>
+ <footer class="cw-foot">NO UPLOAD · THE OUTPUT IS A NEW LOCAL PNG</footer>
+</main>
+</body></html>
