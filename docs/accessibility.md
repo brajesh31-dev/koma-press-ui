@@ -54,3 +54,23 @@ Manga Timeline: Native time elements, chronological ordering, real period contro
 Contrast Proof: Native named color inputs, independent ratio math, distinct AA labels for normal and large text, reset.
 
 Paper Layout: Native select and radios, exact millimetres, named form values and reduced motion.
+
+Frame Carousel: Named controls, keyboard and touch navigation, current frame, bounds and reduced motion.
+
+Margin Tooltip: Real description association, role tooltip, keyboard focus, touch, Escape and outside dismissal.
+
+Reference Copy: Native button, exact literal text, honest status and manual selection fallback.
+
+Night Mode Switch: Native switch, visible focus, real color scheme, storage refusal fallback and reduced motion.
+
+Ink Text Limit: Native input, exact byte count, limit validation, clear restores field focus.
+
+Type Scale: Native named slider, precise value, keyboard/touch, reset and reduced motion.
+
+Panel Zoom: Native range, zoom buttons, keyboard/touch pan, bound feedback and reduced motion.
+
+Press Split: Keyboard-accessible separator, native pointer behavior, min/max and specific reset.
+
+Speech Bubble Alignment: Native named choices, exact FormData, keyboard/touch and reduced motion.
+
+Margin Meter: Native range, precise output, keyboard and touch, reset and reduced motion.
