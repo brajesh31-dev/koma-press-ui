@@ -242,3 +242,7 @@ Image Histogram: Named native bins select, accessible bar buttons and exact coun
 Recurrence Preview: Native date, frequency and interval fields, validation, explicit monthly clamping and CSV.
 
 Business Day Counter: Named native date inputs and checkbox, ordered bounded range validation, exact FormData and reduced motion.
+
+Date Range Picker: Native date fields, bounded presets, clear invalid state and exact named FormData.
+
+Schedule Overlap: Four native time controls, readable overlap boundaries and minutes, invalid FormData cleared, reduced motion.
