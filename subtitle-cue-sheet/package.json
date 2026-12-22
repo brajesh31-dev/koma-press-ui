@@ -1,0 +1,13 @@
+{
+  "name": "@brajesh31-dev/koma-subtitle-cue-sheet",
+  "version": "0.1.0",
+  "description": "Accessible local caption cue editor and WebVTT export",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {"type":"git","url":"git+https://github.com/brajesh31-dev/koma-press-ui.git","directory":"subtitle-cue-sheet"},
+  "files": ["index.html", "subtitle-cue-sheet.js", "subtitle-cue-sheet.css", "caption-viewing-desk.webp", "README.md", "LICENSE", "NOTICE.md", "verify.cjs"],
+  "publishConfig": {"access":"public"},
+  "exports": {".":"./subtitle-cue-sheet.js", "./style.css":"./subtitle-cue-sheet.css", "./demo":"./index.html"},
+  "scripts": {"test":"node verify.cjs"}
+}
