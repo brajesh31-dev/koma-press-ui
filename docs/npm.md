@@ -151,6 +151,8 @@ npm pack ./panel-cut
 | [formdata-review](../formdata-review/README.md) | `npm i @brajesh31-dev/koma-formdata-review` |
 | [dirty-state-guard](../dirty-state-guard/README.md) | `npm i @brajesh31-dev/koma-dirty-state-guard` |
 | [proof-selection-limit](../proof-selection-limit/README.md) | `npm i @brajesh31-dev/koma-proof-selection-limit` |
+| [dependent-numeric-bounds](../dependent-numeric-bounds/README.md) | `npm i @brajesh31-dev/koma-dependent-numeric-bounds` |
+| [deadline-difference](../deadline-difference/README.md) | `npm i @brajesh31-dev/koma-deadline-difference` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
