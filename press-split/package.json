@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/koma-press-split",
+  "version": "0.1.0",
+  "description": "Resizable proofing layout with a keyboard-accessible separator",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "press-split"
+  },
+  "files": [
+    "index.html",
+    "press-split.js",
+    "press-split.css",
+    "night-courier.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "exports": {
+    ".": "./press-split.js",
+    "./style.css": "./press-split.css",
+    "./demo": "./index.html"
+  }
+}
