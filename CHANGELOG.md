@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 37 adds Rank with Ties, Missing Data Inspector, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 36 adds Donut Allocation Chart, Heatmap, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 35 adds Bar Chart, Stacked Bars, with dedicated original artwork, real behavior and local package verification.
