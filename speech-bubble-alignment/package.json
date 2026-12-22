@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/koma-speech-bubble-alignment",
+  "version": "0.1.0",
+  "description": "Speech Bubble Alignment for Koma Press UI",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "speech-bubble-alignment"
+  },
+  "files": [
+    "index.html",
+    "speech-bubble-alignment.js",
+    "speech-bubble-alignment.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./speech-bubble-alignment.js",
+    "./style.css": "./speech-bubble-alignment.css",
+    "./demo": "./index.html"
+  }
+}
