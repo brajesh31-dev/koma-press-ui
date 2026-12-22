@@ -310,3 +310,7 @@ Character Category Inspector: Labeled textarea, category and cluster selects, ac
 Tag Cloud Filter: Native pressed buttons and labeled matching mode, real result list and live counts.
 
 Favorite Collection Manager: Labeled search, stable favorite toggles, exact saved list, focus recovery on deletion and a live count.
+
+Recent Item History: Native open buttons with selection indication, ordered recent list, timestamps and live status.
+
+Pinned Quick Actions: Native pin toggles, move buttons and actual action buttons, focus recovery and live status.
