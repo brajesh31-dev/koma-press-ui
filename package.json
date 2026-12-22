@@ -136,6 +136,8 @@
     "business-day-counter",
     "date-range-picker",
     "schedule-overlap",
+    "reading-session-log",
+    "percentage-calculator",
     "docs",
     "README.md",
     "LICENSE",
