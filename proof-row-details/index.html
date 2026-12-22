@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Proof Row Details · Koma Press</title><link rel="stylesheet" href="proof-row-details.css"><script type="module" src="proof-row-details.js"></script></head><body class="pd-demo"><main><header><span>KOMA PRESS / QUALITY DESK</span><span>NO. 92 / INSPECTION</span></header><figure class="pd-scene"><img src="proof-magnifier.webp" alt="A manga proofreader holds a magnifier over a freshly printed page." width="1080" height="720"><figcaption><span>DETAILS IN THE MARGINS</span><h1>Open<br><em>the proof.</em></h1></figcaption></figure><koma-proof-row-details></koma-proof-row-details><p class="pd-foot">EXAMPLE INSPECTION DATA · NOTHING SUBMITTED</p></main><script type="module">
+const el=document.querySelector('koma-proof-row-details');
+el.jobs=[
+{id:'KP-01',title:'Harbor chapter',checks:[{label:'Crop marks',status:'pass',note:'All four corners present.'},{label:'Bleed',status:'review',note:'Outer edge is below 3 mm.'},{label:'Typeface',status:'pass',note:'Embedded in export.'}]},
+{id:'KP-02',title:'Last train cover',checks:[{label:'Ink registration',status:'pass',note:'Alignment confirmed.'},{label:'Fold',status:'pass',note:'Spine allowance measured.'}]},
+{id:'KP-03',title:'Fern endpaper',checks:[{label:'Paper grain',status:'unknown',note:'No measurement supplied.'},{label:'Image resolution',status:'review',note:'Inspect small halftone texture.'}]}
+];
+</script></body></html>
