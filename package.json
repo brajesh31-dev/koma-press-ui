@@ -162,6 +162,8 @@
     "csv-export",
     "json-validator",
     "delimiter-sniffer",
+    "text-find-replace",
+    "multi-step-undo-redo",
     "docs",
     "README.md",
     "LICENSE",
