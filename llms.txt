@@ -154,6 +154,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Multi-step Undo/Redo](multi-step-undo-redo/README.md): Bounded automatic edit history with actual multi-step undo, redo and branching.
 - [Duplicate List Checker](duplicate-list-checker/README.md): Actual duplicate grouping with optional normalization and original row references.
 - [Character Category Inspector](character-category-inspector/README.md): Grapheme segmentation with Unicode category analysis and exact selected cluster code points.
+- [Tag Cloud Filter](tag-cloud-filter/README.md): Multi-tag AND/OR filters with real facet counts and result membership.
+- [Favorite Collection Manager](favorite-collection-manager/README.md): Multi-item favorites collection independent of a single bookmark toggle.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
