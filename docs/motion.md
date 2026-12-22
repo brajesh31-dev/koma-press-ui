@@ -14,3 +14,15 @@ Gutter Fold: matching paper creases and actual disclosure geometry expand in eit
 Print Count: the paper stack responds to the actual native integer value; adding or subtracting updates the exact subtotal immediately, and the geometry reverses continuously. Invalid input yields no price rather than a fictitious value.
 
 Ink Compare: aligned before and screentone plates are revealed by the real native range value, following pointer and keyboard in either direction without an animation queue.
+
+Ink Toast: real notices arrive as stamped slips; timers pause on focus and hover, and dismissal removes the actual notice. Motion is not the only indication of status.
+
+Chapter Pagination: each page navigates to a real addressable slice; the number registration shift follows the new index, including reverse and browser history changes.
+
+Sealed Password: the wax seal indicates whether the native password input is masked. Re-sealing reverses the effect without altering text or caret.
+
+Drop Proof: the slot responds to local drop state; verified decoded files appear in the proof rack, and removal revokes their temporary object URLs.
+
+Edition Select: selecting activates the real named native radio and updates the printed proof ticket. Unavailable editions cannot be selected; reset restores the initial choice.
+
+Reading Progress: vermilion ink tracks the measured scroll position. First/end controls move the actual reading region, scroll and jump in both directions, and reduced motion removes smooth scrolling.
