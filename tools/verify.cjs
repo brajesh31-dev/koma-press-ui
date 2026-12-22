@@ -64,6 +64,8 @@ try {
  await require("../paper-bookmark/verify.cjs")(page,base,width);
  await require("../chapter-pagination/verify.cjs")(page,base,width);
  assert.deepEqual(errors,[]);
+ await require("../ledger-sort/verify.cjs")(page,base,width);
+ assert.deepEqual(errors,[]);
  await context.close();
  }
  await require("../station-nav/verify.cjs")(browser,base);
