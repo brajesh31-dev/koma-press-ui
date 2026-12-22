@@ -1,0 +1,21 @@
+{
+  "name": "@brajesh31-dev/koma-viewport-proof",
+  "version": "0.1.0",
+  "description": "Resize an actual manga proof container with presets and a native width slider",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "viewport-proof"
+  },
+  "files": ["index.html", "viewport-proof.js", "viewport-proof.css", "crop-table.webp", "README.md", "LICENSE", "NOTICE.md", "verify.cjs"],
+  "exports": {
+    ".": "./viewport-proof.js",
+    "./style.css": "./viewport-proof.css",
+    "./demo": "./index.html"
+  },
+  "scripts": { "test": "node verify.cjs" },
+  "publishConfig": { "access": "public" }
+}
