@@ -160,6 +160,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Pinned Quick Actions](pinned-quick-actions/README.md): Custom pinned action toolbar with real document transformations and ordering.
 - [List Grouping](list-grouping/README.md): Actual record grouping by chosen key with group counts and expansion controls.
 - [Overflow Action Toolbar](overflow-action-toolbar/README.md): Responsive measured toolbar moves real action buttons into an accessible disclosure.
+- [Side Sheet](side-sheet/README.md): Native modal side drawer editing actual local record with commit/cancel.
+- [Native Popover Action](native-popover-action/README.md): Native auto popover with real proof status selection and light dismissal.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
