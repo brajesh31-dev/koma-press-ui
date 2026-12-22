@@ -1,0 +1,28 @@
+{
+  "name": "@brajesh31-dev/koma-local-file-digest",
+  "version": "0.1.0",
+  "description": "Local File Digest for Koma Press UI",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "local-file-digest"
+  },
+  "files": [
+    "index.html",
+    "local-file-digest.js",
+    "local-file-digest.css",
+    "*.webp",
+    "NOTICE.md",
+    "README.md",
+    "LICENSE",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./local-file-digest.js",
+    "./style.css": "./local-file-digest.css",
+    "./demo": "./index.html"
+  }
+}
