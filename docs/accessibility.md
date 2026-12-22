@@ -250,3 +250,7 @@ Schedule Overlap: Four native time controls, readable overlap boundaries and min
 Reading Session Log: Named title input, start/stop, individually labeled remove controls, storage availability status and total.
 
 Percentage Calculator: Native mode selector and numeric fields, nonzero denominator validation, exact FormData and reduced motion.
+
+Aspect Ratio Calculator: Native ratio and dimension inputs, width/height lock, invalid result removes FormData.
+
+Print Shipping Weight: Native bounded numeric controls, whole sheet quantity, actual estimated grams/kg and valid FormData.
