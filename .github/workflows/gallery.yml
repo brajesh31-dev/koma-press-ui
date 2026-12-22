@@ -17,13 +17,18 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Verify catalog and local assets
         run: node tools/verify-catalog.cjs
-      - name: Verify interactive demos
+      - name: Install browser test runtime
+        timeout-minutes: 6
         run: |
-          npm install --prefix "$RUNNER_TEMP/koma-press-browser" --ignore-scripts --no-audit --no-fund playwright@1.56.0
-          "$RUNNER_TEMP/koma-press-browser/node_modules/.bin/playwright" install --with-deps chromium
+          npm install --prefix "$RUNNER_TEMP/koma-press-browser" --ignore-scripts --no-audit --no-fund --fetch-retries=2 --fetch-timeout=60000 playwright@1.56.0
+          "$RUNNER_TEMP/koma-press-browser/node_modules/.bin/playwright" install --with-deps --only-shell chromium
+      - name: Verify interactive demos
+        timeout-minutes: 6
+        run: |
           export PLAYWRIGHT_MODULE="$RUNNER_TEMP/koma-press-browser/node_modules/playwright"
           node tools/verify.cjs
       - name: Verify clean npm installs
+        timeout-minutes: 8
         run: bash tools/verify-pack.sh
       - name: Stage public gallery
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -47,13 +52,17 @@ jobs:
         shard: [0, 1, 2, 3]
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Install browser test runtime
+        timeout-minutes: 6
+        run: |
+          npm install --prefix "$RUNNER_TEMP/koma-press-browser" --ignore-scripts --no-audit --no-fund --fetch-retries=2 --fetch-timeout=60000 playwright@1.56.0
+          "$RUNNER_TEMP/koma-press-browser/node_modules/.bin/playwright" install --with-deps --only-shell chromium
       - name: Verify shard
+        timeout-minutes: 10
         env:
           KOMA_SHARD_INDEX: ${{ matrix.shard }}
           KOMA_SHARD_COUNT: 4
         run: |
-          npm install --prefix "$RUNNER_TEMP/koma-press-browser" --ignore-scripts --no-audit --no-fund playwright@1.56.0
-          "$RUNNER_TEMP/koma-press-browser/node_modules/.bin/playwright" install --with-deps chromium
           export PLAYWRIGHT_MODULE="$RUNNER_TEMP/koma-press-browser/node_modules/playwright"
           bash tools/verify-standalone.sh
   deploy:
