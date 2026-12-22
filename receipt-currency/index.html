@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Receipt Currency · Koma Press</title><link rel="stylesheet" href="./receipt-currency.css"><script type="module" src="./receipt-currency.js"></script></head>
+<body class="currency-demo"><main class="currency-sheet">
+<div class="currency-mast"><span>KOMA PRESS / 52</span><span>EXCHANGE DESK • FORMATTING</span></div>
+<header><p>STATION COUNTER / RECEIPT PROOF</p><h1>Print the <i>amount.</i></h1><p>Same amount, different formatting. Change the locale or currency label to see how it prints.</p></header>
+<koma-receipt-currency>
+  <form>
+    <div class="currency-desk">
+      <figure class="currency-art"><img src="./exchange-counter.webp" alt="" width="1024" height="1536"><figcaption>01 / STATION EXCHANGE COUNTER</figcaption></figure>
+      <div class="currency-controls">
+        <label for="currency-locale">Locale</label>
+        <select id="currency-locale" name="locale"><option value="en-US">English · United States</option><option value="de-DE">German · Germany</option><option value="ja-JP">Japanese · Japan</option><option value="en-IN">English · India</option><option value="ar-EG">Arabic · Egypt</option></select>
+        <label for="currency-code">Currency label</label>
+        <select id="currency-code" name="currency"><option value="USD">USD · US dollar</option><option value="EUR">EUR · Euro</option><option value="JPY">JPY · Japanese yen</option><option value="INR">INR · Indian rupee</option><option value="EGP">EGP · Egyptian pound</option></select>
+        <p class="currency-hint">Fixed sample: 123456.78. Always two decimal places. No exchange rate or conversion is applied.</p>
+        <div class="currency-receipt">
+          <span>AMOUNT / <span data-code>USD</span></span>
+          <output for="currency-locale currency-code" aria-label="Formatted receipt amount"><bdi data-value>$123,456.78</bdi></output>
+        </div>
+        <div class="currency-actions">
+          <button type="reset">Reset</button>
+          <button type="button" data-copy>Copy amount</button>
+        </div>
+        <p class="currency-status" data-status role="status"></p>
+      </div>
+    </div>
+  </form>
+</koma-receipt-currency>
+</main></body></html>
