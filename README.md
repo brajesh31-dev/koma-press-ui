@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-106 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+108 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -153,6 +153,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Interval Cues | Run a genuine timed sequence of work and rest phases with skip and rounds | [Open](./interval-cues/index.html) | [Folder](./interval-cues) |
 | Ink Stereo Balance | Adjust real equal-power stereo output between left and right audio channels | [Open](./ink-stereo-balance/index.html) | [Folder](./ink-stereo-balance) |
 | Tape Loop Region | Set valid start and end bounds for real repeating local PCM playback | [Open](./tape-loop-region/index.html) | [Folder](./tape-loop-region) |
+| Press Playback Rate | Change actual local audio playback speed and compare listening time with recording position | [Open](./press-playback-rate/index.html) | [Folder](./press-playback-rate) |
+| Waveform Cut | Select, audition and download exact sample bounds as a WAV | [Open](./waveform-cut/index.html) | [Folder](./waveform-cut) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -266,6 +268,8 @@ npm pack ./press-countdown
 npm pack ./interval-cues
 npm pack ./ink-stereo-balance
 npm pack ./tape-loop-region
+npm pack ./press-playback-rate
+npm pack ./waveform-cut
 npm pack
 ```
 
