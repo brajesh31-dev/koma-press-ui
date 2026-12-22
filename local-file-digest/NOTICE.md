@@ -1,0 +1,1 @@
+Local File Digest was made for Koma Press UI. proof-inspector.webp was generated for this component using OpenAI image generation, without supplied external imagery or existing characters. See LICENSE for the component code.
