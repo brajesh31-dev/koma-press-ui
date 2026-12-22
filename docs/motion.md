@@ -38,3 +38,19 @@ Cut Confirm: The cut removes a real local draft and Undo restores its identical 
 Calendar Ticket: The printed ticket reflects the actual validated dates and stamps a local draft only; reset reverses the commitment.
 
 Panel Order: Original individual frames move in actual DOM order via FLIP; pointer drop commits, Escape cancels and Undo reverses.
+
+Print Rating: Selected ink marks reflect the genuine rating and clear through reset.
+
+Proof Wizard: The current proof stage changes only after actual validation; Back reverses without losing values.
+
+Ink Tag Input: Ink labels appear only for genuinely added tags; removal and clear update the real field.
+
+Ink Address: Visual ink slots follow actual native text; invalid input gets no proof stamp.
+
+Receipt Reveal: Perforated paper unfolds and folds the actual itemized receipt; print reproduces truthful data.
+
+Manga Timeline: Ink track follows the selected anchor and can reverse; filters update actual visible events.
+
+Contrast Proof: The proof responds to actual selected colors and computed contrast; swap reverses the scheme.
+
+Paper Layout: The same sheet resizes from real width and height; reset restores default geometry.
