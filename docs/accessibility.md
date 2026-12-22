@@ -326,3 +326,7 @@ Native Popover Action: Native popover and invoker, keyboard-accessible status ch
 Dismissible Banner: Labeled notice, distinct dismiss/restore controls, focus management and status for storage availability.
 
 Keyboard Focus Order Inspector: Explicit start/end, native controls, no focus trap; reports actual steps and missing controls as text.
+
+Sticky Action Header: Labeled scroll region, native previous/next and review controls, active station/status in text.
+
+Nested Mega Menu: Native disclosure buttons with aria-expanded/controls, nested group focus and destination heading focus.
