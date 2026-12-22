@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Type Scale | Koma Press UI</title><link rel="stylesheet" href="./type-scale.css"><script type="module" src="./type-scale.js"></script></head>
+<body><main class="sheet">
+<header class="masthead"><span>KOMA PRESS UI</span><span>COMPOSING ROOM</span></header>
+<div class="layout"><section class="work" aria-labelledby="title">
+<h1 id="title">Type<br>Scale</h1>
+<p>Set the reading size for this proof.</p>
+<form data-scale>
+  <div class="size-label"><label for="size">Text size</label><output for="size" data-size aria-live="off">100%</output></div>
+  <input id="size" type="range" min="80" max="160" step="5" value="100" aria-valuetext="100 percent">
+  <div class="bounds" aria-hidden="true"><span>80%</span><span>160%</span></div>
+  <div class="actions"><button type="reset">Reset size</button></div>
+</form>
+<article class="proof" data-proof aria-labelledby="proof-title"><h2 id="proof-title">The dawn edition</h2><p>Over the rooftops, the first light found the pressroom window. Below, the street was still quiet enough to hear a page turn.</p></article>
+</section><figure><img src="./dawn-edition.webp" alt="" width="400" height="600"><figcaption>A view from the composing room</figcaption></figure></div>
+</main></body></html>
