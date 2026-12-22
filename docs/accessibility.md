@@ -38,3 +38,19 @@ Cut Confirm: Native modal, default Cancel focus, Escape/focus restoration and me
 Calendar Ticket: Native named date inputs, ordering, min/max, blank validation, inclusive day count, form data and reset.
 
 Panel Order: Native ordered list and grip buttons; arrows or Home/End reorder, touch/pointer drag, status and real named hidden field.
+
+Print Rating: Native radio choices, keyboard/touch, exact named form value, reset and reduced motion.
+
+Proof Wizard: Native labels and validity, focus and keyboard steps, preserved FormData and local review.
+
+Ink Tag Input: Keyboard and touch, validation, duplicates, Backspace, safe literal labels, reset and focus.
+
+Ink Address: Native field and exact FormData, paste and selection, meaningful validation, reset and reduced motion.
+
+Receipt Reveal: Native details/summary, keyboard/touch, accurate totals and reduced motion.
+
+Manga Timeline: Native time elements, chronological ordering, real period controls, keyboard/touch and selected anchor.
+
+Contrast Proof: Native named color inputs, independent ratio math, distinct AA labels for normal and large text, reset.
+
+Paper Layout: Native select and radios, exact millimetres, named form values and reduced motion.
