@@ -169,6 +169,8 @@ npm pack ./panel-cut
 | [multi-step-undo-redo](../multi-step-undo-redo/README.md) | `npm i @brajesh31-dev/koma-multi-step-undo-redo` |
 | [duplicate-list-checker](../duplicate-list-checker/README.md) | `npm i @brajesh31-dev/koma-duplicate-list-checker` |
 | [character-category-inspector](../character-category-inspector/README.md) | `npm i @brajesh31-dev/koma-character-category-inspector` |
+| [tag-cloud-filter](../tag-cloud-filter/README.md) | `npm i @brajesh31-dev/koma-tag-cloud-filter` |
+| [favorite-collection-manager](../favorite-collection-manager/README.md) | `npm i @brajesh31-dev/koma-favorite-collection-manager` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
