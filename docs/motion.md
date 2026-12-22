@@ -310,3 +310,7 @@ Character Category Inspector: Selected cluster proof changes on input; no animat
 Tag Cloud Filter: Tags resize by real counts and selected states; reduced motion removes transitions.
 
 Favorite Collection Manager: Collection items settle when added and removed; reduced motion disables animation.
+
+Recent Item History: Recent items settle into their actual recency order; reduced motion disables animation.
+
+Pinned Quick Actions: Pinned action rows settle after changes, disabled under reduced motion.
