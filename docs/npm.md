@@ -133,6 +133,8 @@ npm pack ./panel-cut
 | [palette-extractor](../palette-extractor/README.md) | `npm i @brajesh31-dev/koma-palette-extractor` |
 | [image-resize](../image-resize/README.md) | `npm i @brajesh31-dev/koma-image-resize` |
 | [channel-inspector](../channel-inspector/README.md) | `npm i @brajesh31-dev/koma-channel-inspector` |
+| [image-overlay](../image-overlay/README.md) | `npm i @brajesh31-dev/koma-image-overlay` |
+| [image-histogram](../image-histogram/README.md) | `npm i @brajesh31-dev/koma-image-histogram` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
