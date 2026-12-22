@@ -278,3 +278,7 @@ Deadline Difference: Native labeled date-time fields, explicit timezone, live te
 Dataset Diff Table: Labeled inputs, real table with headers and status text; change classes never depend on color alone.
 
 Sparkline: Labeled input and native sample slider, text summary and complete accessible sample list.
+
+Bar Chart: Labeled native number fields, keyboard-activated bar buttons, exact values and live selection summary.
+
+Stacked Bars: Labeled number fields, native checkboxes, numeric totals and direct text segment values; color never conveys category alone.
