@@ -11,7 +11,7 @@ bash tools/verify-standalone.sh
 bash tools/verify-pack.sh
 ```
 
-The catalog gate checks exact gallery/manifest membership, unique npm names, local exports/assets, valid WebP headers, notices and absence of runtime package dependencies or remote executable script tags. These structural checks are not a full vulnerability audit.
+The catalog gate checks exact gallery/manifest membership, unique npm names, generated catalog index parity, local exports/assets, valid WebP headers, notices and absence of runtime package dependencies or remote executable script tags. These structural checks are not a full vulnerability audit.
 
 Browser tests exercise actual intermediate and final state at 930, 390 and 320 CSS pixels with keyboard, pointer, emulated touch and reduced-motion coverage. The package gate installs each component and the umbrella offline, then compares runtime files byte-for-byte.
 
