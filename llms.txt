@@ -148,6 +148,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Missing Data Inspector](missing-data-inspector/README.md): Actual absent/null/blank versus zero/false/present classifications with filters.
 - [CSV Import Preview](csv-import-preview/README.md): Local CSV file or text parser with quoted cells, column checks and accessible preview.
 - [CSV Export](csv-export/README.md): Editable local records with RFC-style quoted CSV, optional formula protection and actual download.
+- [JSON Validator](json-validator/README.md): Native JSON syntax validation with actual structure statistics and parser diagnostics.
+- [Delimiter Sniffer](delimiter-sniffer/README.md): Quote-aware delimiter evidence and conservative ambiguous or inconsistent detection.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
