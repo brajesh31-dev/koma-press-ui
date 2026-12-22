@@ -156,3 +156,17 @@ Press Weekdays: Date chips reflect the selected days and interval.
 Imprint Month: Month matrix browse and reversible year changes preserve selection.
 
 Edition Week: Week navigation crosses calendar years without invalid week 53.
+
+Press Slot Grid: Only open slots select; unknown/full/closed stay distinct.
+
+Image Inspector: A selected local file updates verified metadata.
+
+Crop Window: Crop rectangle moves and resizes within source bounds; undo reverses.
+
+Turn Negative: The same image transforms by quarter-turns and displayed-axis flips.
+
+Press Compression: Quality changes encode the latest local result and show real bytes.
+
+Export Filename: The filename preview changes with basename and fixed extension.
+
+Attachment Sequence: Move up/down and undo change exact file order, not merely labels.
