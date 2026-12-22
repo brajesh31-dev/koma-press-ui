@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-donut-allocation-chart",
+  "version": "0.1.0",
+  "description": "Actual proportional allocation ring, numeric table and category selection",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "donut-allocation-chart"
+  },
+  "files": [
+    "index.html",
+    "donut-allocation-chart.js",
+    "donut-allocation-chart.css",
+    "donut-allocation-chart.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./donut-allocation-chart.js",
+    "./style.css": "./donut-allocation-chart.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
