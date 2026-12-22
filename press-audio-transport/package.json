@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-press-audio-transport",
+  "version": "0.1.0",
+  "description": "Real playback, pause, seek and generated press PCM rhythm",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "press-audio-transport"
+  },
+  "files": [
+    "index.html",
+    "press-audio-transport.js",
+    "press-audio-transport.css",
+    "press-audio-transport.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./press-audio-transport.js",
+    "./style.css": "./press-audio-transport.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
