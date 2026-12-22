@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-heatmap",
+  "version": "0.1.0",
+  "description": "Editable numeric heatmap with keyboard cell selection, fixed scale and exact values",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "heatmap"
+  },
+  "files": [
+    "index.html",
+    "heatmap.js",
+    "heatmap.css",
+    "heatmap.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./heatmap.js",
+    "./style.css": "./heatmap.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
