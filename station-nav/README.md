@@ -1,0 +1,5 @@
+# Station Nav
+A responsive semantic navigation bar in the visual world of a railway manga bookshop. Actual links retain normal hash navigation. On desktop the active location carries a printed red ink underline; on mobile, the three menu strokes fold into a cross and the actual links unfold. A second press or Escape reverses the fold, with focus returned to the trigger. Choosing a mobile link closes the menu and focuses the linked section. Resize restores the desktop layout. No network call is made and the demo shop is fictional.
+
+## Use
+Install the local archive with npm pack from this folder; planned package name @brajesh31-dev/koma-station-nav (not yet published). Import station-nav.js and station-nav.css. Use a koma-station-nav element with the brand/link markup demonstrated in index.html; supply real unique heading targets. No dependencies. The disclosure uses a native button, aria-expanded, inert when closed and aria-current on the active anchor. Reduced motion removes transitions. Original generated bookshop illustration is included as WebP.
