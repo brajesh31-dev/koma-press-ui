@@ -326,3 +326,7 @@ Native Popover Action: Popover tray reveals with a short fade, disabled under re
 Dismissible Banner: Restored banner unfolds with a brief reveal; reduced motion disables animation.
 
 Keyboard Focus Order Inspector: Recorded focus list updates in place; no nonessential motion.
+
+Sticky Action Header: Station scrolling is smooth only when reduced motion is not requested.
+
+Nested Mega Menu: Disclosure panel reveals briefly; reduced motion removes animation.
