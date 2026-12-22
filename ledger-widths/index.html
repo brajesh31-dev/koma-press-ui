@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ledger Widths · Koma Press UI</title>
+  <link rel="stylesheet" href="./ledger-widths.css">
+  <script type="module" src="./ledger-widths.js"></script>
+</head>
+<body class="ledger-widths-page">
+<main class="ledger-widths-board">
+  <header class="ledger-widths-mast"><span>KOMA PRESS / DATA TABLES</span><span>LEDGER 091</span></header>
+  <div class="ledger-widths-intro">
+    <header><p class="ledger-widths-kicker">THE RULING BENCH</p><h1>Ledger <em>Widths.</em></h1><p>Adjust the real columns without changing the rows. Wide tables scroll inside the bench.</p></header>
+    <figure class="ledger-widths-plate"><img src="./ledger-ruling-table.webp" alt="" decoding="async"><figcaption>FIG. 91 / RULING A PROOF LEDGER</figcaption></figure>
+  </div>
+  <koma-ledger-widths>
+    <div class="ledger-widths-top">
+      <p id="ledger-widths-help">Drag a header rule, or use Left and Right arrows or numeric widths. Escape cancels a drag.</p>
+      <div class="ledger-widths-actions"><button type="button" data-undo disabled>Undo width</button><button type="button" data-reset>Reset widths</button></div>
+    </div>
+    <div class="ledger-widths-scroll" role="region" aria-label="Scrollable issue ledger" aria-describedby="ledger-widths-help" tabindex="0">
+      <table>
+        <caption>Print queue</caption>
+        <colgroup>
+          <col data-column="proof" data-width="188" data-min="125" data-max="315">
+          <col data-column="state" data-width="150" data-min="112" data-max="280">
+          <col data-column="bench" data-width="162" data-min="118" data-max="300">
+        </colgroup>
+        <thead><tr>
+          <th scope="col">Proof title <span data-handle="proof" tabindex="0" role="separator" aria-orientation="vertical" aria-label="Resize Proof title"></span></th>
+          <th scope="col">Plate status <span data-handle="state" tabindex="0" role="separator" aria-orientation="vertical" aria-label="Resize Plate status"></span></th>
+          <th scope="col">Next bench <span data-handle="bench" tabindex="0" role="separator" aria-orientation="vertical" aria-label="Resize Next bench"></span></th>
+        </tr></thead>
+        <tbody>
+          <tr><th scope="row">Riverside cover</th><td>Second pass</td><td>Proofroom</td></tr>
+          <tr><th scope="row">Quiet street inserts</th><td>Checked</td><td>Folding desk</td></tr>
+          <tr><th scope="row">Evening train credits</th><td>Awaiting type</td><td>Composing desk</td></tr>
+          <tr><th scope="row">Market scene plate</th><td>Drying</td><td>Archive</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <fieldset class="ledger-widths-fields">
+      <legend>Column widths in pixels</legend>
+      <label>Proof title <input data-width="proof" type="number" inputmode="numeric"></label>
+      <label>Plate status <input data-width="state" type="number" inputmode="numeric"></label>
+      <label>Next bench <input data-width="bench" type="number" inputmode="numeric"></label>
+    </fieldset>
+    <p class="ledger-widths-status" role="status" aria-live="polite"></p>
+  </koma-ledger-widths>
+</main>
+</body>
+</html>
