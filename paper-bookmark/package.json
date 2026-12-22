@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-paper-bookmark",
+  "version": "0.1.0",
+  "description": "An accessible manga-paper bookmark toggle with optional local persistence",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "paper-bookmark.js",
+    "paper-bookmark.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./paper-bookmark.js",
+    "./style.css": "./paper-bookmark.css",
+    "./demo": "./index.html"
+  }
+}
