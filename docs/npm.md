@@ -155,6 +155,8 @@ npm pack ./panel-cut
 | [deadline-difference](../deadline-difference/README.md) | `npm i @brajesh31-dev/koma-deadline-difference` |
 | [dataset-diff-table](../dataset-diff-table/README.md) | `npm i @brajesh31-dev/koma-dataset-diff-table` |
 | [sparkline](../sparkline/README.md) | `npm i @brajesh31-dev/koma-sparkline` |
+| [bar-chart](../bar-chart/README.md) | `npm i @brajesh31-dev/koma-bar-chart` |
+| [stacked-bars](../stacked-bars/README.md) | `npm i @brajesh31-dev/koma-stacked-bars` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
