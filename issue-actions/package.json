@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-issue-actions",
+  "version": "0.1.0",
+  "description": "Accessible contextual action menu with native controls and manga issue-ticket choreography",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "issue-actions.js",
+    "issue-actions.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./issue-actions.js",
+    "./style.css": "./issue-actions.css",
+    "./demo": "./index.html"
+  }
+}
