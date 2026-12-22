@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Draft History · Koma Press UI</title>
+<link rel="stylesheet" href="./draft-history.css">
+<script type="module" src="./draft-history.js"></script>
+</head><body class="dh-demo">
+<main class="dh-page">
+ <div class="dh-imprint"><span>KOMA PRESS / EDITORIAL</span><span>44 / PROOF DESK</span></div>
+ <header class="dh-cover">
+  <div><p>MARKS IN THE MARGIN</p><h1>Draft <i>History.</i></h1></div>
+  <figure><img src="./editing-desk.webp" width="680" height="1020" alt="Pencil and stacks of manga proofs on a slanted editing desk."></figure>
+ </header>
+ <koma-draft-history>
+  <noscript>Enable JavaScript to edit draft text and manage snapshots.</noscript>
+ </koma-draft-history>
+ <footer class="dh-footer">SAMPLE TEXT · IN MEMORY ONLY · NOTHING UPLOADED</footer>
+</main>
+<script type="module">
+await customElements.whenDefined('koma-draft-history');
+const history=document.querySelector('koma-draft-history');
+history.draft='The lamps went out. The rain went on.';
+history.save('First proof');
+history.draft='The lamps went out in order, from the bridge to the corner shop.';
+history.save('Bridge revision');
+history.draft='The last lamp went out at the corner shop. Rain kept time on the awning.';
+</script></body></html>
