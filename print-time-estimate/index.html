@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Print Time Estimate · Koma Press</title>
+  <link rel="stylesheet" href="./print-time-estimate.css">
+  <script type="module" src="./print-time-estimate.js"></script>
+</head>
+<body class="estimate-demo">
+  <main class="estimate">
+    <header>
+      <div>
+        <p>KOMA PRESS / PRODUCTION FLOOR</p>
+        <h1>Print time<br><em>estimate.</em></h1>
+      </div>
+      <img src="./press-roller.webp" alt="Letterpress rollers feeding paper on the print floor" width="1248" height="832">
+    </header>
+    <form data-print-estimate aria-describedby="print-formula">
+      <p id="print-formula">Pages × copies ÷ pages printed per minute.</p>
+      <div class="fields">
+        <label for="pages">Pages per copy
+          <input id="pages" name="pages" type="number" min="1" max="9007199254740991" step="1" value="24" required>
+        </label>
+        <label for="copies">Copies
+          <input id="copies" name="copies" type="number" min="1" max="9007199254740991" step="1" value="50" required>
+        </label>
+        <label for="rate">Pages printed per minute
+          <input id="rate" name="rate" type="number" min="0" step="any" value="120" required>
+        </label>
+      </div>
+      <div class="actions">
+        <button type="submit">Estimate print time</button>
+        <button type="reset">Reset</button>
+      </div>
+      <output for="pages copies rate">Enter a print run to estimate its duration.</output>
+      <p class="estimate-note">Steady-rate printing only. Setup, interruptions, and drying are not included.</p>
+    </form>
+  </main>
+</body>
+</html>
