@@ -186,6 +186,8 @@
     "hyphenation-proof",
     "font-family-proof",
     "text-emphasis-editor",
+    "code-wrap-preview",
+    "manifest-index-export",
     "docs",
     "README.md",
     "LICENSE",
