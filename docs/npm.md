@@ -135,6 +135,8 @@ npm pack ./panel-cut
 | [channel-inspector](../channel-inspector/README.md) | `npm i @brajesh31-dev/koma-channel-inspector` |
 | [image-overlay](../image-overlay/README.md) | `npm i @brajesh31-dev/koma-image-overlay` |
 | [image-histogram](../image-histogram/README.md) | `npm i @brajesh31-dev/koma-image-histogram` |
+| [recurrence-preview](../recurrence-preview/README.md) | `npm i @brajesh31-dev/koma-recurrence-preview` |
+| [business-day-counter](../business-day-counter/README.md) | `npm i @brajesh31-dev/koma-business-day-counter` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
