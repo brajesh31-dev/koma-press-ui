@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 14 adds Press Stopwatch, Signature Allocation, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 13 adds Proof Tree, Binding Checklist, Press File Intake, Chapter Snap, Animation Timeline, Margin Annotation, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 12 adds Notation Pairs, Proof Lanes, Proof Row Select, Proof Cell Edit, Ledger Widths, Proof Row Details, with dedicated original artwork, real behavior and local package verification.
