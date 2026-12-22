@@ -1,0 +1,30 @@
+{
+  "name": "@brajesh31-dev/koma-crop-window",
+  "version": "0.1.0",
+  "description": "Local image cropping with source-pixel coordinates and real PNG export",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "crop-window.js",
+    "crop-window.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./crop-window.js",
+    "./style.css": "./crop-window.css",
+    "./demo": "./index.html"
+  }
+}
