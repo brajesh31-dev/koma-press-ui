@@ -314,3 +314,7 @@ Favorite Collection Manager: Collection items settle when added and removed; red
 Recent Item History: Recent items settle into their actual recency order; reduced motion disables animation.
 
 Pinned Quick Actions: Pinned action rows settle after changes, disabled under reduced motion.
+
+List Grouping: Group disclosures use native open state without motion.
+
+Overflow Action Toolbar: Preview style updates from actions; no nonessential movement.
