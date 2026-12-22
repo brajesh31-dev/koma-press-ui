@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/koma-image-matte",
+  "version": "0.1.0",
+  "description": "Actual alpha composite of local image over opaque matte and JPEG download",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "image-matte"
+  },
+  "files": [
+    "index.html",
+    "image-matte.js",
+    "image-matte.css",
+    "image-matte.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./image-matte.js",
+    "./style.css": "./image-matte.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
