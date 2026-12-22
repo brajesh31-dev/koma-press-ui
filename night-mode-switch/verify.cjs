@@ -19,8 +19,13 @@ module.exports=async function verifyNightModeSwitch(page,base,width){
  assert.equal(await root.getAttribute('data-theme-source'),'manual');
  assert.equal(await color(),day);
  assert.equal(await control.isChecked(),false);
- await control.focus();await control.press('Space');
- // Native checkbox keyboard activation may finish just after the key event returns.
+ // Navigate by keyboard from the enabled Follow device control, then verify the actual focused switch.
+ // Test actual keydown/up on the focused native switch, including touch-capable Chromium.
+ await reset.focus();
+ await page.keyboard.press('Shift+Tab');
+ assert.equal(await control.evaluate(e=>e===document.activeElement),true);
+ await page.keyboard.down('Space');
+ await page.keyboard.up('Space');
  await page.waitForFunction(()=>document.querySelector('[data-night-mode-switch]').dataset.theme==='night' && document.querySelector('[data-night-mode-switch]').events.at(-1)?.theme==='night');
  assert.equal(await root.getAttribute('data-theme'),'night');
  assert.equal(await control.isChecked(),true);
@@ -47,4 +52,16 @@ module.exports=async function verifyNightModeSwitch(page,base,width){
  assert.equal(await root.getAttribute('data-theme'),'night');
  assert.equal(await page.getByRole('status').textContent(),'Set for this visit');
  await reset.click();assert.equal(await root.getAttribute('data-theme'),'day');
+ // Holding Space sends repeated keydowns but must produce just one toggle on release.
+ await control.focus();
+ await root.evaluate(e=>{e.events=[];e.addEventListener('koma-theme-change',ev=>e.events.push(ev.detail));});
+ await page.keyboard.down('Space');await page.keyboard.down('Space');
+ assert.equal(await root.getAttribute('data-theme'),'day');
+ await page.keyboard.up('Space');
+ assert.equal(await root.getAttribute('data-theme'),'night');
+ assert.equal(await root.evaluate(e=>e.events.length),1);
+ // Moving focus before keyup cancels the pending activation.
+ await page.keyboard.down('Space');await reset.focus();await page.keyboard.up('Space');
+ assert.equal(await root.getAttribute('data-theme'),'night');
+ assert.equal(await root.evaluate(e=>e.events.length),1);
 };
