@@ -214,3 +214,7 @@ Tape Loop Region: Tape band follows applied sample bounds; moving stripe runs on
 Press Playback Rate: Mechanical gear movement follows actual playback and selected drive ratio.
 
 Waveform Cut: Waveform drawn from actual sample extrema; strip follows selected indices.
+
+Fade Envelope: Computed RMS bars reflect actual calculated sample gain.
+
+Press Metronome: Beat lights and pendulum track actual audio-clock due times, stop cancels clicks.
