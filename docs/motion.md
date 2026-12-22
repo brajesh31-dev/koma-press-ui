@@ -222,3 +222,7 @@ Press Metronome: Beat lights and pendulum track actual audio-clock due times, st
 Contact Sheet Builder: Light table preview recomposes actual cells and measured geometry.
 
 Metadata-Clean Copy: Proof and byte counts update only after actual successful encoding.
+
+Batch Digest Queue: Completed-file progress and queue results update on each actual native digest.
+
+Image Matte: Paper-stock color changes redraw the actual alpha-composited canvas.
