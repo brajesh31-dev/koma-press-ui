@@ -1423,5 +1423,21 @@ export const CATALOG=Object.freeze([
     "description": "Actual scoped keyboard chord recording, local conflict checks and test action",
     "demo": "shortcut-recorder/index.html",
     "plannedInstall": "npm i @brajesh31-dev/koma-shortcut-recorder"
+  },
+  {
+    "slug": "focusable-reading-order",
+    "name": "@brajesh31-dev/koma-focusable-reading-order",
+    "version": "0.1.0",
+    "description": "Actual visual versus DOM focus order comparison and repair",
+    "demo": "focusable-reading-order/index.html",
+    "plannedInstall": "npm i @brajesh31-dev/koma-focusable-reading-order"
+  },
+  {
+    "slug": "image-lightbox",
+    "name": "@brajesh31-dev/koma-image-lightbox",
+    "version": "0.1.0",
+    "description": "Native full-image modal gallery with actual image navigation, dimensions and focus restoration",
+    "demo": "image-lightbox/index.html",
+    "plannedInstall": "npm i @brajesh31-dev/koma-image-lightbox"
   }
 ].map(Object.freeze));
