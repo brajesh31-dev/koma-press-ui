@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ink Address · Koma Press</title><link rel="stylesheet" href="ink-address.css"><script type="module" src="ink-address.js"></script></head>
+<body class="ink-address-demo">
+<main class="counter-sheet">
+  <header class="counter-head"><p><span>KOMA PRESS / MAILROOM</span><span>FIELD NOTES / 028</span></p><h1>For <em>collection.</em></h1></header>
+  <figure class="counter-art"><img src="pickup-post.webp" width="1280" height="853" alt="An ink stamp beside a parcel wrapped in paper and twine."><figcaption>PICKUP DESK / NO. 028</figcaption></figure>
+  <form class="counter-ticket" id="pickup-form">
+    <div class="counter-rule"><span>COLLECTION STUB</span><span>DEMO ONLY</span></div>
+    <koma-ink-address>
+      <label for="pickup-reference">Pickup reference</label>
+      <div class="ink-entry">
+        <div class="ink-marks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <input type="text" name="pickup-reference" id="pickup-reference" inputmode="numeric" autocomplete="off" spellcheck="false" pattern="[0-9]{6}" required aria-describedby="pickup-hint pickup-error">
+      </div>
+      <p id="pickup-hint">Six digits, including any leading zero. Try 031826.</p>
+      <p id="pickup-error" data-error role="status" hidden></p>
+    </koma-ink-address>
+    <div class="counter-actions"><button type="submit">Preview reference <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><button type="reset">Reset</button></div>
+    <p class="counter-result" role="status" data-result>Demo only. Nothing is sent or saved.</p>
+  </form>
+</main>
+<script type="module">
+const form=document.querySelector('#pickup-form'), result=form.querySelector('[data-result]');
+const idle='Demo only. Nothing is sent or saved.';
+form.addEventListener('submit',event=>{
+  event.preventDefault();
+  const reference=new FormData(form).get('pickup-reference');
+  result.textContent=`Preview: ${reference}. No request sent.`;
+  form.setAttribute('data-proof','');
+});
+function clear(){result.textContent=idle;form.removeAttribute('data-proof');}
+form.addEventListener('input',clear);
+form.addEventListener('reset',clear);
+</script>
+</body></html>
