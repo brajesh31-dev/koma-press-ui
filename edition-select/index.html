@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edition Select · Koma Press</title>
+  <link rel="stylesheet" href="./edition-select.css">
+  <script type="module" src="./edition-select.js"></script>
+</head>
+<body class="edition-demo">
+<main class="edition-sheet">
+  <div class="edition-mast"><span>KOMA PRESS / 13</span><span>BINDERY • EDITION SELECT</span></div>
+  <header><p>IMPRINT CATALOGUE / FOLIO 03</p><h1>Choose your <i>edition.</i></h1><p>Three covers, one collected story. Which one belongs on your shelf?</p></header>
+  <form>
+    <koma-edition-select>
+      <fieldset>
+        <legend>Print edition</legend>
+        <div class="edition-grid">
+          <label class="edition-card">
+            <input type="radio" name="edition" value="river" checked>
+            <span class="edition-art"><img src="./river.webp" alt="" width="512" height="1024"><span class="edition-index">01</span><span class="edition-stamp" aria-hidden="true">SET</span></span>
+            <span class="edition-meta"><strong class="edition-name">River</strong><span class="edition-desc">Ivory paperback · $18</span></span>
+            <span class="edition-status" aria-hidden="true">STANDARD</span>
+          </label>
+          <label class="edition-card">
+            <input type="radio" name="edition" value="glasshouse">
+            <span class="edition-art"><img src="./glasshouse.webp" alt="" width="512" height="1024"><span class="edition-index">02</span><span class="edition-stamp" aria-hidden="true">SET</span></span>
+            <span class="edition-meta"><strong class="edition-name">Glasshouse</strong><span class="edition-desc">Cloth hardcover · $28</span></span>
+            <span class="edition-status" aria-hidden="true">HARDCOVER</span>
+          </label>
+          <label class="edition-card">
+            <input type="radio" name="edition" value="archive" disabled>
+            <span class="edition-art"><img src="./archive.webp" alt="" width="512" height="1024"><span class="edition-index">03</span><span class="edition-stamp" aria-hidden="true">SET</span></span>
+            <span class="edition-meta"><strong class="edition-name">Archive</strong><span class="edition-desc">Numbered folio · Sold out</span></span>
+            <span class="edition-status" aria-hidden="true">UNAVAILABLE</span>
+          </label>
+        </div>
+      </fieldset>
+      <div class="edition-docket"><p><span>PRESS TICKET</span><output>River</output></p><button type="reset">Reset choice</button></div>
+    </koma-edition-select>
+  </form>
+</main>
+</body>
+</html>
