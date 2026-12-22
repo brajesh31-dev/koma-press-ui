@@ -126,6 +126,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Schedule Overlap](schedule-overlap/README.md): Measure actual overlap of two same-day time sessions in minutes.
 - [Reading Session Log](reading-session-log/README.md): Record actual elapsed reading sessions, persist completed history, remove and total entries.
 - [Percentage Calculator](percentage-calculator/README.md): Compute percentage of, part as percent and signed relative change with exact local result.
+- [Aspect Ratio Calculator](aspect-ratio-calculator/README.md): Compute exact rounded proportional dimensions with one dimension locked.
+- [Print Shipping Weight](print-shipping-weight/README.md): Estimate paper and packing mass from entered dimensions, GSM, count and tare.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
