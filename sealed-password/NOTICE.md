@@ -1,0 +1,1 @@
+Sealed Password was made for Koma Press UI. The original, generated night-mail illustration is fictional and does not depict licensed characters or use outside image assets. See LICENSE for the component code.
