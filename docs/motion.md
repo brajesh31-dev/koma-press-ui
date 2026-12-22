@@ -126,3 +126,19 @@ Form Draft Save: The saved proof indicator changes only when actual local storag
 Input Mask: The visible registration slots follow real input and paste; invalid reference does not become valid automatically.
 
 Ink Color Input: The exact accepted RGB drives the ink proof. Invalid draft preserves last committed color and reset restores original.
+
+Viewport Proof: The same page reflows across a measured proof width; reset restores 390 px.
+
+Language Selector: The dispatch language and actual reading direction change together.
+
+Jump to Page: The selected folio switches while invalid values leave it intact.
+
+Horizontal Tab Overflow: Separate tab selection and reversible horizontal scroll.
+
+Text Direction: Logical start edges and actual dir follow the native choice.
+
+Gallery Density: Spacing and thumbnails reflow without changing type size or order.
+
+Cascading Select: Parent change replaces child options and clears stale selection.
+
+Editable Chip List: Committed labels keep stable order and exact undo.
