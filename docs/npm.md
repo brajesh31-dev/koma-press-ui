@@ -177,6 +177,8 @@ npm pack ./panel-cut
 | [overflow-action-toolbar](../overflow-action-toolbar/README.md) | `npm i @brajesh31-dev/koma-overflow-action-toolbar` |
 | [side-sheet](../side-sheet/README.md) | `npm i @brajesh31-dev/koma-side-sheet` |
 | [native-popover-action](../native-popover-action/README.md) | `npm i @brajesh31-dev/koma-native-popover-action` |
+| [dismissible-banner](../dismissible-banner/README.md) | `npm i @brajesh31-dev/koma-dismissible-banner` |
+| [keyboard-focus-order-inspector](../keyboard-focus-order-inspector/README.md) | `npm i @brajesh31-dev/koma-keyboard-focus-order-inspector` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
