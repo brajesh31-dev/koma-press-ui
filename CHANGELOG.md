@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 25 adds Recurrence Preview, Business Day Counter, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 24 adds Image Overlay, Image Histogram, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 23 adds Image Resize, Channel Inspector, with dedicated original artwork, real behavior and local package verification.
