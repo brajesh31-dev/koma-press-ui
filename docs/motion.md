@@ -354,3 +354,7 @@ Manifest Index Export: Search and preview update in place with no decorative mot
 Keyboard Shortcut Finder: Results update in place without nonessential motion.
 
 Shortcut Recorder: Recorder state updates immediately; no decorative motion.
+
+Focusable Reading Order: Actual CSS order and DOM order change directly; no visual-only transition.
+
+Image Lightbox: Lightbox opens with a short opacity reveal, disabled by reduced motion.
