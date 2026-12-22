@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Imprint Month · Koma Press</title><link rel="stylesheet" href="imprint-month.css"><script type="module" src="imprint-month.js"></script></head>
+<body class="imprint-demo">
+<main class="month-sheet">
+  <header class="month-masthead"><span>KOMA PRESS / EDITION ARCHIVE</span><span>FIELD NOTES / 078</span></header>
+  <h1>On the <em>imprint.</em></h1>
+  <div class="month-case">
+    <figure class="month-art"><img src="edition-spines.webp" width="1080" height="1440" alt="Paper weeklies in a print archive cabinet with red ink marks on their spines."><figcaption>FIG. 78 / THE BACK CATALOG</figcaption></figure>
+    <form id="edition-form">
+      <koma-imprint-month>
+        <label for="edition-month">Edition month</label>
+        <input id="edition-month" type="month" name="edition-month" min="2025-03" max="2028-10" value="2026-12" required aria-describedby="edition-range edition-error">
+        <p class="month-hint" id="edition-range">March 2025 through October 2028.</p>
+        <p class="month-error" id="edition-error" data-error role="status" hidden></p>
+        <div class="month-tab">
+          <button type="button" data-prev aria-label="Previous year"><svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 8H3m5 5L3 8l5-5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button>
+          <strong data-year>2026</strong>
+          <button type="button" data-next aria-label="Next year"><svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11m-5 5 5-5-5-5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button>
+        </div>
+        <div data-months class="month-grid" role="group" aria-label="Choose an edition month"></div>
+        <p class="month-stamp" data-status aria-live="polite">December 2026 selected.</p>
+      </koma-imprint-month>
+      <div class="month-actions"><button type="submit">Preview edition</button><button type="reset">Reset</button></div>
+      <p class="month-result" data-result role="status">Preview only. Nothing is stored or sent.</p>
+    </form>
+  </div>
+</main>
+<script type="module">
+const form=document.querySelector('#edition-form'), output=form.querySelector('[data-result]');
+const idle='Preview only. Nothing is stored or sent.';
+form.addEventListener('submit',event=>{
+  event.preventDefault();
+  const month=new FormData(form).get('edition-month');
+  output.textContent=`Edition preview: ${month}. Nothing sent.`;
+});
+form.addEventListener('koma-imprint-change',()=>{output.textContent=idle;});
+form.addEventListener('reset',()=>{output.textContent=idle;});
+</script>
+</body></html>
