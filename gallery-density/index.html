@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery Density · Koma Press</title>
+<link rel="stylesheet" href="./gallery-density.css">
+<script src="./gallery-density.js" defer></script>
+</head>
+<body class="gd-demo">
+<main data-gallery-density>
+<header class="mast"><strong>KOMA PRESS</strong><span>PANEL GALLERY</span></header>
+<div class="intro"><h1>Gallery Density</h1><p>Adjust the spacing of the proof cards.</p></div>
+<form id="settings" data-density-controls aria-controls="proof-cards">
+  <fieldset>
+    <legend>Card spacing</legend>
+    <label><input type="radio" name="density" value="comfortable" checked> Comfortable</label>
+    <label><input type="radio" name="density" value="compact"> Compact</label>
+  </fieldset>
+  <button type="reset">Reset spacing</button>
+</form>
+<ul id="proof-cards" class="cards" aria-label="Last Train artwork proofs" data-density="comfortable">
+  <li>
+    <div class="thumbnail"><img src="./last-train.webp" alt="" width="768" height="512"></div>
+    <div><h2>Before the last train</h2><p>The station clock and rails frame the first proof.</p></div>
+  </li>
+  <li>
+    <div class="thumbnail"><img src="./last-train.webp" alt="" width="768" height="512"></div>
+    <div><h2>Lantern in the rain</h2><p>Vermilion guides the eye through the center panel.</p></div>
+  </li>
+  <li>
+    <div class="thumbnail"><img src="./last-train.webp" alt="" width="768" height="512"></div>
+    <div><h2>The empty bench</h2><p>Light from the waiting room closes the sequence.</p></div>
+  </li>
+</ul>
+</main>
+</body>
+</html>
