@@ -154,6 +154,8 @@
     "sparkline",
     "bar-chart",
     "stacked-bars",
+    "donut-allocation-chart",
+    "heatmap",
     "docs",
     "README.md",
     "LICENSE",
