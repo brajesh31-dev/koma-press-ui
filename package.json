@@ -172,6 +172,8 @@
     "pinned-quick-actions",
     "list-grouping",
     "overflow-action-toolbar",
+    "side-sheet",
+    "native-popover-action",
     "docs",
     "README.md",
     "LICENSE",
