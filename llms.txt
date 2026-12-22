@@ -47,6 +47,15 @@ Original manga-inspired, dependency-free interactive controls.
 - [Pick List Transfer](pick-list-transfer/README.md): Ordered available/chosen transfer with native checkboxes and form values.
 - [Manga Back-to-Top](manga-back-to-top/README.md): Real scroll threshold and keyboard-accessible return to top.
 - [Section Index](section-index/README.md): Real section links and current-location tracking.
+- [Manga Character Counter](manga-character-counter/README.md): Actual grapheme, word and sentence counts with transparent fallback.
+- [Print Time Estimate](print-time-estimate/README.md): Real pages, copies and press-rate calculation with native validation.
+- [Inline Validation Summary](inline-validation-summary/README.md): Native required input errors with summary links focusing offending fields.
+- [Display Empty State](display-empty-state/README.md): Distinguishes real empty shelf, empty view and no search matches.
+- [Receipt Currency](receipt-currency/README.md): Formats a fixed amount with actual Intl locale/currency values, no FX.
+- [Local File Digest](local-file-digest/README.md): Computes genuine SHA-256 and exact byte count locally.
+- [Channel Preferences](channel-preferences/README.md): Independent native channel checkboxes and actual form values.
+- [Reference URL](reference-url/README.md): Native HTTP/HTTPS-only URL validation and exact local preview.
+- [Export Split Button](export-split-button/README.md): Actual local text or JSON download with accurate object URL lifecycle.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
