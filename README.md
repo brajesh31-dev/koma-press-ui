@@ -39,11 +39,11 @@ koma-press-ui/
 └── .github/workflows/  Required GitHub Actions verification and Pages deployment
 ```
 
-See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and [planned roadmap](docs/roadmap.md). Planned component names are not release claims.
+See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and [completed collection roadmap](docs/roadmap.md). Planned component names are not release claims.
 
 ## Components
 
-180 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+180 implemented controls in the completed collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview. The [manifest index exporter](./manifest-index-export/index.html) lists and downloads the exact package catalog.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
