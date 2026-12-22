@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-72 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+79 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -119,6 +119,13 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Gallery Density | Choose actual comfortable or compact card geometry | [Open](./gallery-density/index.html) | [Folder](./gallery-density) |
 | Cascading Select | Enable a series only for its selected imprint | [Open](./cascading-select/index.html) | [Folder](./cascading-select) |
 | Editable Chip List | Rename, remove or undo ordered local labels | [Open](./editable-chip-list/index.html) | [Folder](./editable-chip-list) |
+| Subtitle Cue Sheet | Edit non-overlapping timed text and export WebVTT | [Open](./subtitle-cue-sheet/index.html) | [Folder](./subtitle-cue-sheet) |
+| Press Clock | Choose a local time with an actual reversible dial | [Open](./press-clock/index.html) | [Folder](./press-clock) |
+| Press Duration | Edit bounded whole-minute durations | [Open](./press-duration/index.html) | [Folder](./press-duration) |
+| Dispatch Time Zone | Convert local clock values across IANA time zones | [Open](./dispatch-time-zone/index.html) | [Folder](./dispatch-time-zone) |
+| Press Weekdays | Preview actual selected weekday dates in a bounded interval | [Open](./press-weekdays/index.html) | [Folder](./press-weekdays) |
+| Imprint Month | Select a bounded archive month and year | [Open](./imprint-month/index.html) | [Folder](./imprint-month) |
+| Edition Week | Select an ISO week and display its true seven dates | [Open](./edition-week/index.html) | [Folder](./edition-week) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -198,6 +205,13 @@ npm pack ./text-direction
 npm pack ./gallery-density
 npm pack ./cascading-select
 npm pack ./editable-chip-list
+npm pack ./subtitle-cue-sheet
+npm pack ./press-clock
+npm pack ./press-duration
+npm pack ./dispatch-time-zone
+npm pack ./press-weekdays
+npm pack ./imprint-month
+npm pack ./edition-week
 npm pack
 ```
 
