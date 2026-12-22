@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-134 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+136 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -181,6 +181,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Password Confirmation | Compare two masked demo password entries for exact match and length without secret serialization | [Open](./password-confirmation/index.html) | [Folder](./password-confirmation) |
 | Consent Summary | Review real named required and optional demo choices before local confirmation | [Open](./consent-summary/index.html) | [Folder](./consent-summary) |
 | FormData Review | Review native serialized fields and repeated values, validate then export actual JSON | [Open](./formdata-review/index.html) | [Folder](./formdata-review) |
+| Dirty State Guard | Compare local draft against saved snapshot and guard dirty navigation with save/discard/keep | [Open](./dirty-state-guard/index.html) | [Folder](./dirty-state-guard) |
+| Proof Selection Limit | Enforce a real maximum of three selected native proof checkboxes | [Open](./proof-selection-limit/index.html) | [Folder](./proof-selection-limit) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -322,6 +324,8 @@ npm pack ./dual-numeric-range
 npm pack ./password-confirmation
 npm pack ./consent-summary
 npm pack ./formdata-review
+npm pack ./dirty-state-guard
+npm pack ./proof-selection-limit
 npm pack
 ```
 
