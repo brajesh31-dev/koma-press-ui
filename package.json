@@ -182,6 +182,8 @@
     "reading-focus-mode",
     "letter-spacing-proof",
     "line-height-proof",
+    "indentation-proof",
+    "hyphenation-proof",
     "docs",
     "README.md",
     "LICENSE",
