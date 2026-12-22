@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ledger Sort • Koma Press UI</title>
+<link rel="stylesheet" href="./ledger-sort.css">
+<script type="module" src="./ledger-sort.js"></script>
+</head><body class="ls-demo">
+<main class="ls-cover">
+  <header class="ls-mast"><span>KOMA PRESS / BINDERY OPERATIONS</span><span>NO. 16</span></header>
+  <section class="ls-legend">
+    <div class="ls-intro">
+      <p>SECOND SHIFT / STOCK CONTROL</p>
+      <h1>The Print<br><i>Ledger.</i></h1>
+      <div class="ls-description">Tap a column heading to sort the run sheet.</div>
+    </div>
+    <figure><img src="./bindery-counter.webp" alt="Paper bundles and a red-handled ink roller in the bindery." width="1050" height="700"></figure>
+  </section>
+  <koma-ledger-sort caption="Bindery print stock">
+    <noscript>Enable JavaScript to sort this local stock catalogue.</noscript>
+  </koma-ledger-sort>
+  <footer class="ls-mast ls-end"><span>16 / INVENTORY</span><span>SAMPLE DATA ONLY</span></footer>
+</main>
+<script type="module">
+await customElements.whenDefined('koma-ledger-sort');
+const ledger=document.querySelector('koma-ledger-sort');
+ledger.data={
+ columns:[
+  {key:'title',label:'Print title',type:'text'},
+  {key:'edition',label:'Run',type:'text'},
+  {key:'stock',label:'On hand',type:'number'}
+ ],
+ rows:[
+  {title:'Sea Wall',edition:'First',stock:14},
+  {title:'Night Edition',edition:'Second',stock:4},
+  {title:'Bridge Proof',edition:'First',stock:14},
+  {title:'Cloud Counter',edition:'First',stock:0},
+  {title:'Cassette Notes',edition:'Second',stock:28},
+  {title:'Spare Umbrella',edition:'Proof',stock:4}
+ ]
+};
+</script>
+</body></html>
