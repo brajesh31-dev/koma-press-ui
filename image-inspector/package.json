@@ -1,0 +1,33 @@
+{
+  "name": "@brajesh31-dev/koma-image-inspector",
+  "version": "0.1.0",
+  "description": "Local manga darkroom image inspector with decoded dimensions, byte size and JPEG orientation",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "image-inspector.js",
+    "image-inspector.css",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "negative-reader.webp",
+    "verify.cjs"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./image-inspector.js",
+    "./style.css": "./image-inspector.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  }
+}
