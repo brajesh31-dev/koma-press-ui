@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a reproducible component or gallery problem.
+title: "[Bug]: "
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Component or gallery URL
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Observed behavior and expected behavior
+      description: Describe what happened, the actual interaction, and what should happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Include browser, OS, viewport, keyboard or touch, and reduced-motion preference if relevant.
+    validations:
+      required: true
+  - type: checkboxes
+    id: security
+    attributes:
+      label: Safety
+      options:
+        - label: I have omitted credentials and personal information. I am not disclosing a vulnerability publicly.
+          required: true
