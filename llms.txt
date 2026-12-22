@@ -162,6 +162,8 @@ Original manga-inspired, dependency-free interactive controls.
 - [Overflow Action Toolbar](overflow-action-toolbar/README.md): Responsive measured toolbar moves real action buttons into an accessible disclosure.
 - [Side Sheet](side-sheet/README.md): Native modal side drawer editing actual local record with commit/cancel.
 - [Native Popover Action](native-popover-action/README.md): Native auto popover with real proof status selection and light dismissal.
+- [Dismissible Banner](dismissible-banner/README.md): Dismissible notice with local persistence and explicit restoration.
+- [Keyboard Focus Order Inspector](keyboard-focus-order-inspector/README.md): Actual bounded keyboard Tab focus audit recording control names and missing items.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [Testing and CI](docs/testing.md)
