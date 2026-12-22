@@ -6,7 +6,7 @@ A manga-print UI library, with original character artwork, tactile ink choreogra
 
 ## Components
 
-38 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+47 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -48,6 +48,15 @@ A manga-print UI library, with original character artwork, tactile ink choreogra
 | Press Split | Actual sidebar sizing with accessible separator and reset | [Open](./press-split/index.html) | [Folder](./press-split) |
 | Speech Bubble Alignment | Real left/center/right alignment choice applied to preview paragraphs | [Open](./speech-bubble-alignment/index.html) | [Folder](./speech-bubble-alignment) |
 | Margin Meter | Native margin slider applying exact CSS variable values | [Open](./margin-meter/index.html) | [Folder](./margin-meter) |
+| Sound Level | Opt-in synthesized sound with native range gain and mute | [Open](./sound-level/index.html) | [Folder](./sound-level) |
+| Ink Swatches | Named native palette choices and actual rendered color sample | [Open](./ink-swatches/index.html) | [Folder](./ink-swatches) |
+| Ledger Columns | Actual native table column visibility controls | [Open](./ledger-columns/index.html) | [Folder](./ledger-columns) |
+| Inline Edit | Real inline edit with validation, save/cancel and Undo | [Open](./inline-edit/index.html) | [Folder](./inline-edit) |
+| Issue Actions | Actual flag, duplicate and move-to-top actions in a keyboard-accessible menu | [Open](./issue-actions/index.html) | [Folder](./issue-actions) |
+| Draft History | Labeled real local draft snapshots and exact restore/Undo | [Open](./draft-history/index.html) | [Folder](./draft-history) |
+| Pick List Transfer | Ordered available/chosen transfer with native checkboxes and form values | [Open](./pick-list-transfer/index.html) | [Folder](./pick-list-transfer) |
+| Manga Back-to-Top | Real scroll threshold and keyboard-accessible return to top | [Open](./manga-back-to-top/index.html) | [Folder](./manga-back-to-top) |
+| Section Index | Real section links and current-location tracking | [Open](./section-index/index.html) | [Folder](./section-index) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -93,6 +102,15 @@ npm pack ./panel-zoom
 npm pack ./press-split
 npm pack ./speech-bubble-alignment
 npm pack ./margin-meter
+npm pack ./sound-level
+npm pack ./ink-swatches
+npm pack ./ledger-columns
+npm pack ./inline-edit
+npm pack ./issue-actions
+npm pack ./draft-history
+npm pack ./pick-list-transfer
+npm pack ./manga-back-to-top
+npm pack ./section-index
 npm pack
 ```
 
@@ -105,7 +123,7 @@ Cream paper, one vermilion spot ink, strong black gutters, hand-inked fictional 
 ```sh
 python -m http.server 8000
 ```
-Open the gallery and use keyboard and pointer controls. CI tests the interaction at desktop and narrow widths, packs every package, and publishes the verified gallery from Actions.
+Open the gallery and use keyboard and pointer controls. See [testing and CI gates](docs/testing.md) for the verification commands. CI tests the interaction at desktop and narrow widths, packs every package, and publishes the verified gallery from Actions.
 
 ## License
 MIT for original code; see [NOTICE](NOTICE.md) for artwork and synthesized audio.
