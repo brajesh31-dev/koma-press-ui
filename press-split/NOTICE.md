@@ -1,0 +1,1 @@
+Press Split was made for Koma Press UI. The bundled illustration (`night-courier.webp`) was generated for the demo and depicts a fictional scene. The component source code is licensed under MIT. See LICENSE.
