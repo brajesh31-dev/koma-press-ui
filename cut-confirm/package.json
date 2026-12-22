@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-cut-confirm",
+  "version": "0.1.0",
+  "description": "Manga-style local draft confirmation dialog with exact-position undo",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "files": [
+    "index.html",
+    "cut-confirm.js",
+    "cut-confirm.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./cut-confirm.js",
+    "./style.css": "./cut-confirm.css",
+    "./demo": "./index.html"
+  }
+}
