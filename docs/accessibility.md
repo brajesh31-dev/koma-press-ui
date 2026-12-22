@@ -156,3 +156,17 @@ Press Weekdays: Native keyboard/touch checkboxes, Cancel, reset and exact FormDa
 Imprint Month: Native canonical month field, arrows and range validity.
 
 Edition Week: Exact named ISO week value, keyboard, touch and explicit error.
+
+Press Slot Grid: Semantic table, arrow navigation, local FormData and reset.
+
+Image Inspector: Native chooser, clear and error, no upload; object URLs revoked.
+
+Crop Window: Keyboard numeric crop fields, touch drag and real output.
+
+Turn Negative: Native chooser, buttons, Undo/Cancel and real output.
+
+Press Compression: Native input, unsupported encoder warning, stale-result guard and download.
+
+Export Filename: NFC, reserved/path checks, native keyboard, Undo and real Blob download.
+
+Attachment Sequence: Native named buttons, focus restoration, FormData and no upload.
