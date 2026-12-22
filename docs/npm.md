@@ -107,6 +107,12 @@ npm pack ./panel-cut
 | [proof-cell-edit](../proof-cell-edit/README.md) | `npm i @brajesh31-dev/koma-proof-cell-edit` |
 | [ledger-widths](../ledger-widths/README.md) | `npm i @brajesh31-dev/koma-ledger-widths` |
 | [proof-row-details](../proof-row-details/README.md) | `npm i @brajesh31-dev/koma-proof-row-details` |
+| [proof-tree](../proof-tree/README.md) | `npm i @brajesh31-dev/koma-proof-tree` |
+| [binding-checklist](../binding-checklist/README.md) | `npm i @brajesh31-dev/koma-binding-checklist` |
+| [press-file-intake](../press-file-intake/README.md) | `npm i @brajesh31-dev/koma-press-file-intake` |
+| [chapter-snap](../chapter-snap/README.md) | `npm i @brajesh31-dev/koma-chapter-snap` |
+| [animation-timeline](../animation-timeline/README.md) | `npm i @brajesh31-dev/koma-animation-timeline` |
+| [margin-annotation](../margin-annotation/README.md) | `npm i @brajesh31-dev/koma-margin-annotation` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
