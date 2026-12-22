@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Editable Chip List · Koma Press</title>
+<link rel="stylesheet" href="editable-chip-list.css">
+<script type="module" src="editable-chip-list.js"></script>
+</head>
+<body class="chip-demo">
+<main class="chip-sheet">
+  <header>
+    <p>KOMA PRESS <span>EDITORIAL DESK / 72</span></p>
+    <h1>Proof <em>labels.</em></h1>
+  </header>
+  <figure class="chip-art"><img src="label-press-blocks.webp" width="1440" height="480" alt="A letterpress operator arranges hand-cut labels beside black type blocks."><figcaption>FIG. 72 / LABELS FROM THE TYPE CASE</figcaption></figure>
+  <form aria-label="Proof labels">
+    <koma-editable-chip-list>
+      <div class="chip-toolbar">
+        <p>Rename or remove the labels attached to this proof.</p>
+        <button type="button" data-undo disabled>Undo</button>
+      </div>
+      <ul data-chips aria-label="Existing labels">
+        <li data-chip-id="cover"><span data-label>Cover proof</span><button type="button" data-edit aria-label="Edit Cover proof">Edit</button><button type="button" data-remove aria-label="Remove Cover proof">Remove</button><input type="hidden" name="labels" value="Cover proof"></li>
+        <li data-chip-id="ink"><span data-label>Spot ink</span><button type="button" data-edit aria-label="Edit Spot ink">Edit</button><button type="button" data-remove aria-label="Remove Spot ink">Remove</button><input type="hidden" name="labels" value="Spot ink"></li>
+        <li data-chip-id="registration"><span data-label>Registration</span><button type="button" data-edit aria-label="Edit Registration">Edit</button><button type="button" data-remove aria-label="Remove Registration">Remove</button><input type="hidden" name="labels" value="Registration"></li>
+      </ul>
+      <p data-empty hidden>No proof labels. Undo a removal to restore one.</p>
+      <p data-status class="sr-only" role="status"></p>
+      <template data-editor>
+        <div class="chip-editor">
+          <label>Label name <input type="text" required aria-invalid="false"></label>
+          <div>
+            <button type="button" data-save>Save</button>
+            <button type="button" data-cancel>Cancel</button>
+          </div>
+          <p data-edit-error role="status" hidden></p>
+        </div>
+      </template>
+    </koma-editable-chip-list>
+  </form>
+</main>
+<script type="module">document.querySelector("form").addEventListener("submit",event=>event.preventDefault());</script>
+</body>
+</html>
