@@ -1,0 +1,35 @@
+koma-ink-address{display:block;color:var(--address-ink,#211b17)}
+koma-ink-address label{display:block;font:800 20px/1.2 Georgia,serif}
+.ink-entry{--cell:1.68em;font:800 clamp(24px,5vw,31px)/1.2 ui-monospace,monospace;position:relative;isolation:isolate;width:calc(6 * var(--cell));max-width:100%;margin:7px 0}
+.ink-marks{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;position:absolute;inset:0;pointer-events:none}
+.ink-marks i{position:relative;background:#f9ebd4;border:1px solid #a59c8d;border-bottom:2px solid #403429}
+.ink-marks i::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:#a43224;transform:scaleX(0);transform-origin:left center;transition:transform 210ms cubic-bezier(.14,.8,.26,1)}
+.ink-marks i[data-inked]::after{transform:scaleX(1)}
+.ink-entry input{position:relative;width:100%;min-width:0;height:1.8em;padding:0 0 0 calc((var(--cell) - 1ch)/2);margin:0;color:#211b17;background:transparent;border:0;border-radius:0;font:inherit;font-variant-numeric:tabular-nums;letter-spacing:calc(var(--cell) - 1ch);caret-color:#9f3023}
+.ink-entry input:focus-visible{outline:3px solid #a33327;outline-offset:3px}
+.ink-entry input[aria-invalid=true]{outline:2px solid #9a2d20;outline-offset:2px}
+koma-ink-address p{font:12px/1.42 system-ui,sans-serif;color:#584b3c;margin:7px 0}
+koma-ink-address [data-error]{color:#902c21;font-weight:800}
+.ink-address-demo,.ink-address-demo *{box-sizing:border-box}
+.ink-address-demo{margin:0;padding:clamp(12px,3vw,28px);background:#eee4d5;color:#211b17;--address-ink:#211b17;--address-paper:#fff5e1;--address-red:#a33327}
+.counter-sheet{max-width:880px;margin:auto}
+.counter-head p{display:flex;justify-content:space-between;gap:6px;border-bottom:2px solid;margin:0;padding-bottom:8px;font:800 10px/1.25 ui-monospace,monospace;letter-spacing:.085em}
+.counter-head p span:last-child{color:#942d21}
+.counter-head h1{margin:11px 0 12px;font:900 clamp(43px,8vw,81px)/.85 Georgia,serif;letter-spacing:-.089em}
+.counter-head em{color:#a33327;font-weight:normal}
+.counter-art{margin:0;position:relative;border:2px solid #211b17;overflow:hidden}
+.counter-art img{display:block;width:100%;height:clamp(150px,31vw,265px);object-fit:cover;object-position:50% 56%}
+.counter-art figcaption{font:800 9px/1.25 ui-monospace,monospace;letter-spacing:.08em;position:absolute;top:7px;left:7px;background:#fff3dc;padding:5px 6px;border:1px solid}
+.counter-ticket{max-width:420px;position:relative;margin:-28px auto 0;width:calc(100% - 24px);background:var(--address-paper);padding:12px 14px;border:2px solid #211b17;box-shadow:5px 5px #211b17;overflow-wrap:anywhere}
+.counter-ticket::after{content:'PROOF';position:absolute;right:14px;top:38px;pointer-events:none;border:2px double #a33327;color:#a33327;font:900 11px ui-monospace,monospace;padding:2px 4px;transform:rotate(-10deg) scale(1.24);opacity:0;transition:opacity .13s ease,transform .26s cubic-bezier(.11,.81,.22,1)}
+.counter-ticket[data-proof]::after{opacity:1;transform:rotate(-10deg) scale(1)}
+.counter-rule{display:flex;justify-content:space-between;gap:5px;margin-bottom:10px;padding-bottom:6px;border-bottom:1px dashed #403429;color:#943125;font:800 10px/1.25 ui-monospace,monospace;letter-spacing:.075em}
+.counter-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.counter-actions button{min-height:44px;border:1px solid #211b17;background:none;color:#211b17;cursor:pointer;border-radius:0;padding:6px 10px;font:800 12px/1.2 system-ui,sans-serif}
+.counter-actions button:first-child{display:flex;align-items:center;gap:9px;background:#211b17;color:var(--address-paper)}
+.counter-actions button:first-child:hover{background:#a33327}
+.counter-actions button:focus-visible{outline:3px solid #a33327;outline-offset:3px}
+.counter-result{margin:9px 0 0;color:#584b3c;font:11px/1.4 ui-monospace,monospace}
+@media(max-width:360px){.counter-ticket{width:calc(100% - 10px);padding:10px}.counter-ticket::after{right:10px}}
+@media(prefers-reduced-motion:reduce){.ink-marks i::after,.counter-ticket::after{transition:none}}
+@media(forced-colors:active){.ink-marks{display:none}.ink-entry input{border:1px solid CanvasText}.ink-entry{font-size:22px}}
