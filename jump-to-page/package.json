@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/koma-jump-to-page",
+  "version": "0.1.0",
+  "description": "Jump to Page for Koma Press UI",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "files": [
+    "index.html",
+    "jump-to-page.js",
+    "jump-to-page.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "exports": {
+    ".": "./jump-to-page.js",
+    "./style.css": "./jump-to-page.css",
+    "./demo": "./index.html"
+  },
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
