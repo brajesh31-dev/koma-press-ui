@@ -12,8 +12,12 @@ module.exports=async function verifyReceiptReveal(page,base,width){
  assert.equal(await receipt.evaluate(e=>e.expanded),true);
  assert.deepEqual(await screen.locator('tbody tr td:last-child').allTextContents(),['$29.90','$8.00','$3.75']);
  assert.deepEqual(await screen.locator('.rr-pair dd').allTextContents(),['$41.65','−$3.50','$3.22','$41.37']);
- await summary.press('Enter');assert.equal(await receipt.evaluate(e=>e.expanded),false);
- await summary.press('Space');assert.equal(await receipt.evaluate(e=>e.expanded),true);
+ await summary.press('Enter');
+ await page.waitForFunction(()=>document.querySelector('koma-receipt-reveal').expanded===false);
+ assert.equal(await receipt.evaluate(e=>e.expanded),false);
+ await summary.press('Space');
+ await page.waitForFunction(()=>document.querySelector('koma-receipt-reveal').expanded===true);
+ assert.equal(await receipt.evaluate(e=>e.expanded),true);
  assert.equal(await summary.evaluate(e=>e===document.activeElement),true);
  await page.evaluate(()=>{window.printCalls=0;window.print=()=>window.printCalls++});
  await page.getByRole('button',{name:'Print receipt'}).click();
