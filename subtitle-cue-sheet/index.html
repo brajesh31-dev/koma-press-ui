@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Subtitle Cue Sheet · Koma Press UI</title>
+  <link rel="stylesheet" href="./subtitle-cue-sheet.css">
+</head>
+<body class="koma-cue-page">
+<main class="koma-cue-sheet">
+  <header class="koma-cue-mast"><span>KOMA PRESS / TIMED TEXT</span><span>BOOTH 073</span></header>
+  <div class="koma-cue-intro">
+    <header><p class="koma-cue-kicker">THE SUBTITLING DESK</p><h1>Subtitle <em>Cue Sheet.</em></h1><p>Build an ordered caption track. Scrub the local preview time, then export a WebVTT file for your player.</p></header>
+    <figure class="koma-cue-plate"><img src="./caption-viewing-desk.webp" alt="" decoding="async"><figcaption>FIG. 73 / THE VIEWING DESK</figcaption></figure>
+  </div>
+  <koma-subtitle-cue-sheet></koma-subtitle-cue-sheet>
+</main>
+<script type="module">
+  import "./subtitle-cue-sheet.js";
+  document.querySelector("koma-subtitle-cue-sheet").configure(12000,[
+    {start:0,end:2400,text:"First proof. Dawn shift."},
+    {start:2800,end:5800,text:"Keep the gutter clear."},
+    {start:6400,end:9600,text:"The final sheet is ready."}
+  ]);
+</script>
+</body>
+</html>
