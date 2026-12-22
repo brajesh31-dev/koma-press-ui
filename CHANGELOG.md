@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 31 adds Consent Summary, FormData Review, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 30 adds Dual Numeric Range, Password Confirmation, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 29 adds Discount and Tax, Budget Breakdown, with dedicated original artwork, real behavior and local package verification.
