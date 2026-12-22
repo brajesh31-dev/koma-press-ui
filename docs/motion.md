@@ -54,3 +54,23 @@ Manga Timeline: Ink track follows the selected anchor and can reverse; filters u
 Contrast Proof: The proof responds to actual selected colors and computed contrast; swap reverses the scheme.
 
 Paper Layout: The same sheet resizes from real width and height; reset restores default geometry.
+
+Frame Carousel: The selected frame moves along real media positions; reverse direction, swipe and pagination all follow true current state.
+
+Margin Tooltip: The ink imprint appears only after focus/hover delay or deliberate activation and dismisses without queued state.
+
+Reference Copy: The reference ticket confirms only actual clipboard success; denied copy keeps exact text available for selection.
+
+Night Mode Switch: The reading palette reverses with the real theme; manual override or follow device changes the actual scoped content.
+
+Ink Text Limit: The byte meter reflects actual UTF-8 length; invalid label cannot be marked as accepted.
+
+Type Scale: Actual text size changes with the range value, not merely a decorative gauge.
+
+Panel Zoom: Original manga illustration magnifies and pans within its viewport; limits and reset apply to true geometry.
+
+Press Split: The real content pane width follows pointer or key input; reverse and reset retain defined bounds.
+
+Speech Bubble Alignment: The text aligns with actual native choice; reset returns the default without losing text.
+
+Margin Meter: Writing margins expand and contract on the actual preview with exact pixel values.
