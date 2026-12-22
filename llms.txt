@@ -20,6 +20,14 @@ Original manga-inspired, dependency-free interactive controls.
 - [Cut Confirm](cut-confirm/README.md): Native confirmation dialog with actual draft removal and exact Undo.
 - [Calendar Ticket](calendar-ticket/README.md): Validated native date range and calculated inclusive day count.
 - [Panel Order](panel-order/README.md): Pointer or keyboard reorder with Undo and actual form value.
+- [Print Rating](print-rating/README.md): Native rating radio input with actual form value and reset.
+- [Proof Wizard](proof-wizard/README.md): Validating multi-step local form with exact preserved values and review.
+- [Ink Tag Input](ink-tag-input/README.md): Normalized independent editable tags with limits and repeated FormData.
+- [Ink Address](ink-address/README.md): Native labeled numeric-text input with leading-zero preservation, paste, validation.
+- [Receipt Reveal](receipt-reveal/README.md): Integer-cent receipt arithmetic, reversible native disclosure and print view.
+- [Manga Timeline](manga-timeline/README.md): Chronological date filtering and real anchor selection on a local timeline.
+- [Contrast Proof](contrast-proof/README.md): Accurate sRGB WCAG contrast with actual color preview and reversible swap.
+- [Paper Layout](paper-layout/README.md): Native paper size and orientation with aspect-accurate sheet preview.
 - [Motion](docs/motion.md)
 - [Accessibility](docs/accessibility.md)
 - [License](LICENSE) and [Notice](NOTICE.md)
