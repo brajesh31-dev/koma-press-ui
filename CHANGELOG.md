@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 21 adds Batch Digest Queue, Image Matte, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 20 adds Contact Sheet Builder, Metadata-Clean Copy, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 19 adds Fade Envelope, Press Metronome, with dedicated original artwork, real behavior and local package verification.
