@@ -139,6 +139,8 @@ npm pack ./panel-cut
 | [business-day-counter](../business-day-counter/README.md) | `npm i @brajesh31-dev/koma-business-day-counter` |
 | [date-range-picker](../date-range-picker/README.md) | `npm i @brajesh31-dev/koma-date-range-picker` |
 | [schedule-overlap](../schedule-overlap/README.md) | `npm i @brajesh31-dev/koma-schedule-overlap` |
+| [reading-session-log](../reading-session-log/README.md) | `npm i @brajesh31-dev/koma-reading-session-log` |
+| [percentage-calculator](../percentage-calculator/README.md) | `npm i @brajesh31-dev/koma-percentage-calculator` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
