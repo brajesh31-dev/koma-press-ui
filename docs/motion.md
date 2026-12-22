@@ -334,3 +334,7 @@ Nested Mega Menu: Disclosure panel reveals briefly; reduced motion removes anima
 Collapsible Aside: Aside content enters briefly when reopened; reduced motion disables animation.
 
 Reading Focus Mode: Layout changes directly without scroll animation.
+
+Letter Spacing Proof: Text spacing changes directly, avoiding nonessential motion.
+
+Line Height Proof: Text line height updates directly without animation.
