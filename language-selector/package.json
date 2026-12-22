@@ -1,0 +1,21 @@
+{
+  "name": "@brajesh31-dev/koma-language-selector",
+  "version": "0.1.0",
+  "description": "Native language selector for a multilingual manga harbor dispatch",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "language-selector"
+  },
+  "files": ["index.html", "language-selector.js", "language-selector.css", "lantern-ferry.webp", "README.md", "LICENSE", "NOTICE.md", "verify.cjs"],
+  "exports": {
+    ".": "./language-selector.js",
+    "./style.css": "./language-selector.css",
+    "./demo": "./index.html"
+  },
+  "scripts": { "test": "node verify.cjs" },
+  "publishConfig": { "access": "public" }
+}
