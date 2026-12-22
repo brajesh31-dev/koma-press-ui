@@ -86,6 +86,11 @@ try {
  assert.equal(await page.locator('article:visible').count(),1);
  assert(await page.locator('#paper-layout').isVisible());
  assert.equal(await page.locator('#gallery-count').textContent(),'1 of '+total+' components');
+ for (const [term,slug] of [['delete draft','cut-confirm'],['resize sidebar','press-split'],['show hide password','sealed-password']]) {
+   await query.fill(term);
+   assert(await page.locator('#'+slug).isVisible(),term+' must find '+slug);
+   assert.equal(await page.locator('article:visible').count(),1,term+' should find the matching job');
+ }
  await query.fill('no-such-koma-control');
  assert(await page.locator('#gallery-empty').isVisible());
  await page.getByRole('button',{name:'Clear filters'}).click();
