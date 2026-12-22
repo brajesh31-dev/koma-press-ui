@@ -270,3 +270,7 @@ FormData Review: Review table renders actual ordered checked fields and invalida
 Dirty State Guard: Native modal appears only for actual changed draft and returns focus after cancel.
 
 Proof Selection Limit: Three proof slots reflect actual selected count, fourth selection rejected without changing previous choices.
+
+Dependent Numeric Bounds: The gauge moves when the valid quantity changes; reduced motion removes the transition.
+
+Deadline Difference: The signed direction indicator gently moves between early, equal and late; reduced motion removes transition.
