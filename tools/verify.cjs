@@ -68,12 +68,30 @@ try {
  assert.deepEqual(errors,[]);
  await require("../receipt-reveal/verify.cjs")(page,base,width);
  assert.deepEqual(errors,[]);
+ await require("../night-mode-switch/verify.cjs")(page,base,width);
+ assert.deepEqual(errors,[]);
  await context.close();
  }
  await require("../station-nav/verify.cjs")(browser,base);
  const page=await browser.newPage({viewport:{width:1100,height:930}});
  await page.goto(base+'/index.html');
  assert.equal(await page.locator('iframe').count(),JSON.parse(fs.readFileSync(resolve(root,'package.json'))).files.filter(f=>fs.existsSync(resolve(root,f,'package.json'))).length);
+ const total=await page.locator('article').count();
+ const query=page.getByRole('searchbox',{name:'Search components'});
+ await query.fill('paper layout');
+ assert.equal(await page.locator('article:visible').count(),1);
+ assert(await page.locator('#paper-layout').isVisible());
+ assert.equal(await page.locator('#gallery-count').textContent(),'1 of '+total+' components');
+ await query.fill('no-such-koma-control');
+ assert(await page.locator('#gallery-empty').isVisible());
+ await page.getByRole('button',{name:'Clear filters'}).click();
+ await page.waitForFunction(n=>document.querySelectorAll('article:not([hidden])').length===n,total);
+ const typography=await page.locator('.eyebrow').evaluateAll(es=>es.filter(e=>e.textContent.trim()==='Volume 01 / Typography').length);
+ await page.getByRole('combobox',{name:'Category'}).selectOption('Typography');
+ assert.equal(await page.locator('article:visible').count(),typography);
+ await page.getByRole('button',{name:'Clear filters'}).click();
+ await page.waitForFunction(n=>document.querySelectorAll('article:not([hidden])').length===n,total);
+
  assert.equal(await page.frameLocator('iframe[src="panel-cut/index.html"]').locator('koma-panel-tabs').getAttribute('value'),'turn');
  await page.goto(base+'/speech-note/index.html');await page.evaluate(()=>customElements.whenDefined('koma-speech-note'));await page.screenshot({path:process.env.SCREENSHOT||'/tmp/koma-press-preview.png',fullPage:true});
  console.log('Panel Cut and Speech Note: interaction, reverse, validation, Unicode count, focus, literal FormData, reduced motion, artwork and gallery checks passed at 930/390/320.');
