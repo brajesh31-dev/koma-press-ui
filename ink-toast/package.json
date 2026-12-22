@@ -1,0 +1,16 @@
+{
+  "name": "@brajesh31-dev/koma-ink-toast",
+  "version": "0.1.0",
+  "description": "Accessible paper-slip toast queue with persistent and timed notices",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "ink-toast"
+  },
+  "files": ["index.html", "ink-toast.js", "ink-toast.css", "*.webp", "README.md", "LICENSE", "NOTICE.md"],
+  "publishConfig": {"access": "public"},
+  "exports": {".": "./ink-toast.js", "./style.css": "./ink-toast.css", "./demo": "./index.html"}
+}
