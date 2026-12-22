@@ -33,4 +33,5 @@ for(const d of dirs){
    if(/\.(?:js|css|webp|html)$/.test(ref))assert(fs.existsSync(path.resolve(folder,ref)),d+' missing linked local asset '+ref);
  }
 }
+if(unique.has('manifest-index-export')){const generate=require('../manifest-index-export/generate-index.cjs');assert.equal(fs.readFileSync(path.join(root,'manifest-index-export','catalog-index.js'),'utf8'),generate(root),'generated manifest index is stale');}
 console.log('Catalog gate passed: '+dirs.length+' independent packages, '+artwork+' valid WebP files; exact gallery membership, runtime dependencies, local exports and assets validated.');
