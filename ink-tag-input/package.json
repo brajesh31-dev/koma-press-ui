@@ -1,0 +1,16 @@
+{
+  "name": "@brajesh31-dev/koma-ink-tag-input",
+  "version": "0.1.0",
+  "description": "Manga filing-label token input with actual repeated form values",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "ink-tag-input"
+  },
+  "files": ["index.html", "ink-tag-input.js", "ink-tag-input.css", "*.webp", "README.md", "LICENSE", "NOTICE.md"],
+  "publishConfig": {"access":"public"},
+  "exports": {".":"./ink-tag-input.js", "./style.css":"./ink-tag-input.css", "./demo":"./index.html"}
+}
