@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Press Weekdays · Koma Press</title>
+<link rel="stylesheet" href="./press-weekdays.css"><script type="module" src="./press-weekdays.js"></script></head>
+<body class="week-demo"><main class="week-sheet">
+<div class="week-mast"><span>KOMA PRESS / 77</span><span>PRESS CYCLE • RECURRENCE</span></div>
+<header><p>WEEKLY PRESS RUN / PLANNING DESK</p><h1>Set the <i>print days.</i></h1><p>Choose weekdays and a date window to preview recurring press runs. No calendar events or bookings are created.</p></header>
+<koma-press-weekdays>
+<form>
+ <div class="week-upper">
+  <figure><img src="./weekday-collage.webp" width="1536" height="1024" alt=""><figcaption>PRESS ROTATION / PRINT SHOP COLLAGE</figcaption></figure>
+  <div class="week-controls">
+   <div class="week-window">
+    <label for="press-start">First date<input id="press-start" name="start" type="date" required min="2027-01-01" max="2027-03-31" value="2027-02-01" aria-describedby="week-status"></label>
+    <label for="press-end">Last date<input id="press-end" name="end" type="date" required min="2027-01-01" max="2027-03-31" value="2027-02-14" aria-describedby="week-status"></label>
+   </div>
+   <fieldset>
+    <legend>Print weekdays</legend>
+    <div class="week-choices">
+     <label><input type="checkbox" name="weekday" value="1" checked><span><span aria-hidden="true">M</span><span class="week-sr">Monday</span></span></label>
+     <label><input type="checkbox" name="weekday" value="2"><span><span aria-hidden="true">Tu</span><span class="week-sr">Tuesday</span></span></label>
+     <label><input type="checkbox" name="weekday" value="3" checked><span><span aria-hidden="true">W</span><span class="week-sr">Wednesday</span></span></label>
+     <label><input type="checkbox" name="weekday" value="4"><span><span aria-hidden="true">Th</span><span class="week-sr">Thursday</span></span></label>
+     <label><input type="checkbox" name="weekday" value="5"><span><span aria-hidden="true">F</span><span class="week-sr">Friday</span></span></label>
+     <label><input type="checkbox" name="weekday" value="6"><span><span aria-hidden="true">Sa</span><span class="week-sr">Saturday</span></span></label>
+     <label><input type="checkbox" name="weekday" value="0"><span><span aria-hidden="true">Su</span><span class="week-sr">Sunday</span></span></label>
+    </div>
+   </fieldset>
+   <p class="week-note">Window: 1–31 days in January–March 2027, including both endpoints.</p>
+   <p id="week-status" role="status"></p>
+  </div>
+ </div>
+ <section class="week-preview" aria-labelledby="week-preview-title">
+  <header><h2 id="week-preview-title">Press schedule</h2><p data-schedule-state>Draft</p></header>
+  <ol data-occurrences></ol>
+ </section>
+ <div class="week-actions"><button type="reset">Reset defaults</button><button type="button" data-cancel disabled>Cancel changes</button><button type="submit">Set local rule</button></div>
+</form>
+</koma-press-weekdays>
+</main></body></html>
