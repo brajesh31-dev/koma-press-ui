@@ -43,7 +43,7 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 
 ## Components
 
-168 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
+170 implemented controls, expanding toward the 180-component collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -215,6 +215,8 @@ See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and
 | Nested Mega Menu | Nested category disclosure navigation with actual selected details and hierarchical Escape | [Open](./nested-mega-menu/index.html) | [Folder](./nested-mega-menu) |
 | Collapsible Aside | Actual responsive nonmodal collapsible aside and reference action state | [Open](./collapsible-aside/index.html) | [Folder](./collapsible-aside) |
 | Reading Focus Mode | Actual focus reading layout preserves paragraph position and selected article text | [Open](./reading-focus-mode/index.html) | [Folder](./reading-focus-mode) |
+| Letter Spacing Proof | Actual CSS tracking and measured rendered single-line width versus baseline | [Open](./letter-spacing-proof/index.html) | [Folder](./letter-spacing-proof) |
+| Line Height Proof | Actual CSS line-height and measured wrapped text-block height | [Open](./line-height-proof/index.html) | [Folder](./line-height-proof) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -390,6 +392,8 @@ npm pack ./sticky-action-header
 npm pack ./nested-mega-menu
 npm pack ./collapsible-aside
 npm pack ./reading-focus-mode
+npm pack ./letter-spacing-proof
+npm pack ./line-height-proof
 npm pack
 ```
 
