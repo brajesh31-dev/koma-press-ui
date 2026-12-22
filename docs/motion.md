@@ -26,3 +26,15 @@ Drop Proof: the slot responds to local drop state; verified decoded files appear
 Edition Select: selecting activates the real named native radio and updates the printed proof ticket. Unavailable editions cannot be selected; reset restores the initial choice.
 
 Reading Progress: vermilion ink tracks the measured scroll position. First/end controls move the actual reading region, scroll and jump in both directions, and reduced motion removes smooth scrolling.
+
+Trail Breadcrumb: The middle of the trail folds into a compact index on narrow screens; real navigation updates the active location.
+
+Ledger Sort: The ink sweep marks the actual sorted column and reverses on changing direction.
+
+Print Filter: Stamped filters show actual selections and clear restores the full set; results reflect OR within and AND across groups.
+
+Cut Confirm: The cut removes a real local draft and Undo restores its identical position; dismissing the dialog makes no change.
+
+Calendar Ticket: The printed ticket reflects the actual validated dates and stamps a local draft only; reset reverses the commitment.
+
+Panel Order: Original individual frames move in actual DOM order via FLIP; pointer drop commits, Escape cancels and Undo reverses.
