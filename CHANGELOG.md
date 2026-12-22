@@ -4,6 +4,8 @@ All changes are source-first and are verified through the live gallery after Git
 
 ## Unreleased
 
+- Batch 54 adds Focusable Reading Order, Image Lightbox, with dedicated original artwork, real behavior and local package verification.
+
 - Batch 53 adds Keyboard Shortcut Finder, Shortcut Recorder, with dedicated original artwork, real behavior and local package verification.
 
 - Batch 52 adds Code Wrap Preview, Manifest Index Export, with dedicated original artwork, real behavior and local package verification.
