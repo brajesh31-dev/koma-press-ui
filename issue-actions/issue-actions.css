@@ -1,0 +1,41 @@
+.issue-demo{margin:0;background:#f5ecdf;color:#261f19;color-scheme:light}
+.issue-page{box-sizing:border-box;max-width:1010px;margin:auto;padding:clamp(12px,3.2vw,31px);font-family:system-ui,sans-serif}
+.issue-page *{box-sizing:border-box}
+.issue-mast{display:flex;justify-content:space-between;gap:10px;border-top:3px solid;border-bottom:1px solid;padding:8px 0;margin-bottom:12px;font:800 clamp(9px,1.3vw,12px)/1.4 ui-monospace,monospace;letter-spacing:.09em}
+.issue-header{display:grid;grid-template-columns:minmax(0,1fr) minmax(160px,230px);align-items:end;gap:12px;margin:0 0 13px}
+.issue-header p{margin:0 0 4px;color:#a13626;font:800 10px/1.4 ui-monospace,monospace;letter-spacing:.1em}
+.issue-header h1{font:900 clamp(41px,7.3vw,76px)/.88 Georgia,serif;letter-spacing:-.085em;margin:0}
+.issue-header h1 em{color:#a13626}
+.issue-header .issue-intro{margin:0;color:#261f19;font:13px/1.45 system-ui,sans-serif;letter-spacing:0}
+.issue-layout{display:grid;grid-template-columns:minmax(215px,41%) minmax(0,1fr);gap:13px;align-items:start}
+.issue-art{margin:0;border:2px solid #261f19;background:#261f19;box-shadow:4px 4px #261f19}
+.issue-art img{display:block;width:100%;height:clamp(200px,31vw,330px);object-fit:cover;object-position:center}
+.issue-art figcaption{display:flex;justify-content:space-between;padding:7px 8px;color:#fff6e6;font:800 10px/1 ui-monospace,monospace;letter-spacing:.07em}
+.issue-list-label{padding:7px 8px;background:#261f19;color:#fff6e6;display:flex;justify-content:space-between;font:800 10px/1 ui-monospace,monospace;letter-spacing:.07em}
+.issue-list{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.issue-row{display:grid;grid-template-columns:34px minmax(0,1fr) minmax(77px,auto);gap:8px;align-items:center;min-height:59px;padding:6px 7px 6px 0;border:1px solid #261f19;background:#fff6e7}
+.issue-serial{border-right:1px dashed #8b6651;min-height:100%;display:grid;place-items:center;color:#9a3729;font:800 11px/1 ui-monospace,monospace}
+.issue-title{min-width:0}
+.issue-title h2{font:800 clamp(14px,2.25vw,22px)/1.1 Georgia,serif;margin:0;overflow-wrap:anywhere}
+.issue-flag{display:inline-block;margin-top:3px;padding:3px 4px;color:#a13626;border:1px solid;font:800 9px/1 ui-monospace,monospace}
+.issue-flag[hidden]{display:none}
+.issue-status{margin:8px 0 0;min-height:16px;font:700 11px/1.4 ui-monospace,monospace;color:#6c4638}
+koma-issue-menu{--issue-ink:#261f19;--issue-paper:#fff6e7;--issue-red:#a13626;display:block;position:relative;color:var(--issue-ink)}
+.issue-trigger{min-height:44px;min-width:76px;display:inline-flex;align-items:center;justify-content:space-between;gap:5px;padding:4px 7px;background:var(--issue-paper);color:var(--issue-ink);border:1px solid;cursor:pointer;font:750 11px system-ui,sans-serif}
+.issue-trigger[aria-expanded=true]{background:var(--issue-ink);border-color:var(--issue-ink);color:var(--issue-paper)}
+.issue-trigger:hover:not([aria-expanded=true]){background:#f3e0c9}
+.issue-holes{width:13px;height:7px;background:radial-gradient(circle,currentColor 1.5px,transparent 1.8px) left center/4.6px 7px repeat-x}
+.issue-menu[hidden]{display:none}
+.issue-menu{position:absolute;z-index:3;right:0;top:calc(100% + 4px);width:170px;max-width:calc(100vw - 32px);border:2px solid var(--issue-ink);background:var(--issue-paper);padding:3px;box-shadow:4px 4px var(--issue-ink);transform-origin:right top;animation:issue-ticket-feed 180ms cubic-bezier(.22,.9,.36,1) both}
+[data-side=above]>.issue-menu{top:auto;bottom:calc(100% + 4px);transform-origin:right bottom}
+@keyframes issue-ticket-feed{0%{clip-path:inset(0 0 100%);transform:rotate(-2deg)}100%{clip-path:inset(0 0 0);transform:none}}
+.issue-menu button{display:flex;align-items:center;gap:7px;min-height:38px;width:100%;padding:4px 5px;background:none;color:var(--issue-ink);border:0;font:750 11px system-ui,sans-serif;text-align:left;cursor:pointer}
+.issue-menu button+button{border-top:1px dashed #cbb8a2}
+.issue-menu button span{width:14px;text-align:center;color:var(--issue-red)}
+.issue-menu button[aria-checked=true]{color:var(--issue-red);background:#f8e1cf}
+.issue-menu button[aria-disabled=true]{color:#685b50;cursor:default}
+.issue-menu button[aria-disabled=true] span{color:#685b50}
+.issue-menu button:hover:not([aria-disabled=true]){background:#f2dfc8}
+.issue-menu button:focus-visible,.issue-trigger:focus-visible{outline:3px solid var(--issue-red);outline-offset:-3px}
+@media(max-width:650px){.issue-header,.issue-layout{grid-template-columns:1fr;gap:8px}.issue-art img{height:clamp(135px,48vw,210px)}.issue-header .issue-intro{max-width:50ch}.issue-serial{font-size:10px}.issue-row{gap:6px}}
+@media(prefers-reduced-motion:reduce){.issue-menu{animation:none}}
