@@ -1,0 +1,12 @@
+{
+ "name":"@brajesh31-dev/koma-receipt-currency",
+ "version":"0.1.0",
+ "description":"Local currency receipt formatting with fixed decimal cents and native locale choices",
+ "type":"module",
+ "license":"MIT",
+ "author":"Brajesh Kumar",
+ "repository":{"type":"git","url":"git+https://github.com/brajesh31-dev/koma-press-ui.git","directory":"receipt-currency"},
+ "files":["index.html","receipt-currency.js","receipt-currency.css","*.webp","README.md","LICENSE","NOTICE.md"],
+ "exports":{".":"./receipt-currency.js","./style.css":"./receipt-currency.css","./demo":"./index.html"},
+ "publishConfig":{"access":"public"}
+}
