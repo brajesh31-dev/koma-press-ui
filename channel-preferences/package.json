@@ -1,0 +1,28 @@
+{
+  "name": "@brajesh31-dev/koma-channel-preferences",
+  "version": "0.1.0",
+  "description": "Channel Preferences for Koma Press UI",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/koma-press-ui.git",
+    "directory": "channel-preferences"
+  },
+  "files": [
+    "index.html",
+    "channel-preferences.js",
+    "channel-preferences.css",
+    "*.webp",
+    "NOTICE.md",
+    "README.md",
+    "LICENSE",
+    "verify.cjs"
+  ],
+  "exports": {
+    ".": "./channel-preferences.js",
+    "./style.css": "./channel-preferences.css",
+    "./demo": "./index.html"
+  }
+}
