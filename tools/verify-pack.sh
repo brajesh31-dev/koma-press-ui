@@ -17,4 +17,5 @@ for d in "${dirs[@]}"; do
     cmp "$asset" "$temp/consumer/node_modules/@brajesh31-dev/koma-press-ui/$d/$rel"
   done < <(find "$root/$d" -maxdepth 1 -type f \( -name '*.html' -o -name '*.js' -o -name '*.css' -o -name '*.webp' \) -print0)
 done
+for f in index.html gallery.js; do cmp "$root/$f" "$temp/consumer/node_modules/@brajesh31-dev/koma-press-ui/$f"; done
 echo "Verified ${#dirs[@]} independent archives and full-kit install."
