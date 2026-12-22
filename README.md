@@ -6,7 +6,7 @@ A manga-print UI library, with original character artwork, tactile ink choreogra
 
 ## Components
 
-20 implemented controls, expanding toward the 180-component collection.
+28 implemented controls, expanding toward the 180-component collection.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -30,6 +30,14 @@ A manga-print UI library, with original character artwork, tactile ink choreogra
 | Cut Confirm | Native confirmation dialog with actual draft removal and exact Undo | [Open](./cut-confirm/index.html) | [Folder](./cut-confirm) |
 | Calendar Ticket | Validated native date range and calculated inclusive day count | [Open](./calendar-ticket/index.html) | [Folder](./calendar-ticket) |
 | Panel Order | Pointer or keyboard reorder with Undo and actual form value | [Open](./panel-order/index.html) | [Folder](./panel-order) |
+| Print Rating | Native rating radio input with actual form value and reset | [Open](./print-rating/index.html) | [Folder](./print-rating) |
+| Proof Wizard | Validating multi-step local form with exact preserved values and review | [Open](./proof-wizard/index.html) | [Folder](./proof-wizard) |
+| Ink Tag Input | Normalized independent editable tags with limits and repeated FormData | [Open](./ink-tag-input/index.html) | [Folder](./ink-tag-input) |
+| Ink Address | Native labeled numeric-text input with leading-zero preservation, paste, validation | [Open](./ink-address/index.html) | [Folder](./ink-address) |
+| Receipt Reveal | Integer-cent receipt arithmetic, reversible native disclosure and print view | [Open](./receipt-reveal/index.html) | [Folder](./receipt-reveal) |
+| Manga Timeline | Chronological date filtering and real anchor selection on a local timeline | [Open](./manga-timeline/index.html) | [Folder](./manga-timeline) |
+| Contrast Proof | Accurate sRGB WCAG contrast with actual color preview and reversible swap | [Open](./contrast-proof/index.html) | [Folder](./contrast-proof) |
+| Paper Layout | Native paper size and orientation with aspect-accurate sheet preview | [Open](./paper-layout/index.html) | [Folder](./paper-layout) |
 
 ## Install
 The planned package names are listed per component; the full kit is `@brajesh31-dev/koma-press-ui`. They are not yet published on npm. To install the source now:
@@ -57,6 +65,14 @@ npm pack ./print-filter
 npm pack ./cut-confirm
 npm pack ./calendar-ticket
 npm pack ./panel-order
+npm pack ./print-rating
+npm pack ./proof-wizard
+npm pack ./ink-tag-input
+npm pack ./ink-address
+npm pack ./receipt-reveal
+npm pack ./manga-timeline
+npm pack ./contrast-proof
+npm pack ./paper-layout
 npm pack
 ```
 
