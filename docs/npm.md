@@ -131,6 +131,8 @@ npm pack ./panel-cut
 | [image-matte](../image-matte/README.md) | `npm i @brajesh31-dev/koma-image-matte` |
 | [pixel-sampler](../pixel-sampler/README.md) | `npm i @brajesh31-dev/koma-pixel-sampler` |
 | [palette-extractor](../palette-extractor/README.md) | `npm i @brajesh31-dev/koma-palette-extractor` |
+| [image-resize](../image-resize/README.md) | `npm i @brajesh31-dev/koma-image-resize` |
+| [channel-inspector](../channel-inspector/README.md) | `npm i @brajesh31-dev/koma-channel-inspector` |
 
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
