@@ -1,0 +1,13 @@
+{
+  "name": "@brajesh31-dev/koma-ledger-widths",
+  "version": "0.1.0",
+  "description": "Real bounded table column resizing with native alternatives and undo",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {"type":"git","url":"git+https://github.com/brajesh31-dev/koma-press-ui.git","directory":"ledger-widths"},
+  "files": ["index.html", "ledger-widths.js", "ledger-widths.css", "ledger-ruling-table.webp", "README.md", "LICENSE", "NOTICE.md", "verify.cjs"],
+  "publishConfig": {"access":"public"},
+  "exports": {".":"./ledger-widths.js", "./style.css":"./ledger-widths.css", "./demo":"./index.html"},
+  "scripts": {"test":"node verify.cjs"}
+}
