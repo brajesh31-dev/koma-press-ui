@@ -1,5 +1,16 @@
 # Code of conduct
 
-Koma Press welcomes constructive feedback from developers, designers, readers and contributors. Discuss the implementation, not the person. Respect differences in language, ability, experience, and opinion. Credit other people's work and protect private information. Harassment, discriminatory language, personal attacks, spam, and nonconsensual sharing of personal data are not acceptable.
+Koma Press welcomes constructive feedback from developers, designers, readers and contributors with different languages, abilities, experience and opinions. Discuss implementations, not people. Make room for learning, disagreement and correction.
 
-Maintainers may clarify, hide, or remove harmful comments and restrict participation if needed to keep discussions safe. Report a conduct concern privately to the maintainer when possible. Do not publish confidential reports in an issue. Retaliation against someone reporting a concern is not acceptable.
+## Expected behavior
+
+- Provide clear, specific evidence and respectful technical critique.
+- Credit authorship, preserve notices, respect privacy and include accessibility needs.
+- Acknowledge uncertain results instead of overstating tests, deployment, originality or license scope.
+- Keep contributions purposeful, not artificial activity counts, and reject pressure to bypass legitimate checks.
+
+Harassment, discriminatory language, threats, personal attacks, spam, malicious contributions, deceptive attribution and nonconsensual sharing of personal data are unacceptable. Retaliation for reporting concerns is not acceptable.
+
+## Reporting and moderation
+
+Report conduct concerns to the maintainer privately where possible, minimizing sensitive information. Use [SECURITY](SECURITY.md) for vulnerabilities. Maintainers may clarify, hide or remove harmful comments and restrict participation proportionately to protect the community. This policy does not promise a particular response schedule or outcome. Refer to [contributing](CONTRIBUTING.md) for technical expectations.
