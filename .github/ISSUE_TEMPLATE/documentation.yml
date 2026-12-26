@@ -1,0 +1,29 @@
+name: Documentation correction
+description: Correct an inaccurate API, link, source count, attribution or verification claim.
+title: "[Docs]: "
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Exact document path or source commit
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Inaccurate or missing information
+      description: Include source-specific evidence, expected and observed.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Accurate replacement or additional guidance
+      description: Preserve existing components, notices and substantive history. Separate source, live deployment and registry availability.
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: Verification
+      description: Exact source path, local link test, relevant command or result. No private data.
