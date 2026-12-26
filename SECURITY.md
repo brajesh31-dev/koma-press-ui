@@ -1,15 +1,20 @@
 # Security policy
 
-Report suspected vulnerabilities privately using GitHub private vulnerability reporting when enabled. If it is unavailable, contact the maintainer through a private channel without disclosing exploit details or personal information publicly.
+Koma Press is a browser-native illustrated UI collection. The current supported development scope is main and its existing 180 source controls. The collection contains local sample interactions, not actual external commerce, authentication, device control, or remote task execution. Nonetheless scripts, files, forms, package metadata and hosted deployment require careful security review.
 
-This browser-native collection does not require a backend, telemetry, remote script, or external runtime npm dependency. The catalog gate checks local exports/assets, package membership and runtime dependency declarations. Browser tests exercise literal text rendering, actual file validation, focus, input/reset and truthful storage or clipboard failures where relevant. These checks do not amount to a complete security assessment.
+## Private vulnerability reporting
 
-## Safe integration
+Use GitHub private vulnerability reporting when enabled. If unavailable, contact the maintainer through an established private channel; if necessary, open a public issue asking for a private reporting path without exploit details. Do not publish secrets, personal information, identifying file contents or exploitable payloads. Supply the exact affected component or root path, commit/Pages run, environment, minimal non-sensitive reproduction, expected/observed behavior and likely impact. Do not test third-party services or exfiltrate data.
 
-- Serve the source over HTTPS or a local static server.
-- Treat form and file data as untrusted in your own application; validate on the server for real submissions.
-- Do not embed credentials or tokens in client-side components or commit them.
-- Optional clipboard/storage/download controls only perform the local action described in their README.
-- Treat original artwork as a local asset; do not fetch or replace it with untrusted executable content.
+No guaranteed response time, support term, bounty or security certification is promised. A finding is resolved only when the actual problem and verification are recorded.
 
-The current supported development snapshot is the latest main branch. Public package staging and release publication are paused; package names are provisional until verified.
+## Safe testing and integration
+
+- Use an isolated local checkout with a server bound to localhost. Sample storage, clipboard, file decoding/export and input validation must accurately report failure/refusal.
+- Do not put credentials or actual personal data in browser demos, fixtures, screenshots, logs or issue reports.
+- Treat user-provided strings/files/URLs as untrusted; preserve literal presentation, bounded values and native validity. Real application submission requires independent server-side validation and authorization.
+- Never weaken source checks, disable security protections to force publication, load untrusted executable assets, or add protected audio or media. Current media-related examples remain local source; no new audio is generated or played here.
+- Review package archive entry lists, dependency declarations, rights and notices. Existing gallery-source archive checks include artwork; proposed original-code-only release excludes artwork/media and requires separate verification.
+- Preserve pinned workflow references and least-privilege job permissions. Do not expose workflow tokens or credentials.
+
+The existing catalog and browser verification cover structural local paths, no runtime package dependencies, literal text rendering, file validation, input/reset and truthful permission failure where applicable. These checks are not full online vulnerability scans or legal clearance. See [testing](docs/testing.md), [privacy](docs/privacy.md) and [governance](docs/governance.md).
