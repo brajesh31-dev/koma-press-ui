@@ -1,23 +1,35 @@
-name: Component request
-description: Propose a genuinely useful new control.
-title: "[Component]: "
+name: Existing component improvement
+description: Propose a meaningful enhancement of an existing Koma Press control.
+title: "[Improvement]: "
 body:
+  - type: input
+    id: component
+    attributes:
+      label: Existing component slug
+      description: Current collection count is fixed at 180. No new components are in this maintenance scope.
+    validations:
+      required: true
   - type: textarea
     id: job
     attributes:
-      label: Job and user need
-      description: What real interface task should the component perform?
+      label: Existing interface job and improvement
+      description: What actual state or usability problem needs improvement?
     validations:
       required: true
   - type: textarea
     id: interaction
     attributes:
-      label: Interaction, states, and reversal
-      description: Include keyboard and touch behavior, interrupted motion, empty and disabled states, and reduced motion.
+      label: Interaction and acceptance
+      description: Describe exact value, keyboard/touch, interruption, disabled/empty, cancellation/reset and reduced-motion behavior.
     validations:
       required: true
   - type: textarea
     id: direction
     attributes:
-      label: Original art direction
-      description: Describe the manga-print scene or object that supports this specific interaction. Do not submit protected franchise artwork.
+      label: Preserved visual direction
+      description: Explain how original existing manga-print scene and runtime will be preserved. Do not submit protected franchise artwork or sound.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Verification
+      description: Existing source commit, observed behavior and meaningful test to establish success.
