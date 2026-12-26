@@ -12,4 +12,6 @@ The initial Koma Press goal is complete: **180 distinct interactive component pa
 
 See the [complete component list](../README.md#components) for the exact implemented titles, [interactive gallery](https://brajesh31-dev.github.io/koma-press-ui/) for deployed demos, and [manifest index export](../manifest-index-export/README.md) for a searchable downloadable source index. The [verification gates](testing.md) validate exact membership, original local artwork, runtime, interaction and independent package installs.
 
-Any future additions must solve a distinct functional interface job, use dedicated original art and include meaningful interaction, accessibility, documentation and tests. Decorative-only variants and duplicate controls do not count toward expansion.
+## Current maintenance scope
+
+The component collection remains 180; do not create new controls, themed repos, or decorative variants in this task. Keep existing art and runtime behavior intact. Improve documentation, security/governance, integration, reliable verification and repository quality. Separate original-code-only distribution review (artwork/media excluded) from the current source gallery and local archives. No npm staging or submission is implied. The owner must explicitly change scope before any future expansion; existing functional distinctions and actual evidence remain the standard. See [governance](governance.md) and [testing](testing.md).
