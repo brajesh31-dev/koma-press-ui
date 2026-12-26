@@ -1,8 +1,12 @@
 # Changelog
 
-All changes are source-first and are verified through the live gallery after GitHub Actions succeeds. Local archive checks do not imply npm publication.
+Source, local test, hosted deployment and distribution are distinct evidence. Historical entries below are preserved, not a claim of fresh verification of those versions. Local archives do not imply npm publication.
 
 ## Unreleased
+
+- Existing-repository maintenance at baseline 6b00951: preserve 180 control directories, actual runtime, visual design and artwork. Improve root documentation, integration/architecture, privacy and security, motion/accessibility acceptance, governance and issue/PR templates.
+- Distinguish original-code-only distribution planning from the existing artwork-bearing local source archive checks. No new component, repository, npm submission or historical release claim.
+
 
 - Batch 54 adds Focusable Reading Order, Image Lightbox, with dedicated original artwork, real behavior and local package verification.
 
