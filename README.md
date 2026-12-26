@@ -484,3 +484,7 @@ Open the gallery at http://127.0.0.1:8000/ and use keyboard and pointer controls
 
 ## License
 MIT for original code; see the existing [license](LICENSE) and [NOTICE](NOTICE.md) for artwork and historical synthesized audio implementation. No underlying artwork, font, external media or third-party rights are granted by this documentation. Proposed public distribution is verified original code only, without artwork/media, and npm publication is not asserted.
+
+## Original code-only release boundary
+
+Koma Press retains all 180 existing interactive illustrated source demos. The separately reviewed code-only registry roster covers 175 controls plus one umbrella, omitting all separate gallery artwork, HTML demos and recorded media. Five fixed-artwork-dependent controls remain gallery/source-only. Their original source and notices stay unchanged. The 176 GitHub previews are prepared for gated publication; 352 npm-scope archives are prepared only after offline verification and will not be submitted until the owner explicitly resumes staging. [Distribution and exact install coordinates](docs/DISTRIBUTION.md).
