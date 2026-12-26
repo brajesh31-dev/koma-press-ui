@@ -1,27 +1,40 @@
 name: Bug report
-description: Report a reproducible component or gallery problem.
+description: Report a reproducible problem in an existing component or gallery.
 title: "[Bug]: "
 body:
   - type: input
     id: component
     attributes:
       label: Component or gallery URL
+      description: Include exact source path or current route.
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Source commit or Pages run
+      description: Distinguish live and local source.
     validations:
       required: true
   - type: textarea
     id: behavior
     attributes:
       label: Observed behavior and expected behavior
-      description: Describe what happened, the actual interaction, and what should happen instead.
+      description: Describe actual interaction, state and expected result.
     validations:
       required: true
   - type: textarea
     id: reproduction
     attributes:
       label: Reproduction steps
-      description: Include browser, OS, viewport, keyboard or touch, and reduced-motion preference if relevant.
+      description: Include browser, OS, viewport, keyboard/pointer/touch, and reduced-motion preference if relevant.
     validations:
       required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Verification and limitations
+      description: Non-sensitive console evidence, relevant local gate output, or screenshot. State untested or failed checks honestly.
   - type: checkboxes
     id: security
     attributes:
