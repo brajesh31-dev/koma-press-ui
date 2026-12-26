@@ -1,6 +1,6 @@
-# Koma Press UI 📖
+# Koma Press UI
 
-A manga-print UI library, with original character artwork, tactile ink choreography and reusable controls. The library covers navigation, input, selection, disclosure, commerce and media; no existing anime artwork or soundtrack is copied.
+**A source-first manga-print UI library by Brajesh Kumar, with original fictional illustration, tactile ink choreography and 180 reusable, functional browser controls.** Navigation, selection, forms, data inspection, editing, charts, typography and local media studies share the visual language of a printed editorial workshop. The components are not generic screenshots; their actual native controls or reusable elements change state in response to interaction.
 
 [Live gallery](https://brajesh31-dev.github.io/koma-press-ui/) · [Component documentation](./panel-cut/README.md)
 
@@ -19,11 +19,27 @@ A manga-print UI library, with original character artwork, tactile ink choreogra
 
 ## Table of contents
 
-- [Components](#components)
-- [Install](#install)
+- [Source status](#source-status)
+- [Project structure](#project-structure)
+- [Choose a control by task](#choose-a-control-by-task)
+- [Components — complete 180-item index](#components)
+- [Install and local review](#install)
 - [Design system](#design-system)
-- [Development](#development)
-- [License](#license)
+- [Integration and accessibility](#integration-and-accessibility)
+- [Development and verification](#development)
+- [Privacy, governance and support](#privacy-governance-and-support)
+- [License and artwork](#license)
+
+## Source status
+
+| Scope | Audited baseline |
+|---|---:|
+| Independent standalone control directories | 180 |
+| Root umbrella source manifest | 1 |
+| Existing component count change in this maintenance | 0 |
+| Public npm release asserted | 0 |
+
+The source baseline for this maintenance is commit `6b00951`; all 180 source directories and the umbrella manifest were enumerated. The gallery deployment and package distribution are separately verified outcomes, not inferred from local files or planned package names. Existing source, design, art, controls and their semantics are retained; this documentation maintenance adds no new component. The intended original-code distribution must exclude illustration assets and media and pass a separate archive audit.
 
 ## Project structure
 
@@ -41,9 +57,27 @@ koma-press-ui/
 
 See the [architecture](docs/architecture.md), [test gates](docs/testing.md), and [completed collection roadmap](docs/roadmap.md). Planned component names are not release claims.
 
+## Choose a control by task
+
+Start from the functional job before selecting visual metaphor. The gallery supports accent-insensitive search and category filtering, with plain-language aliases for common tasks such as “resize sidebar,” “show hide password,” “accordion,” or “delete draft.”
+
+| Need | Existing starting point | Actual behavior |
+|---|---|---|
+| Navigate chapters | [Panel Cut](panel-cut/README.md) | Tab selection, associated panels and reversible transitions |
+| Search a catalog | [Ink Search](ink-search/README.md) | Query filtering, keyboard active option and modal focus return |
+| Edit a draft safely | [Inline Edit](inline-edit/README.md) / [Cut Confirm](cut-confirm/README.md) | Commit/cancel/Undo local state |
+| Compare paper proofs | [Ink Compare](ink-compare/README.md) | Accessible aligned image comparison range |
+| Resize a workspace | [Press Split](press-split/README.md) | Actual sidebar sizing and reset |
+| Validate a form | [Inline Validation Summary](inline-validation-summary/README.md) | Native validity, visible errors and focus links |
+| Inspect data | [Dataset Diff Table](dataset-diff-table/README.md) / [CSV Import Preview](csv-import-preview/README.md) | Actual local data and result preview |
+| Audit accessibility | [Keyboard Focus Order Inspector](keyboard-focus-order-inspector/README.md) | Actual focus traversal recording within the demo |
+| Find an installed source path | [Manifest Index Export](manifest-index-export/README.md) | Searchable generated package index |
+
+These examples are starting points: each own README describes what is actually implemented. No generic API is implied by a shared visual theme.
+
 ## Components
 
-180 implemented controls in the completed collection. The live gallery includes category and text filtering; each component retains its full-width interactive preview. The [manifest index exporter](./manifest-index-export/index.html) lists and downloads the exact package catalog.
+180 implemented controls in the completed collection. The gallery source includes category and text filtering; each component retains its full-width interactive preview. The [manifest index exporter](./manifest-index-export/index.html) lists and downloads the exact package catalog.
 
 | Component | Purpose | Demo | Source |
 |---|---|---|---|
@@ -234,201 +268,219 @@ The planned package names are listed per component; the full kit is `@brajesh31-
 ```sh
 git clone https://github.com/brajesh31-dev/koma-press-ui.git
 cd koma-press-ui
-npm pack ./panel-cut
-npm pack ./speech-note
-npm pack ./station-nav
-npm pack ./ink-search
-npm pack ./paper-bookmark
-npm pack ./gutter-fold
-npm pack ./print-count
-npm pack ./ink-compare
-npm pack ./ink-toast
-npm pack ./chapter-pagination
-npm pack ./sealed-password
-npm pack ./drop-proof
-npm pack ./edition-select
-npm pack ./reading-progress
-npm pack ./trail-breadcrumb
-npm pack ./ledger-sort
-npm pack ./print-filter
-npm pack ./cut-confirm
-npm pack ./calendar-ticket
-npm pack ./panel-order
-npm pack ./print-rating
-npm pack ./proof-wizard
-npm pack ./ink-tag-input
-npm pack ./ink-address
-npm pack ./receipt-reveal
-npm pack ./manga-timeline
-npm pack ./contrast-proof
-npm pack ./paper-layout
-npm pack ./frame-carousel
-npm pack ./margin-tooltip
-npm pack ./reference-copy
-npm pack ./night-mode-switch
-npm pack ./ink-text-limit
-npm pack ./type-scale
-npm pack ./panel-zoom
-npm pack ./press-split
-npm pack ./speech-bubble-alignment
-npm pack ./margin-meter
-npm pack ./sound-level
-npm pack ./ink-swatches
-npm pack ./ledger-columns
-npm pack ./inline-edit
-npm pack ./issue-actions
-npm pack ./draft-history
-npm pack ./pick-list-transfer
-npm pack ./manga-back-to-top
-npm pack ./section-index
-npm pack ./manga-character-counter
-npm pack ./print-time-estimate
-npm pack ./inline-validation-summary
-npm pack ./display-empty-state
-npm pack ./receipt-currency
-npm pack ./local-file-digest
-npm pack ./channel-preferences
-npm pack ./reference-url
-npm pack ./export-split-button
-npm pack ./manga-glossary
-npm pack ./ink-progress-steps
-npm pack ./proof-checklist
-npm pack ./offset-grid
-npm pack ./ink-calendar-grid
-npm pack ./form-draft-save
-npm pack ./input-mask
-npm pack ./ink-color-input
-npm pack ./viewport-proof
-npm pack ./language-selector
-npm pack ./jump-to-page
-npm pack ./horizontal-tab-overflow
-npm pack ./text-direction
-npm pack ./gallery-density
-npm pack ./cascading-select
-npm pack ./editable-chip-list
-npm pack ./subtitle-cue-sheet
-npm pack ./press-clock
-npm pack ./press-duration
-npm pack ./dispatch-time-zone
-npm pack ./press-weekdays
-npm pack ./imprint-month
-npm pack ./edition-week
-npm pack ./press-slot-grid
-npm pack ./image-inspector
-npm pack ./crop-window
-npm pack ./turn-negative
-npm pack ./press-compression
-npm pack ./export-filename
-npm pack ./attachment-sequence
-npm pack ./notation-pairs
-npm pack ./proof-lanes
-npm pack ./proof-row-select
-npm pack ./proof-cell-edit
-npm pack ./ledger-widths
-npm pack ./proof-row-details
-npm pack ./proof-tree
-npm pack ./binding-checklist
-npm pack ./press-file-intake
-npm pack ./chapter-snap
-npm pack ./animation-timeline
-npm pack ./margin-annotation
-npm pack ./press-stopwatch
-npm pack ./signature-allocation
-npm pack ./press-audio-transport
-npm pack ./paper-measure
-npm pack ./press-countdown
-npm pack ./interval-cues
-npm pack ./ink-stereo-balance
-npm pack ./tape-loop-region
-npm pack ./press-playback-rate
-npm pack ./waveform-cut
-npm pack ./fade-envelope
-npm pack ./press-metronome
-npm pack ./contact-sheet-builder
-npm pack ./metadata-clean-copy
-npm pack ./batch-digest-queue
-npm pack ./image-matte
-npm pack ./pixel-sampler
-npm pack ./palette-extractor
-npm pack ./image-resize
-npm pack ./channel-inspector
-npm pack ./image-overlay
-npm pack ./image-histogram
-npm pack ./recurrence-preview
-npm pack ./business-day-counter
-npm pack ./date-range-picker
-npm pack ./schedule-overlap
-npm pack ./reading-session-log
-npm pack ./percentage-calculator
-npm pack ./aspect-ratio-calculator
-npm pack ./print-shipping-weight
-npm pack ./discount-tax-calculator
-npm pack ./budget-breakdown
-npm pack ./dual-numeric-range
-npm pack ./password-confirmation
-npm pack ./consent-summary
-npm pack ./formdata-review
-npm pack ./dirty-state-guard
-npm pack ./proof-selection-limit
-npm pack ./dependent-numeric-bounds
-npm pack ./deadline-difference
-npm pack ./dataset-diff-table
-npm pack ./sparkline
-npm pack ./bar-chart
-npm pack ./stacked-bars
-npm pack ./donut-allocation-chart
-npm pack ./heatmap
-npm pack ./rank-with-ties
-npm pack ./missing-data-inspector
-npm pack ./csv-import-preview
-npm pack ./csv-export
-npm pack ./json-validator
-npm pack ./delimiter-sniffer
-npm pack ./text-find-replace
-npm pack ./multi-step-undo-redo
-npm pack ./duplicate-list-checker
-npm pack ./character-category-inspector
-npm pack ./tag-cloud-filter
-npm pack ./favorite-collection-manager
-npm pack ./recent-item-history
-npm pack ./pinned-quick-actions
-npm pack ./list-grouping
-npm pack ./overflow-action-toolbar
-npm pack ./side-sheet
-npm pack ./native-popover-action
-npm pack ./dismissible-banner
-npm pack ./keyboard-focus-order-inspector
-npm pack ./sticky-action-header
-npm pack ./nested-mega-menu
-npm pack ./collapsible-aside
-npm pack ./reading-focus-mode
-npm pack ./letter-spacing-proof
-npm pack ./line-height-proof
-npm pack ./indentation-proof
-npm pack ./hyphenation-proof
-npm pack ./font-family-proof
-npm pack ./text-emphasis-editor
-npm pack ./code-wrap-preview
-npm pack ./manifest-index-export
-npm pack ./keyboard-shortcut-finder
-npm pack ./shortcut-recorder
-npm pack ./focusable-reading-order
-npm pack ./image-lightbox
-npm pack
+npm pack --offline --ignore-scripts ./panel-cut
+npm pack --offline --ignore-scripts ./speech-note
+npm pack --offline --ignore-scripts ./station-nav
+npm pack --offline --ignore-scripts ./ink-search
+npm pack --offline --ignore-scripts ./paper-bookmark
+npm pack --offline --ignore-scripts ./gutter-fold
+npm pack --offline --ignore-scripts ./print-count
+npm pack --offline --ignore-scripts ./ink-compare
+npm pack --offline --ignore-scripts ./ink-toast
+npm pack --offline --ignore-scripts ./chapter-pagination
+npm pack --offline --ignore-scripts ./sealed-password
+npm pack --offline --ignore-scripts ./drop-proof
+npm pack --offline --ignore-scripts ./edition-select
+npm pack --offline --ignore-scripts ./reading-progress
+npm pack --offline --ignore-scripts ./trail-breadcrumb
+npm pack --offline --ignore-scripts ./ledger-sort
+npm pack --offline --ignore-scripts ./print-filter
+npm pack --offline --ignore-scripts ./cut-confirm
+npm pack --offline --ignore-scripts ./calendar-ticket
+npm pack --offline --ignore-scripts ./panel-order
+npm pack --offline --ignore-scripts ./print-rating
+npm pack --offline --ignore-scripts ./proof-wizard
+npm pack --offline --ignore-scripts ./ink-tag-input
+npm pack --offline --ignore-scripts ./ink-address
+npm pack --offline --ignore-scripts ./receipt-reveal
+npm pack --offline --ignore-scripts ./manga-timeline
+npm pack --offline --ignore-scripts ./contrast-proof
+npm pack --offline --ignore-scripts ./paper-layout
+npm pack --offline --ignore-scripts ./frame-carousel
+npm pack --offline --ignore-scripts ./margin-tooltip
+npm pack --offline --ignore-scripts ./reference-copy
+npm pack --offline --ignore-scripts ./night-mode-switch
+npm pack --offline --ignore-scripts ./ink-text-limit
+npm pack --offline --ignore-scripts ./type-scale
+npm pack --offline --ignore-scripts ./panel-zoom
+npm pack --offline --ignore-scripts ./press-split
+npm pack --offline --ignore-scripts ./speech-bubble-alignment
+npm pack --offline --ignore-scripts ./margin-meter
+npm pack --offline --ignore-scripts ./sound-level
+npm pack --offline --ignore-scripts ./ink-swatches
+npm pack --offline --ignore-scripts ./ledger-columns
+npm pack --offline --ignore-scripts ./inline-edit
+npm pack --offline --ignore-scripts ./issue-actions
+npm pack --offline --ignore-scripts ./draft-history
+npm pack --offline --ignore-scripts ./pick-list-transfer
+npm pack --offline --ignore-scripts ./manga-back-to-top
+npm pack --offline --ignore-scripts ./section-index
+npm pack --offline --ignore-scripts ./manga-character-counter
+npm pack --offline --ignore-scripts ./print-time-estimate
+npm pack --offline --ignore-scripts ./inline-validation-summary
+npm pack --offline --ignore-scripts ./display-empty-state
+npm pack --offline --ignore-scripts ./receipt-currency
+npm pack --offline --ignore-scripts ./local-file-digest
+npm pack --offline --ignore-scripts ./channel-preferences
+npm pack --offline --ignore-scripts ./reference-url
+npm pack --offline --ignore-scripts ./export-split-button
+npm pack --offline --ignore-scripts ./manga-glossary
+npm pack --offline --ignore-scripts ./ink-progress-steps
+npm pack --offline --ignore-scripts ./proof-checklist
+npm pack --offline --ignore-scripts ./offset-grid
+npm pack --offline --ignore-scripts ./ink-calendar-grid
+npm pack --offline --ignore-scripts ./form-draft-save
+npm pack --offline --ignore-scripts ./input-mask
+npm pack --offline --ignore-scripts ./ink-color-input
+npm pack --offline --ignore-scripts ./viewport-proof
+npm pack --offline --ignore-scripts ./language-selector
+npm pack --offline --ignore-scripts ./jump-to-page
+npm pack --offline --ignore-scripts ./horizontal-tab-overflow
+npm pack --offline --ignore-scripts ./text-direction
+npm pack --offline --ignore-scripts ./gallery-density
+npm pack --offline --ignore-scripts ./cascading-select
+npm pack --offline --ignore-scripts ./editable-chip-list
+npm pack --offline --ignore-scripts ./subtitle-cue-sheet
+npm pack --offline --ignore-scripts ./press-clock
+npm pack --offline --ignore-scripts ./press-duration
+npm pack --offline --ignore-scripts ./dispatch-time-zone
+npm pack --offline --ignore-scripts ./press-weekdays
+npm pack --offline --ignore-scripts ./imprint-month
+npm pack --offline --ignore-scripts ./edition-week
+npm pack --offline --ignore-scripts ./press-slot-grid
+npm pack --offline --ignore-scripts ./image-inspector
+npm pack --offline --ignore-scripts ./crop-window
+npm pack --offline --ignore-scripts ./turn-negative
+npm pack --offline --ignore-scripts ./press-compression
+npm pack --offline --ignore-scripts ./export-filename
+npm pack --offline --ignore-scripts ./attachment-sequence
+npm pack --offline --ignore-scripts ./notation-pairs
+npm pack --offline --ignore-scripts ./proof-lanes
+npm pack --offline --ignore-scripts ./proof-row-select
+npm pack --offline --ignore-scripts ./proof-cell-edit
+npm pack --offline --ignore-scripts ./ledger-widths
+npm pack --offline --ignore-scripts ./proof-row-details
+npm pack --offline --ignore-scripts ./proof-tree
+npm pack --offline --ignore-scripts ./binding-checklist
+npm pack --offline --ignore-scripts ./press-file-intake
+npm pack --offline --ignore-scripts ./chapter-snap
+npm pack --offline --ignore-scripts ./animation-timeline
+npm pack --offline --ignore-scripts ./margin-annotation
+npm pack --offline --ignore-scripts ./press-stopwatch
+npm pack --offline --ignore-scripts ./signature-allocation
+npm pack --offline --ignore-scripts ./press-audio-transport
+npm pack --offline --ignore-scripts ./paper-measure
+npm pack --offline --ignore-scripts ./press-countdown
+npm pack --offline --ignore-scripts ./interval-cues
+npm pack --offline --ignore-scripts ./ink-stereo-balance
+npm pack --offline --ignore-scripts ./tape-loop-region
+npm pack --offline --ignore-scripts ./press-playback-rate
+npm pack --offline --ignore-scripts ./waveform-cut
+npm pack --offline --ignore-scripts ./fade-envelope
+npm pack --offline --ignore-scripts ./press-metronome
+npm pack --offline --ignore-scripts ./contact-sheet-builder
+npm pack --offline --ignore-scripts ./metadata-clean-copy
+npm pack --offline --ignore-scripts ./batch-digest-queue
+npm pack --offline --ignore-scripts ./image-matte
+npm pack --offline --ignore-scripts ./pixel-sampler
+npm pack --offline --ignore-scripts ./palette-extractor
+npm pack --offline --ignore-scripts ./image-resize
+npm pack --offline --ignore-scripts ./channel-inspector
+npm pack --offline --ignore-scripts ./image-overlay
+npm pack --offline --ignore-scripts ./image-histogram
+npm pack --offline --ignore-scripts ./recurrence-preview
+npm pack --offline --ignore-scripts ./business-day-counter
+npm pack --offline --ignore-scripts ./date-range-picker
+npm pack --offline --ignore-scripts ./schedule-overlap
+npm pack --offline --ignore-scripts ./reading-session-log
+npm pack --offline --ignore-scripts ./percentage-calculator
+npm pack --offline --ignore-scripts ./aspect-ratio-calculator
+npm pack --offline --ignore-scripts ./print-shipping-weight
+npm pack --offline --ignore-scripts ./discount-tax-calculator
+npm pack --offline --ignore-scripts ./budget-breakdown
+npm pack --offline --ignore-scripts ./dual-numeric-range
+npm pack --offline --ignore-scripts ./password-confirmation
+npm pack --offline --ignore-scripts ./consent-summary
+npm pack --offline --ignore-scripts ./formdata-review
+npm pack --offline --ignore-scripts ./dirty-state-guard
+npm pack --offline --ignore-scripts ./proof-selection-limit
+npm pack --offline --ignore-scripts ./dependent-numeric-bounds
+npm pack --offline --ignore-scripts ./deadline-difference
+npm pack --offline --ignore-scripts ./dataset-diff-table
+npm pack --offline --ignore-scripts ./sparkline
+npm pack --offline --ignore-scripts ./bar-chart
+npm pack --offline --ignore-scripts ./stacked-bars
+npm pack --offline --ignore-scripts ./donut-allocation-chart
+npm pack --offline --ignore-scripts ./heatmap
+npm pack --offline --ignore-scripts ./rank-with-ties
+npm pack --offline --ignore-scripts ./missing-data-inspector
+npm pack --offline --ignore-scripts ./csv-import-preview
+npm pack --offline --ignore-scripts ./csv-export
+npm pack --offline --ignore-scripts ./json-validator
+npm pack --offline --ignore-scripts ./delimiter-sniffer
+npm pack --offline --ignore-scripts ./text-find-replace
+npm pack --offline --ignore-scripts ./multi-step-undo-redo
+npm pack --offline --ignore-scripts ./duplicate-list-checker
+npm pack --offline --ignore-scripts ./character-category-inspector
+npm pack --offline --ignore-scripts ./tag-cloud-filter
+npm pack --offline --ignore-scripts ./favorite-collection-manager
+npm pack --offline --ignore-scripts ./recent-item-history
+npm pack --offline --ignore-scripts ./pinned-quick-actions
+npm pack --offline --ignore-scripts ./list-grouping
+npm pack --offline --ignore-scripts ./overflow-action-toolbar
+npm pack --offline --ignore-scripts ./side-sheet
+npm pack --offline --ignore-scripts ./native-popover-action
+npm pack --offline --ignore-scripts ./dismissible-banner
+npm pack --offline --ignore-scripts ./keyboard-focus-order-inspector
+npm pack --offline --ignore-scripts ./sticky-action-header
+npm pack --offline --ignore-scripts ./nested-mega-menu
+npm pack --offline --ignore-scripts ./collapsible-aside
+npm pack --offline --ignore-scripts ./reading-focus-mode
+npm pack --offline --ignore-scripts ./letter-spacing-proof
+npm pack --offline --ignore-scripts ./line-height-proof
+npm pack --offline --ignore-scripts ./indentation-proof
+npm pack --offline --ignore-scripts ./hyphenation-proof
+npm pack --offline --ignore-scripts ./font-family-proof
+npm pack --offline --ignore-scripts ./text-emphasis-editor
+npm pack --offline --ignore-scripts ./code-wrap-preview
+npm pack --offline --ignore-scripts ./manifest-index-export
+npm pack --offline --ignore-scripts ./keyboard-shortcut-finder
+npm pack --offline --ignore-scripts ./shortcut-recorder
+npm pack --offline --ignore-scripts ./focusable-reading-order
+npm pack --offline --ignore-scripts ./image-lightbox
+npm pack --offline --ignore-scripts
 ```
 
-Every component has HTML, JavaScript, CSS, its own WebP artwork, documentation and package metadata. No external runtime dependency.
+Every component has HTML, JavaScript, CSS, its own WebP artwork, documentation and package metadata. No external runtime dependency. The commands above generate local source-review archives from the existing manifests; these include illustration assets and **are not the proposed original-code-only distribution**. Keep local artwork-bearing archive inspection separate from publication. No public npm package is asserted. Do not upload these source archives to a registry or release merely because packing worked. See the actual [npm guide](docs/npm.md) for existing planned names and [integration](docs/integration.md) for source-first usage.
 
 ## Design system
-Cream paper, one vermilion spot ink, strong black gutters, hand-inked fictional manga composition. Animation responds to a real interaction, with a coherent reverse path and optional sound. Never rely on sound or artwork alone to convey state. See [motion](docs/motion.md) and [accessibility](docs/accessibility.md).
+Cream paper, one vermilion spot ink, strong black gutters, and hand-inked fictional manga composition. Select a metaphor that expresses the actual action: gutters expand for chapters, paper slips enter for notices, a printed cover receives a bookmark and a proof plate reveals the comparison. A layout or value must not be decorative only. Most components are self-contained; many use native semantic controls with small JS. Ownership of state, visual presentation, event payload, and accessibility are separate contracts.
+
+![Original chapter panel](panel-cut/arrival.webp)
+
+Choreography should follow committed state rather than a queued animation. Mid-transition reversals, disabled/invalid/empty states, keyboard focus and reduced motion matter as much as resting appearance. Existing sound-related source is a separate local demo feature, not a requirement for interaction; this maintenance adds or plays no audio. No artwork or audio is included in the proposed code-only distribution. See [motion](docs/motion.md) and [accessibility](docs/accessibility.md).
+
+## Integration and accessibility
+
+Serve a standalone component folder over HTTP and consult its README. Include its documented markup, corresponding CSS and exact module; several controls enhance real DOM, while others use native custom elements. For example, [Panel Cut](panel-cut/README.md) uses a `koma-panel-tabs` element with tablist buttons referencing unique panel IDs via aria-controls. It exposes value/select(key) and a user-initiated koma-change detail; do not assume those are available on every component.
+
+Use the exact native value, validation, reset and cancellation behavior in a consumer. Test two independent instances and unique document IDs; some implementations require page markup and cannot simply be loaded as a tag. Check focus outlines, keyboard and touch, narrow widths, normal/reduced-motion settings, and the reverse path. A successful package install or structural test does not establish keyboard, visual or assistive technology conformance. [Integration](docs/integration.md) and [accessibility](docs/accessibility.md) include detailed implementation and review notes.
 
 ## Development
 
 See [the npm install guide](docs/npm.md), [support](SUPPORT.md), [contribution guide](CONTRIBUTING.md), and [security reporting](SECURITY.md).
 ```sh
-python -m http.server 8000
+python -m http.server 8000 --bind 127.0.0.1
 ```
-Open the gallery and use keyboard and pointer controls. See [testing and CI gates](docs/testing.md) for the verification commands. CI tests the interaction at desktop and narrow widths, packs every package, and publishes the verified gallery from Actions.
+Open the gallery at http://127.0.0.1:8000/ and use keyboard and pointer controls. The command binds to localhost for isolated review. The existing [CI workflow](.github/workflows/gallery.yml) verifies catalog structure, integrated browser interactions, four deterministic standalone shards and offline clean package installs, then stages and deploys Pages only after successful gates. Consult [testing](docs/testing.md) for exact commands, dependencies, evidence and gaps. No current hosted result is implied by these instructions, and npm staging/submission is deferred.
+
+## Privacy, governance and support
+
+- [Developer documentation map](docs/README.md) — architecture, integration, testing, motion and boundaries.
+- [Privacy](docs/privacy.md) — local files, storage, clipboard, forms and simulated actions.
+- [Governance](docs/governance.md) — preserve 180 controls, review one actual path per commit and require meaningful evidence.
+- [Security](SECURITY.md) — private reporting and safe local testing.
+- [Contribution](CONTRIBUTING.md), [support](SUPPORT.md), [community conduct](CODE_OF_CONDUCT.md), [changelog](CHANGELOG.md) — maintain truthful scope and independent authorship.
 
 ## License
-MIT for original code; see [NOTICE](NOTICE.md) for artwork and synthesized audio.
+MIT for original code; see the existing [license](LICENSE) and [NOTICE](NOTICE.md) for artwork and historical synthesized audio implementation. No underlying artwork, font, external media or third-party rights are granted by this documentation. Proposed public distribution is verified original code only, without artwork/media, and npm publication is not asserted.
