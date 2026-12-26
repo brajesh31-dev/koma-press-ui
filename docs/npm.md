@@ -199,3 +199,7 @@ npm pack ./panel-cut
 Umbrella planned command: `npm i @brajesh31-dev/koma-press-ui`.
 
 Use root `npm pack` to create a local umbrella archive. Package and gallery tests compare runtime files byte-for-byte.
+
+## Public code-only preview boundary
+
+This guide preserves the complete 180-component local source catalog. New registry previews are a deliberately smaller original-code-only distribution: 175 controls plus umbrella. See the [code-only distribution guide](DISTRIBUTION.md) for exact eligible names and subpaths, five fixed-artwork exceptions, verified archive preparation, GitHub-only publication and public npm staging deferral. No public npm submission has occurred. The local demonstration manifests are not registry release manifests; the release builder produces explicit code-only scope-specific archives.
