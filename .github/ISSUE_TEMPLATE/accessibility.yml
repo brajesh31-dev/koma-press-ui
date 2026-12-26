@@ -1,0 +1,31 @@
+name: Accessibility or motion barrier
+description: Report an actual keyboard, focus, semantics, responsive or reduced-motion concern.
+title: "[Accessibility]: "
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Existing component and exact source or Pages revision
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Browser, viewport, zoom and assistive technology
+      description: Include normal/reduced-motion preference and input method.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Actual barrier and steps
+      description: Include accessible name, role, state or focus issue and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Proposed acceptance evidence
+      description: Actual state, input, focus or responsive assertion rather than screenshot alone.
+    validations:
+      required: true
