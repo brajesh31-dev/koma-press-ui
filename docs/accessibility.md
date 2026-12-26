@@ -1,5 +1,24 @@
 # Accessibility
-Tablist, tab, tabpanel and aria-controls are bound to the actual state. Only the selected tab is in the tab sequence; arrow keys wrap, Home and End select endpoints. Native previous/next buttons expose disabled state at bounds. Visible focus, responsive layout, high-contrast paper and ink, and reduced motion. Audio is off by default and requires a user gesture. Images are decorative; text and selected state carry all information.
+
+## Acceptance principles
+
+The following component-specific notes document intended behavior in the existing source. They are not a certification or a fresh manual screen-reader or browser test result. Preserve actual native control semantics and every existing accessibility regression; compare the current source and actual browser result rather than inferring coverage from a historical description.
+
+| Review area | Required verification |
+| --- | --- |
+| Name/role/state | Real interactive target has a useful name and exposes actual state/value, not just art or color. |
+| Keyboard | Tab order, Enter/Space, arrow/Home/End where applicable, Escape/cancel and disabled/invalid paths. |
+| Focus | Visible outline; focus restoration after dialogs, disclosure, removed items, reset and reordering. |
+| Layout | 930/390/320 CSS px, text zoom, responsive reflow and no inaccessible clipped controls. |
+| Motion | Normal and reduced motion preferences; no functionality lost when decoration stops. |
+| Status | Accurate value/error/selection and live announcements without needless repetition. |
+| Touch | Actual pointer/touch interaction and non-drag alternative, where the interface needs one. |
+
+For forms compare actual FormData and validity before and after reset. For charts check data text or equivalent alternative; for editors verify literal user text and error recovery. Keyboard commands should not capture input outside the documented scope. Compare reduced-motion behavior in the source and actual browser. No audio generation or playback is requested in this maintenance; use visual/state assertions and never rely on sound alone. Automated checks do not replace real assistive technology review.
+
+## Existing component-specific notes
+
+Panel Cut: Tablist, tab, tabpanel and aria-controls are bound to the actual state. Only the selected tab is in the tab sequence; arrow keys wrap, Home and End select endpoints. Native previous/next buttons expose disabled state at bounds. Visible focus, responsive layout, high-contrast paper and ink, and reduced motion. Audio is off by default and requires a user gesture. Images are decorative; text and selected state carry all information.
 
 Speech Note: native labeled textarea and form, grapheme-aware count, aria-invalid and visible error, disabled proof action only for invalid drafts, exact undo, edit-button focus on proof and input focus on undo/edit. No external submission.
 
@@ -358,3 +377,8 @@ Shortcut Recorder: Native controls, focusable capture and test regions, Escape/T
 Focusable Reading Order: Named sample controls, actual visual and DOM order readouts, keyboard focus feedback, nontrapping Tab.
 
 Image Lightbox: Named thumbnail buttons, native modal, descriptive image alternatives and caption, Arrow/Escape and focus restoration.
+
+
+## Recording an accessibility issue
+
+Include exact component slug, commit or Pages run, viewport, zoom, input method, browser/OS and assistive technology if used. State expected and observed focus, name, role or state. Supply only fictional sample data. Report through [support](../SUPPORT.md) or use [security](../SECURITY.md) for sensitive findings. See [test gates](testing.md) and [motion notes](motion.md).
