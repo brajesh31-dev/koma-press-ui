@@ -1,4 +1,17 @@
 # Choreography
+
+## Interaction-first design
+
+The visual object is the control: it must express actual state, not hide missing functionality behind decorative animation. The following detailed notes preserve prior component-specific source behavior. They are design descriptions, not a fresh browser measurement or newly generated sound.
+
+- Commit logical state from the user action independently of transition completion. Reversal should interrupt a transition rather than queue another.
+- Preserve visible active, disabled, invalid and empty states and a reliable cancellation/reset path. If a transition moves a focusable object, verify focus does not disappear behind the old layer.
+- Review normal and reduced motion. Suppressing decorative movement must leave the actual value, status and interaction useful.
+- Test pointer, keyboard and touch; verify both resting and intermediate state, not only screenshots.
+- Existing local audio-related source remains unchanged in this maintenance. Do not add, reconstruct, render or play music/audio, or include media in any original-code-only distribution.
+
+## Existing component choreography
+
 Panel Cut: selecting changes the actual tab and associated panel synchronously. The printed gutters move as flex proportions interpolate over 555 ms; the newly selected frame settles from a tighter crop and a 520 ms diagonal slash follows the direction of navigation. A reverse change interrupts in-flight CSS transitions from current interpolated values rather than queueing motion. Optional synthesized paper audio lasts 115 ms. Reduced-motion preference disables transitions and slash without changing functionality.
 
 Speech Note: focus subtly stretches the actual text-input balloon, text changes its height and fill bar; a valid proof swaps the input for the identical literal text and stamps the page in 550 ms. Edit reverses the swap immediately; clear and undo restore exact draft state. Reduced motion shows the stamp without animated impact.
@@ -358,3 +371,8 @@ Shortcut Recorder: Recorder state updates immediately; no decorative motion.
 Focusable Reading Order: Actual CSS order and DOM order change directly; no visual-only transition.
 
 Image Lightbox: Lightbox opens with a short opacity reveal, disabled by reduced motion.
+
+
+## Review evidence
+
+Record the component, exact source commit, input route, active/reverse/reset outcome, viewport and motion preference. A design note is not proof of runtime timing or full visual parity. Consult [accessibility](accessibility.md) and [testing](testing.md).
