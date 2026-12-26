@@ -1,16 +1,18 @@
-## User-facing change
+## Actual user-facing or documentation change
 
-- Component or affected gallery feature:
-- Actual behavior changed:
-- Related issue:
+- Existing component/path and problem:
+- Actual behavior or factual correction:
+- Related genuine issue (if applicable):
+- Exact source commit and intended single changed path:
 
-## Verification
+## Review evidence
 
-- [ ] Native semantics, keyboard and touch interaction verified
-- [ ] Exact state, boundaries, reverse/cancel/reset and reduced motion tested
-- [ ] Original WebP and notice present; no unlicensed assets
-- [ ] Catalog gate, browser checks and clean local package install pass
-- [ ] Gallery entry and individual npm command (planned until publication) agree
-- [ ] Genuine one-file commits; no unrelated edits
+- [ ] Actual changed state, boundaries, reversal/cancel/reset tested where relevant.
+- [ ] Native semantics, keyboard/touch, focus and reduced motion verified, or unavailable checks explicitly recorded.
+- [ ] Existing original art and notices preserved; no protected media or external side effect.
+- [ ] Existing catalog, browser and clean local package gates run as relevant; failed/skipped checks recorded.
+- [ ] Source availability, hosted deployment and registry claims are distinct and accurate.
+- [ ] No extra components/repos, empty commits, unrelated edits, weakened tests or bypassed protections.
+- [ ] One meaningful changed file per commit, reviewed exact diff and source readback.
 
-Attach screenshots when a visual change needs review. Do not include secrets. No npm staging or publication is automatic.
+For doc-only changes verify actual paths and links without implying browser interaction passed. Attach only non-sensitive screenshots or logs. Existing gallery-source archives contain artwork; no public code-only release or npm staging is automatic.
