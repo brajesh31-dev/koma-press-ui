@@ -18,10 +18,10 @@ The exact roster includes 175 controls with an independently reviewed JavaScript
 
 | Channel | Account scope | Archive count |
 |---|---|---:|
-| GitHub Packages (code-only previews) | @brajesh31-dev | 176 |
+| GitHub Packages (176 public code-only previews verified) | @brajesh31-dev | 176 |
 | npm personal (stage-ready only) | @brajesh31 | 176 |
 | npm organization (stage-ready only) | @brajesh31-dev | 176 |
-| GitHub named umbrella and component prereleases | repository | 176 |
+| GitHub named umbrella and component prereleases (verified) | repository | 176 |
 
 Version 0.1.0 is a preview release. The umbrella package covers exactly the 175 eligible controls; its individual subpath exports expose each original JS entry plus the component CSS. Individual versions use the same exact runtime and CSS. No runtime dependencies are added. The manifest-index-export component also includes its original generated catalog utility as a code-only export; that data describes the source catalog of 180, not the code-only registry roster. No demo HTML, standalone WebP files, audio tracks, fonts or third-party material are packed.
 
@@ -230,6 +230,8 @@ node tools/prepare-code-only.mjs . /tmp/koma-github brajesh31-dev github EXACT_S
 The builder checks exact allowlisted source and notice hashes, all 180 catalog entries versus 175 eligible plus 5 held, runtime package identities, scoped MIT notices, absence of artwork/runtime external asset imports, tar contents, installed file bytes and npm digest integrity. For all packages, it installs the exact 176 archives offline and checks both umbrella and individual source paths. The hosted archive workflow stores exact-source evidence and archives as CI artifacts. The new package browser smoke loads existing user-owned source markup as a local test fixture while substituting the actual installed JavaScript and CSS from the umbrella and individual packages; it excludes nine audio-related controls to avoid any new audio generation/playback and verifies their source files offline. The existing full-gallery suite remains the interaction test for all controls.
 
 ## GitHub publication and future npm staging
+
+The release at exact commit `8475c7e12df1a08b4c177da27a168844a43f81ef` completed. Verified 176 named public GitHub Packages, 176 named prereleases, 528 exact release attachment checksums and all 177 publishing jobs successful. [Release workflow](https://github.com/brajesh31-dev/koma-press-ui/actions/runs/51961492716) · [Releases](https://github.com/brajesh31-dev/koma-press-ui/releases) · [Durable npm-ready inventory](STAGING-INVENTORY.md). The GitHub-backed jsDelivr test returned HTTP 403 and remains unverified. Use the verified GitHub Pages gallery and package/release sources; public npm-backed CDN availability depends on a later official npm publication.
 
 The manual GitHub-only publication workflow requires the exact source main SHA and successful gallery, archive, and documentation workflow runs. It publishes the code archive to GitHub Packages with public access and preview tag. Each named prerelease attaches the exact tarball, evidence JSON, and SHA-256 checksum. Do not dispatch again if a subset succeeds; reconcile every published version and release tag first.
 
